@@ -1,4 +1,4 @@
-# Tested on Google Colab (Python 3.12, CUDA). Lower bounds; Colab preinstalls most of these.
+# Lower bounds; exact versions are pinned after the final Colab run (see results/environment.txt).
 numpy>=1.26
 pandas>=2.2
 scikit-learn>=1.5
@@ -8,3 +8,4 @@ torch>=2.4
 transformers>=4.44
 sentencepiece>=0.2
 protobuf>=4.25
+pyspellchecker>=0.8

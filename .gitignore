@@ -7,3 +7,5 @@ data/
 main.pdf
 __pycache__/
 .venv/
+results/test_text.csv
+code/data/
