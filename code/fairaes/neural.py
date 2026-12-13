@@ -127,7 +127,11 @@ def _train_and_eval(df, cfg, run_dir):
     print(f"[{cfg.tag}] device={dev}" + (f" ({torch.cuda.get_device_name(0)})" if dev == "cuda" else "")
           + f" amp={amp} model={cfg.model} max_len={cfg.max_len} epochs={cfg.epochs}")
 
-    tok = AutoTokenizer.from_pretrained(cfg.model)
+    try:
+        tok = AutoTokenizer.from_pretrained(cfg.model)
+    except Exception as e:  # usually a protobuf / sentencepiece version mismatch
+        raise SystemExit(f"Could not load the tokenizer for {cfg.model}: {e}\n"
+                         "Fix: pip install -U protobuf sentencepiece   (then re-run)")
     tr, va, te = (df[df.split == s].reset_index(drop=True) for s in ("train", "val", "test"))
     model = _build_model(cfg.model, cfg.adv_lambda > 0).float().to(dev)
     with torch.no_grad():

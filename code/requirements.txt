@@ -7,5 +7,5 @@ gdown>=5.2
 torch>=2.4
 transformers>=4.44
 sentencepiece>=0.2
-protobuf>=4.25
+protobuf>=7.36  # must match the sentencepiece build
 pyspellchecker>=0.8
