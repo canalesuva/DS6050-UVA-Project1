@@ -26,8 +26,7 @@ PRETTY = {
 }
 RQ2 = ["headtail_seed42", "spellfix_seed42"]
 RQ3 = ["reweight_seed42", "calib", "adv0.5_seed42"]
-GAPS = [("gap_raw", "Raw"), ("gap_score", "$\\mid Y$"), ("gap_cond", "$\\mid Y$, len., prompt"),
-        ("gap_calib", "Calibration $\\mid \\hat{Y}$")]
+GAPS = [("gap_raw", "Raw"), ("gap_cond", "$\\mid Y$, length, prompt"), ("gap_calib", "$\\mid \\hat{Y}$ (calibration)")]
 
 
 def _ci(m, k):
@@ -136,7 +135,7 @@ def build(res_dir, fig_dir):
     if main_rows:
         lines = [f"{n} & {q} & {a} & " + " & ".join(_ci(m, k) for k, _ in GAPS) + " \\\\" for n, q, a, m in main_rows]
         with open(os.path.join(res_dir, "main_table.tex"), "w") as f:
-            f.write(_wrap("\\begin{tabular}{lcccccc}\n\\toprule\n & & & \\multicolumn{3}{c}{Error parity: SES gap in $\\hat{Y}-Y$} & \\\\\n"
+            f.write(_wrap("\\begin{tabular}{lccccc}\n\\toprule\n & & & \\multicolumn{3}{c}{SES gap in $\\hat{Y}-Y$ (disadv.\\ $-$ not)} \\\\\n"
                           "\\cmidrule(lr){4-6}\nModel & QWK $\\uparrow$ & MAE $\\downarrow$ & "
                           + " & ".join(lab for _, lab in GAPS) + " \\\\\n\\midrule\n" + "\n".join(lines)
                           + "\n\\bottomrule\n\\end{tabular}\n"))
@@ -266,8 +265,69 @@ def build(res_dir, fig_dir):
         fig.tight_layout(); fig.savefig(os.path.join(fig_dir, "fairness_frontier.pdf")); plt.close(fig)
         summary["frontier_val"] = {t: {"qwk": V[t]["qwk"], "gap_cond": V[t]["gap_cond"]} for t in pts}
 
-    with open(os.path.join(res_dir, "numbers.tex"), "w") as f:
-        f.write(f"\\newcommand{{\\NTest}}{{{len(test_meta):,}}}\n"
-                f"\\newcommand{{\\HumanGap}}{{{data_sum['dis']['score_mean'] - data_sum['not']['score_mean']:+.2f}}}\n")
+    _write_numbers(res_dir, data_sum, test_meta, M, V, summary)
     json.dump(summary, open(os.path.join(res_dir, "summary.json"), "w"), indent=2, default=float)
     print(f"report: {len(runs)} runs -> tables in {res_dir}, figures in {fig_dir}")
+
+
+def _write_numbers(res_dir, data_sum, test_meta, M, V, summary):
+    """LaTeX macros for every number quoted in the text; runs not yet finished render as \\pend."""
+    mac = {}
+    f3 = lambda x: f"{x:.3f}"
+    sg = lambda x: f"${x:+.3f}$"
+    ci = lambda m, k: f"$[{m[k + '_lo']:+.3f}, {m[k + '_hi']:+.3f}]$"
+    n_flag = data_sum["dis"]["n"] + data_sum["not"]["n"]
+    mac.update(NEssays=f"{data_sum['all']['n']:,}", NTest=f"{len(test_meta):,}",
+               NTestDis=f"{int((test_meta.ses_dis == 1).sum()):,}", NTestNot=f"{int((test_meta.ses_dis == 0).sum()):,}",
+               FlagPct=f"{100 * n_flag / data_sum['all']['n']:.1f}", DisPct=f"{100 * data_sum['dis']['n'] / n_flag:.1f}",
+               HumanGap=f"{abs(data_sum['dis']['score_mean'] - data_sum['not']['score_mean']):.2f}",
+               HumanDis=f"{data_sum['dis']['score_mean']:.2f}", HumanNot=f"{data_sum['not']['score_mean']:.2f}",
+               WordsDis=f"{data_sum['dis']['words_median']:.0f}", WordsNot=f"{data_sum['not']['words_median']:.0f}")
+    if "misspell_per100" in data_sum["dis"]:
+        mac.update(MisspellDis=f"{data_sum['dis']['misspell_per100']:.1f}", MisspellNot=f"{data_sum['not']['misspell_per100']:.1f}")
+
+    def run_macros(prefix, m, v=None):
+        out = {f"{prefix}QWK": f3(m["qwk"]), f"{prefix}MAE": f3(m["mae"]),
+               f"{prefix}QWKDis": f3(m["qwk_dis"]), f"{prefix}QWKNot": f3(m["qwk_not"])}
+        for k, name in [("gap_raw", "Raw"), ("gap_score", "Score"), ("gap_cond", "Cond"), ("gap_calib", "Calib")]:
+            if k in m:
+                out[f"{prefix}Gap{name}"] = sg(m[k]); out[f"{prefix}Gap{name}CI"] = ci(m, k)
+        if v is not None:
+            out[f"{prefix}ValQWK"] = f3(v["qwk"])
+        return out
+    for t, pre in [("hand", "Bone"), ("tfidf", "Btwo"), ("headtail_seed42", "HT"), ("spellfix_seed42", "SF"),
+                   ("reweight_seed42", "RW"), ("calib", "Cal"), ("adv0.5_seed42", "Adv"), (REF, "Ref")]:
+        if t in M:
+            mac.update(run_macros(pre, M[t], V.get(t)))
+    if "tfidf" in M and "probe_auc" in M["tfidf"]:
+        mac["BtwoProbeAUC"] = f3(M["tfidf"]["probe_auc"])
+    if "main" in summary:
+        s = summary["main"]
+        mac.update(NSeeds=str(len(s["seeds"])), MainQWK=f3(s["qwk_mean"]), MainMAE=f3(s["mae_mean"]),
+                   MainQWKsd=f3(s["qwk_sd"]) if s["qwk_sd"] is not None else "--",
+                   MainQWKDis=f3(s["qwk_dis"]), MainQWKNot=f3(s["qwk_not"]))
+        for k, name in [("gap_raw", "Raw"), ("gap_score", "Score"), ("gap_cond", "Cond"), ("gap_calib", "Calib")]:
+            mac[f"MainGap{name}"] = sg(s[k]); mac[f"MainGap{name}CI"] = ci(s, k)
+        gc = [v["gap_cond"] for v in s["per_seed"].values()]
+        mac["MainGapCondMin"], mac["MainGapCondMax"] = sg(min(gc)), sg(max(gc))
+    if REF in M and "reweight_seed42" in M:
+        dq = M["reweight_seed42"]["qwk"] - M[REF]["qwk"]
+        dg = abs(M[REF]["gap_cond"]) - abs(M["reweight_seed42"]["gap_cond"])
+        mac["RWDeltaQWK"] = f"{dq:+.3f}"
+        mac["RWGapClosed"] = f"{dg:.3f}"
+        mac["RWGapClosedPct"] = f"{100 * dg / abs(M[REF]['gap_cond']):.0f}" if M[REF]["gap_cond"] else "--"
+    if "share_over_512_tokens" in summary:
+        o = summary["share_over_512_tokens"]
+        mac.update(OverDis=f"{100 * o['dis']:.0f}", OverNot=f"{100 * o['not']:.0f}", OverAll=f"{100 * o['all']:.0f}")
+    if "largest50_score_counts" in summary:
+        c = summary["largest50_score_counts"]
+        mac.update(BigOne=str(c.get(1, 0)), BigHigh=str(c.get(5, 0) + c.get(6, 0)))
+    sl = summary.get("ses_ell_slice", {})
+    for key, pre in [(f"{REF}|Disadv., ELL", "SliceDisEll"), (f"{REF}|Disadv., not ELL", "SliceDisNoEll"),
+                     (f"{REF}|Not disadv., ELL", "SliceNotEll"), (f"{REF}|Not disadv., not ELL", "SliceNotNoEll")]:
+        if key in sl:
+            mac[f"{pre}MAE"] = f3(sl[key]["mae"]); mac[f"{pre}Err"] = sg(sl[key]["mean_err"]); mac[f"{pre}N"] = str(sl[key]["n"])
+    with open(os.path.join(res_dir, "numbers.tex"), "w") as f:
+        f.write("% generated by code/fairaes/report.py -- do not edit\n")
+        for k, v in mac.items():
+            f.write(f"\\renewcommand{{\\{k}}}{{{v}}}\n")

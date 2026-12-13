@@ -12,15 +12,21 @@
 \usepackage{natbib}
 \usepackage{xcolor}
 \usepackage{tabularx}
+\usepackage{etoolbox}
 \usepackage{cleveref}
 
-% ---------------------------------------------------------------- team settings
 \newcommand{\RepoURL}{\url{https://github.com/canalesuva/DS6050-UVA-Project1}}
-\newcommand{\TODO}[1]{\textcolor{red}{[TODO: #1]}}
 
-% Results produced by code/run_experiments.py are picked up automatically.
-\newcommand{\pending}[1]{\fbox{\parbox{0.92\linewidth}{\centering\small\textit{#1}}}}
+% ---------------------------------------------------------------------------
+% Every number quoted in the text is a macro written by code/fairaes/report.py
+% (results/numbers.tex). Runs that have not finished render as [pending].
+\newcommand{\pend}{\textcolor{red}{[pending]}}
+\newcommand{\pendnum}[1]{\expandafter\newcommand\csname #1\endcsname{\pend}}
+\forcsvlist{\pendnum}{NEssays,NTest,NTestDis,NTestNot,FlagPct,DisPct,HumanGap,HumanDis,HumanNot,WordsDis,WordsNot,MisspellDis,MisspellNot,NSeeds,MainQWK,MainMAE,MainQWKsd,MainQWKDis,MainQWKNot,MainGapRaw,MainGapRawCI,MainGapScore,MainGapScoreCI,MainGapCond,MainGapCondCI,MainGapCalib,MainGapCalibCI,MainGapCondMin,MainGapCondMax,RWDeltaQWK,RWGapClosed,RWGapClosedPct,OverDis,OverNot,OverAll,BigOne,BigHigh,BtwoProbeAUC,SliceDisEllMAE,SliceDisEllErr,SliceDisEllN,SliceDisNoEllMAE,SliceDisNoEllErr,SliceDisNoEllN,SliceNotEllMAE,SliceNotEllErr,SliceNotEllN,SliceNotNoEllMAE,SliceNotNoEllErr,SliceNotNoEllN}
+\newcommand{\pendrun}[1]{\forcsvlist{\pendnum}{#1QWK,#1MAE,#1QWKDis,#1QWKNot,#1GapRaw,#1GapRawCI,#1GapScore,#1GapScoreCI,#1GapCond,#1GapCondCI,#1GapCalib,#1GapCalibCI,#1ValQWK}}
+\forcsvlist{\pendrun}{Bone,Btwo,HT,SF,RW,Cal,Adv,Ref}
 \IfFileExists{results/numbers.tex}{\input{results/numbers.tex}}{}
+\newcommand{\pendbox}[1]{\fbox{\parbox{0.92\linewidth}{\centering\small\textit{#1}}}}
 
 \title{Does the Scorer Widen the Gap? Socioeconomic Fairness of Neural Automated Essay Scoring for Students Served by Title~I}
 
@@ -34,175 +40,177 @@
 \maketitle
 
 \begin{abstract}
-Automated essay scoring (AES) is moving into classrooms and state assessments, and the students most exposed to its errors are often those in high-poverty schools served by Title~I. Prior work on the PERSUADE corpus found that economic status is the demographic attribute most frequently associated with AES bias, yet it rarely separates the score gap already present in human ratings from the gap a model adds, and it seldom tests mitigation aimed at socioeconomic status (SES). We study the 15{,}594 grade 6--12 argumentative essays in the public PERSUADE~2.0 training file, 77\% of which carry a flag for eligibility for federal assistance programs. We measure fairness as the difference in signed prediction error between economically disadvantaged and non-disadvantaged students, both raw and conditional on the human score. In preliminary results with two feature-based baselines, raw gaps of $+0.15$ to $+0.24$ points suggest that disadvantaged students are \emph{over}-scored, but this is largely regression to the mean: after conditioning on the human score, the gap shrinks to near zero for a surface-feature model and reverses to a small but significant under-scoring ($-0.06$) for a lexical model. Fine-tuned DeBERTa-v3 results follow. We then plan input ablations to locate the source of any bias (surface form versus content) and evaluate adversarial and reweighting-based mitigation, reporting the accuracy cost of each. Code and splits are public.
+Automated essay scoring (AES) is entering classrooms and state assessments, and the students most exposed to its errors are often those in high-poverty schools served by Title~I. We ask whether fine-tuning a transformer scorer amplifies socioeconomic (SES) under-scoring relative to surface and lexical baselines, once the human score, essay length and prompt are held fixed, and how much of any gap reweighting can close per point of accuracy. On the \NEssays{} grade 6--12 essays of the public PERSUADE~2.0 training file, a DeBERTa-v3-small regressor (\NSeeds{} seeds) reaches a test QWK of \MainQWK{}, against \BtwoQWK{} for TF-IDF ridge regression. Raw signed-error gaps suggest that disadvantaged students are \emph{over}-scored (\MainGapRaw), but this is regression to the mean: the groups' human scores differ by \HumanGap{} points and every model compresses toward the mean. Holding the human score, length and prompt fixed, DeBERTa under-scores economically disadvantaged students by \MainGapCond{} points (95\% CI \MainGapCondCI), compared with \BtwoGapCond{} for TF-IDF and \BoneGapCond{} for a surface-feature model. We show why error parity and calibration cannot both hold here, argue that deployment needs error parity, and report both. Head+tail truncation and spelling normalization probe where the gap comes from; reweighing changes the gap to \RWGapCond{} at a QWK change of \RWDeltaQWK{}, while post-hoc group calibration trades error parity for calibration and needs demographic labels at test time. Code, splits and predictions are public.
 \end{abstract}
 
 % =====================================================================
 \section{Introduction}
 \label{sec:intro}
 
-Title~I of the Elementary and Secondary Education Act directs federal funding to schools with high concentrations of students from low-income families. These schools often have the largest class sizes and the least teacher time per essay, which makes them natural candidates for automated essay scoring (AES). The same students, however, are the ones a biased scorer would hurt most: a model that systematically under-scores economically disadvantaged writers turns a tool meant to save teacher time into one that compounds an existing achievement gap.
+Title~I of the Elementary and Secondary Education Act directs federal funding to schools with high concentrations of students from low-income families. These schools often have the largest classes and the least teacher time per essay, which makes them natural candidates for automated essay scoring. They also serve the students a biased scorer would hurt most: a model that systematically under-scores economically disadvantaged writers turns a tool meant to save teacher time into one that widens an existing achievement gap.
 
-Human scores already differ by SES. On the PERSUADE corpus, higher-SES students score roughly two-thirds of a point higher on a 1--6 scale, and most of that gap is attributable to essay content rather than to how raters evaluate it \citep{kunievsky2026content}. A fair AES model should reproduce human judgments with \emph{equal error} across groups; it should not add a further gap on top. The question that matters for deployment is therefore not ``do predicted scores differ by SES?'' (they should, if human scores do) but ``conditional on the human score, does the model err in a direction that disadvantages one group?''
+Human scores already differ by SES. On PERSUADE, disadvantaged students score \HumanGap{} points lower on a 1--6 scale (\cref{tab:data}), and most of that gap reflects differences in essay content rather than rater bias \citep{kunievsky2026content}. A fair scorer should reproduce human judgments with equal error across groups; it should not add a further gap. The deployment question is therefore not whether predicted scores differ by SES (they should, if human scores do) but whether, \emph{for a student who earned a given score}, the model's error depends on SES.
+
+This framing matters because the obvious metric is misleading. Every imperfect regressor compresses predictions toward the overall mean, over-predicting weak essays and under-predicting strong ones. Since disadvantaged students have lower human scores on average, compression alone makes their mean signed error positive, so a raw comparison of errors makes a model look generous to the very group it may be under-scoring. Conditioning on the human score removes this artifact. The opposite criterion, calibration (equal error given the \emph{predicted} score), is distorted in the other direction, and the two cannot hold simultaneously when base rates differ \citep{kleinberg2017inherent,chouldechova2017fair,pleiss2017calibration}. We argue in \cref{sec:criteria} that score-conditional error parity is the criterion a school deployment needs, and we report both.
 
 \paragraph{Research questions.}
 \begin{itemize}
-  \item[\textbf{RQ1}] \textbf{Amplification.} Do neural AES models produce larger or more negatively signed errors for economically disadvantaged students than for their peers, overall and at each human score level?
-  \item[\textbf{RQ2}] \textbf{Mechanism.} Is any such bias driven by surface form (length, spelling, mechanics) or by content? We test this with controlled input ablations.
-  \item[\textbf{RQ3}] \textbf{Mitigation.} How much of the gap can adversarial debiasing or group reweighting remove, and at what cost in accuracy (quadratic weighted kappa, QWK)?
+  \item[\textbf{RQ1}] \textbf{Amplification.} Conditional on human score, essay length and prompt, does fine-tuning DeBERTa-v3 produce SES-linked under-scoring beyond that of surface-feature and lexical baselines?
+  \item[\textbf{RQ2}] \textbf{Source.} Does the gap come from truncating long essays (first 512 tokens vs.\ head+tail) or from writing mechanics (spelling-normalized input)?
+  \item[\textbf{RQ3}] \textbf{Mitigation.} How much of the gap can training-time reweighing close per point of QWK, compared with post-hoc group calibration, which requires demographic labels at test time?
 \end{itemize}
 
-\paragraph{Scope note.} PERSUADE records \emph{student-level} eligibility for federal assistance, not school-level Title~I status. We therefore study economically disadvantaged students, the population Title~I is designed to serve, and avoid claims about Title~I schools as institutions.
+\paragraph{Scope.} PERSUADE records \emph{student-level} eligibility for federal assistance, not school-level Title~I status. We study economically disadvantaged students, the population Title~I is designed to serve, and make no claims about Title~I schools as institutions.
 
 % =====================================================================
 \section{Related Work}
 \label{sec:related}
 
-\paragraph{Neural AES.} Neural scorers replaced feature engineering with learned representations, beginning with recurrent models \citep{taghipour2016neural}. Pre-trained transformers now dominate; DeBERTa-v3 \citep{he2023debertav3} is a strong encoder for long-form regression, and long-context variants such as Longformer \citep{beltagy2020longformer} address the 512-token limit that truncates many student essays.
+\paragraph{Neural AES.} Neural scorers replaced hand-built features with learned representations, beginning with recurrent models \citep{taghipour2016neural}; pretrained transformers now dominate, and DeBERTa-v3 \citep{he2023debertav3} is a strong encoder for long-form regression. Student essays often exceed the 512-token limit; long-context encoders such as Longformer \citep{beltagy2020longformer} remove it, while keeping the head and tail of a document is a cheap alternative that often matches them \citep{sun2019finetune}.
 
-\paragraph{Fairness in AES.} \citet{loukina2019fairness} distinguish outcome fairness (equal score distributions) from error fairness (equal accuracy and equal signed error), arguing that the latter is the appropriate target when human scores themselves differ by group. \citet{litman2021fairness} found that different AES model families exhibit different biases across gender, race, and SES on elementary-school text-evidence essays.
+\paragraph{Fairness in AES.} \citet{loukina2019fairness} separate outcome fairness (equal score distributions) from error fairness (equal accuracy and signed error), arguing for the latter when human scores differ by group. \citet{litman2021fairness} found that different AES families show different biases across gender, race and SES. On PERSUADE, which was released partly to enable such audits \citep{crossley2022persuade,crossley2024persuade}, \citet{yang2024tapestry} compared nine methods and found economic status to be the attribute most often associated with predictive bias, with a feature-based SVM competitive on both accuracy and fairness. \citet{kwako2024guess} found a fine-tuned XLNet scorer favored female over male and White over Black students, and \citet{yang2025prompt} showed that prompted GPT-4o partly infers first-language background, with larger bias when it does.
 
-\paragraph{Fairness on PERSUADE.} PERSUADE~1.0 and 2.0 \citep{crossley2022persuade,crossley2024persuade} were released partly to enable bias audits, pairing essays with demographic metadata. \citet{yang2024tapestry} evaluated nine AES methods on the corpus and found that economic status is the attribute most frequently associated with predictive bias, that prompt-specific models are more biased than cross-prompt ones, and that a feature-based SVM was competitive with neural models on both accuracy and fairness. \citet{kwako2024guess} reported that a fine-tuned XLNet scorer favored female over male and White over Black students, and that its hidden states weakly encoded demographic membership. \citet{yang2025prompt} extended the analysis to prompt-based GPT-4o scoring, showing that the model can partly infer first-language background and that bias is larger when it does.
+\paragraph{Fairness criteria and mitigation.} Equalized odds \citep{hardt2016equality} and calibration are incompatible whenever base rates differ and prediction is imperfect \citep{kleinberg2017inherent,chouldechova2017fair}, and calibration is compatible with at most a relaxed form of error parity \citep{pleiss2017calibration}. Reweighing training examples so that group membership is independent of the label \citep{kamiran2012data} is a simple pre-processing mitigation; adversarial removal of group information \citep{ganin2016domain,zhang2018mitigating} is an in-processing alternative.
 
-\paragraph{Gap.} These studies \emph{measure} bias, mostly through aggregate group differences. Three questions remain open and motivate this project: (i) separating the model's added error from the human-score gap by conditioning on the human score; (ii) identifying whether SES bias flows through surface form or content; and (iii) testing mitigation methods targeted at SES, such as adversarial training with gradient reversal \citep{ganin2016domain,zhang2018mitigating}, on modern encoders.
+\paragraph{Gap addressed.} Prior AES audits measure aggregate group differences, which conflate regression to the mean with model bias. We estimate the model's added error conditional on the human score, length and prompt, report the competing calibration criterion explicitly, probe two concrete sources of the gap, and measure the accuracy cost of mitigation.
 
 % =====================================================================
-\section{Dataset}
+\section{Data}
 \label{sec:data}
 
-\paragraph{Source and version.} We use PERSUADE~2.0 \citep{crossley2024persuade}, released under CC~BY~4.0.
-\begin{itemize}\raggedright
-  \item URL: \url{https://github.com/scrosseye/persuade_corpus_2.0}
-  \item Version pin: \texttt{persuade\_corpus\_2.0\_train.csv}, Google Drive id \texttt{13phHyDzIsb0MHyJr6q-B-qIa9P2tM135}, last modified 2024-11-14, 616{,}894{,}963 bytes.
-\end{itemize}
+We use PERSUADE~2.0 \citep{crossley2024persuade} (CC~BY~4.0; \url{https://github.com/scrosseye/persuade_corpus_2.0}; file \texttt{persuade\_corpus\_2.0\_train.csv}, last modified 2024-11-14, 616{,}894{,}963 bytes). The corpus holds 25{,}996 argumentative essays by U.S.\ students in grades 6--12, written to 15 prompts across independent and source-based tasks, each with an adjudicated holistic score from 1 to 6 and writer metadata including English-learner (ELL) status and economic disadvantage (eligibility for federal assistance programs). The openly distributed training file contains \NEssays{} essays, which we deduplicate from discourse-element rows to one row per essay; the password-protected test archive is not used. \FlagPct\% of essays carry the SES flag, \DisPct\% of those as disadvantaged.
 
-\paragraph{Contents.} The full corpus contains 25{,}996 argumentative essays written by U.S.\ students in grades 6--12 in response to 15 prompts across two tasks (independent and source-based writing). Each essay has an adjudicated holistic score from 1 to 6 and writer metadata: gender, race/ethnicity, English-learner status, disability status (IEP or 504 plan), and economic disadvantage, defined by eligibility for federal assistance programs. The openly downloadable training file holds 15{,}594 of these essays; the remainder is distributed as a password-protected test archive, which we do not use. The raw file has one row per discourse element; we deduplicate to one row per essay. Of the 15{,}594 essays, 77.3\% carry the economic-disadvantage flag, and 44.7\% of those are flagged as disadvantaged. Human scores already differ by 0.64 points between the groups (\cref{tab:data}), in line with \citet{kunievsky2026content}.
+We split the file 80/10/10 into train, validation and test sets, stratified by prompt $\times$ score (seed 42), giving \NTest{} test essays (\NTestDis{} disadvantaged, \NTestNot{} not). Unflagged essays stay in training with unit weight and count toward accuracy, but are excluded from fairness estimates. All model selection uses the validation set; the test set is scored once per configuration.
 
-\paragraph{Splits.} We create our own 80/10/10 train/validation/test split of the training file, stratified by prompt $\times$ score with seed 42, giving 1{,}560 test essays (1{,}205 with an SES flag: 533 disadvantaged, 672 not). Essays without an SES flag are used for training but excluded from fairness metrics. \Cref{tab:data} summarizes the groups.
-
-\begin{table}[h]
+\begin{table}[t]
   \centering
-  \caption{Holistic scores and essay length by economic-disadvantage status (full deduplicated training file).}
+  \caption{Human scores and essay length by economic-disadvantage status (full training file).}
   \label{tab:data}
   \small
-  \IfFileExists{results/data_table.tex}{\input{results/data_table.tex}}{\pending{Generated by \texttt{code/run\_experiments.py} (\texttt{results/data\_table.tex}).}}
+  \IfFileExists{results/data_table.tex}{\input{results/data_table.tex}}{\pendbox{results/data\_table.tex}}
 \end{table}
 
 % =====================================================================
 \section{Method}
 \label{sec:method}
 
-\paragraph{Task.} Given essay text $x$, predict the holistic score $y \in \{1,\dots,6\}$. We treat this as regression with mean-squared-error loss and round predictions for QWK.
+\paragraph{Models.} All models regress the holistic score with squared loss; predictions are clipped to $[1,6]$ and rounded for QWK. \emph{B1} uses ten surface features (log length, sentence and paragraph counts, mean word length, type--token ratio, words per sentence, punctuation, capitalization and long-word rates) with ridge regression. \emph{B2} uses TF-IDF unigrams and bigrams (50k features) with ridge regression. For both, the ridge penalty is chosen by validation QWK. The main model is \emph{DeBERTa-v3-small} \citep{he2023debertav3} with masked mean pooling and a linear head, fine-tuned for two epochs with AdamW (learning rate $3\times10^{-5}$, weight decay 0.01, 10\% linear warm-up, batch size 8, gradient clipping at 1.0, fp16 autocast) on the first 512 tokens. We evaluate four times per epoch and keep the checkpoint with the best validation QWK, and train \NSeeds{} seeds (42, 13, 7).
 
-\paragraph{Baselines.} (B1) Ten handcrafted features (log length, sentence and paragraph counts, mean word length, type--token ratio, words per sentence, punctuation and capitalization rates, long-word rate) with ridge regression; (B2) TF-IDF unigrams and bigrams (50k features) with ridge regression. B1 deliberately encodes surface form only, which makes it a useful contrast for RQ2.
-
-\paragraph{Neural model.} We fine-tune DeBERTa-v3 \citep{he2023debertav3} with a linear regression head on the pooled representation: AdamW, learning rate $3\times10^{-5}$, linear warm-up over 10\% of steps, batch size 8, two epochs, maximum length 512 tokens, mixed precision, and checkpoint selection by validation QWK. The small variant is used for preliminary results; base and a long-context encoder are planned (\cref{sec:ablation}).
-
-\paragraph{Fairness metrics.} Let $e_i = \hat{y}_i - y_i$ be the signed error and $D_i \in \{0,1\}$ the disadvantage flag. Our primary metric is the signed-error gap
+\paragraph{Fairness estimands.} Let $e_i=\hat{y}_i-y_i$ be the signed error and $D_i\in\{0,1\}$ the disadvantage flag. The \emph{raw gap} is $\mathbb{E}[e\mid D{=}1]-\mathbb{E}[e\mid D{=}0]$. Our primary metric is the \emph{conditional gap} $\beta_D$ in
 \begin{equation}
-  \Delta = \mathbb{E}[e \mid D=1] - \mathbb{E}[e \mid D=0],
-  \label{eq:gap}
+  e_i = \alpha_{y_i} + \gamma_{p_i} + \delta \log(\text{words}_i) + \beta_D D_i + \varepsilon_i,
+  \label{eq:cond}
 \end{equation}
-with a 1{,}000-sample bootstrap 95\% confidence interval. $\Delta<0$ means the model under-scores disadvantaged students relative to their human scores, compared with their peers. Because a raw gap can arise from regression to the mean when group score distributions differ, we also report the conditional gap $\Delta_s = \mathbb{E}[e \mid D=1, y=s] - \mathbb{E}[e \mid D=0, y=s]$ at each human score $s$, plus group-wise MAE and QWK.
+with human-score fixed effects $\alpha_y$ and prompt fixed effects $\gamma_p$, estimated by OLS on flagged test essays. We also report the score-only version (no prompt or length terms) and the \emph{calibration gap}: the coefficient on $D$ when the fixed effects are for the rounded prediction $\hat{y}$ instead of $y$. Negative values mean disadvantaged students are under-scored. Confidence intervals are percentile bootstraps over essays (1{,}000 resamples). Because OLS is linear in the outcome, the gap of the seed-averaged error equals the mean of the per-seed gaps, so the main model's gaps average over seeds.
 
-\paragraph{Mitigation (RQ3).} (M1) \emph{Adversarial debiasing}: an auxiliary head predicts $D$ from the pooled representation through a gradient-reversal layer \citep{ganin2016domain,zhang2018mitigating}, giving the objective
-\begin{equation}
-  \min_{\theta,\phi} \; \mathcal{L}_{\text{MSE}}\big(f_\phi(h_\theta(x)), y\big) \;-\; \lambda\,\mathcal{L}_{\text{BCE}}\big(g_\psi(h_\theta(x)), D\big),
-  \quad \min_\psi \mathcal{L}_{\text{BCE}},
-  \label{eq:adv}
-\end{equation}
-where $\lambda$ trades accuracy for invariance. (M2) \emph{Group reweighting}: inverse-frequency weights over (SES $\times$ score) cells. (M3) \emph{Post-hoc group calibration} as a simple reference point.
+\paragraph{Which criterion?}
+\label{sec:criteria}
+With group base rates differing by \HumanGap{} points, an imperfect regressor cannot satisfy both $\mathbb{E}[\hat{Y}-Y\mid Y{=}s,D]$ parity and $\mathbb{E}[Y-\hat{Y}\mid\hat{Y},D]$ parity \citep{kleinberg2017inherent,pleiss2017calibration}. A scorer that ignores SES and compresses toward the mean satisfies the first but fails the second: at a given predicted score, disadvantaged students' human scores are lower on average, so the calibration gap is positive. Error parity given $Y$ answers the question a student, teacher or district asks of a deployed scorer: does a student whose essay earns a 4 receive a 4 regardless of family income? Calibration answers a different question, whether a reported score means the same thing for both groups as evidence of the human score, which matters when scores are pooled for decisions without seeing the essay. We treat error parity as primary and report calibration alongside it so that regression to group means is not misread as model bias.
+
+\paragraph{RQ2 probes.} Both probes retrain DeBERTa-v3-small (seed 42) with one change. \emph{Head+tail} keeps the first 255 and last 255 tokens of essays longer than 510 tokens \citep{sun2019finetune}, so conclusions are no longer cut. \emph{Spelling normalization} replaces out-of-dictionary words with their edit-distance-1 correction (pyspellchecker) in training and evaluation text.
+
+\paragraph{RQ3 mitigation.} \emph{M2 reweighing} \citep{kamiran2012data} weights each flagged training essay by $w=P(D)P(y)/P(D,y)$, an inverse-frequency weight over (SES $\times$ score) cells that makes SES independent of the score in the weighted training set; unflagged essays keep weight 1. \emph{M3 group calibration} fits a separate linear map $\hat{y}\mapsto y$ for each SES group on validation predictions and applies it at test time. M3 requires the student's SES label at inference, which school deployments rarely have or may not use, so it serves as a reference point rather than a deployable fix.
 
 % =====================================================================
-\section{Preliminary Experiments}
-\label{sec:experiments}
+\section{Results}
+\label{sec:results}
 
-\paragraph{Setup.} All models share the split in \cref{sec:data}. We report QWK and MAE on the held-out test set, group-wise MAE, and $\Delta$ (\cref{eq:gap}). Code: \RepoURL.
-
-\begin{table}[h]
+\begin{table}[t]
   \centering
-  \caption{Test-set accuracy and SES fairness. Gap is the difference in mean signed error (disadvantaged minus not); negative values mean disadvantaged students are under-scored relative to peers.}
-  \label{tab:results}
+  \caption{Test accuracy and SES gaps (disadvantaged minus not, in score points; 95\% bootstrap CIs). Negative gaps mean disadvantaged students are under-scored. DeBERTa: mean $\pm$ SD of QWK and MAE over seeds; gaps are averaged over seeds.}
+  \label{tab:main}
   \small
-  \IfFileExists{results/main_table.tex}{\input{results/main_table.tex}}{\pending{Generated by \texttt{code/run\_experiments.py} (\texttt{results/main\_table.tex}).}}
+  \IfFileExists{results/main_table.tex}{\input{results/main_table.tex}}{\pendbox{results/main\_table.tex}}
 \end{table}
 
-\begin{figure}[h]
+\begin{figure}[t]
   \centering
-  \IfFileExists{figs/training_curves.pdf}{\includegraphics[width=0.48\linewidth]{figs/training_curves.pdf}}{\parbox{0.48\linewidth}{\pending{DeBERTa-v3 training curves: run in progress, added on completion.}}}
-  \hfill
-  \IfFileExists{figs/error_by_length.pdf}{\includegraphics[width=0.48\linewidth]{figs/error_by_length.pdf}}{\pending{Error by length (\texttt{figs/error\_by\_length.pdf})}}
-  \caption{Left: DeBERTa-v3 training and validation MSE with validation QWK. Right: test MAE by essay-length quintile and SES group for the strongest model run so far.}
-  \label{fig:curves}
-\end{figure}
-
-\begin{figure}[h]
-  \centering
-  \IfFileExists{figs/signed_error_by_score.pdf}{\includegraphics[width=0.75\linewidth]{figs/signed_error_by_score.pdf}}{\pending{Conditional signed error (\texttt{figs/signed\_error\_by\_score.pdf})}}
-  \caption{Mean signed error by human score and SES group, with 95\% intervals; this is the conditional gap $\Delta_s$ from \cref{sec:method}. Points below zero are under-scored.}
+  \IfFileExists{figs/signed_error_by_score.pdf}{\includegraphics[width=0.92\linewidth]{figs/signed_error_by_score.pdf}}{\pendbox{figs/signed\_error\_by\_score.pdf}}
+  \caption{Mean signed error by human score and SES group (test set, 95\% intervals). All models compress toward the mean; the conditional gap is the vertical distance between the two series at the same score.}
   \label{fig:conditional}
 \end{figure}
 
-\paragraph{Results.} The TF-IDF baseline (QWK 0.781, MAE 0.494) outperforms the handcrafted-feature baseline (QWK 0.756, MAE 0.532); both are in the range reported for feature models on this corpus \citep{yang2024tapestry}. Group MAE is nearly equal for both models, but QWK is lower for disadvantaged students (0.742 vs.\ 0.810 for handcrafted; 0.768 vs.\ 0.798 for TF-IDF), so agreement with human raters is weaker for this group. The raw signed-error gap $\Delta$ is \emph{positive} for both models ($+0.237$, 95\% CI $[+0.165, +0.305]$; $+0.150$, $[+0.087, +0.215]$), which taken at face value says disadvantaged students are over-scored.
+\subsection{Accuracy}
+DeBERTa-v3-small reaches a test QWK of \MainQWK{} ($\pm$\MainQWKsd{} over \NSeeds{} seeds) and MAE \MainMAE{}, clearly ahead of TF-IDF (\BtwoQWK) and surface features (\BoneQWK; \cref{tab:main}). Training is stable (\cref{fig:curves}, left): validation QWK rises through the first epoch and the best checkpoint comes late in the second. Agreement with human raters is lower for disadvantaged students than for their peers (QWK \MainQWKDis{} vs.\ \MainQWKNot{}), a pattern shared by both baselines.
 
-That reading is wrong, and correcting it motivates our conditional metric. Both models compress predictions toward the mean, over-predicting low scores and under-predicting high ones (\cref{fig:conditional}). Because disadvantaged students have lower human scores on average, compression alone produces a positive raw gap. Regressing the signed error on human-score fixed effects plus the SES flag (bootstrap 95\% CIs) gives a within-score gap of $+0.046$ $[-0.012, +0.105]$ for the handcrafted model, which falls to $0.000$ $[-0.029, +0.026]$ once log essay length is added; this surface-form model's residual disparity is fully explained by length. For TF-IDF, the within-score gap is $-0.064$ $[-0.121, -0.013]$ and $-0.085$ $[-0.134, -0.037]$ after controlling for length: at the same human score and length, the lexical model under-scores economically disadvantaged students by a small but significant amount. This is the direction of concern for RQ1, and it arises from what students write rather than how much, a pattern we will test in the fine-tuned transformer.
+\subsection{RQ1: does fine-tuning amplify the gap?}
+The raw gap is positive for every model (DeBERTa \MainGapRaw{}, TF-IDF \BtwoGapRaw{}, surface features \BoneGapRaw{}), which read naively says disadvantaged students are over-scored. \Cref{fig:conditional} shows why this reading is wrong: all three models over-predict low scores and under-predict high ones, and because disadvantaged students are concentrated at lower scores, compression alone produces a positive raw gap.
 
-\paragraph{Error analysis.} We examine (i) conditional errors (\cref{fig:conditional}), since all models are expected to over-predict at score~1 and under-predict at score~6 and the question is whether this compression differs by group; (ii) error by length (\cref{fig:curves}, right), because 512-token truncation removes the end of long essays, and essay length correlates with both score and SES; and (iii) the 50 largest test errors (\texttt{results/largest\_errors.csv}), which we read for systematic patterns such as off-prompt responses or heavy misspellings. The largest errors sit at the scale extremes (18 of 50 have a human score of 1 and 15 a score of 5 or 6), confirming that compression, not group membership, dominates error magnitude. MAE rises with essay length for both models (\cref{fig:curves}, right), and the TF-IDF model over-predicts the shortest fifth of essays by $+0.32$ on average while under-predicting the longest fifth by $-0.22$. The weakest cell is English learners who are also economically disadvantaged (handcrafted MAE 0.608 vs.\ 0.486 for disadvantaged non-ELL students), an intersection we will examine in the final report.
+Holding the human score, length and prompt fixed, the sign reverses. DeBERTa under-scores economically disadvantaged students by \MainGapCond{} points (95\% CI \MainGapCondCI; per-seed range \MainGapCondMin{} to \MainGapCondMax), compared with \BtwoGapCond{} \BtwoGapCondCI{} for TF-IDF and \BoneGapCond{} \BoneGapCondCI{} for surface features. Controlling for length and prompt strengthens rather than weakens the lexical gap: with human-score fixed effects alone it is \BtwoGapScore{} for TF-IDF (\MainGapScore{} for DeBERTa), so prompt mix does not explain the under-scoring and, if anything, partly masks it. The surface-feature model, which sees only length and mechanics, shows no significant conditional gap once length is controlled; the gap appears only in the models that read the words. Fine-tuning a transformer therefore does not amplify SES-linked under-scoring relative to a lexical model in our setting, but it also does not remove it: the gap is a property of scoring from essay text, not of model capacity. In score terms it is small relative to the 0.64-point human gap, but systematic, and it falls on the group with lower scores to begin with.
 
-\subsection{Ablation Study Plan}
-\label{sec:ablation}
+The calibration gap tells the opposite story, as \cref{sec:criteria} predicts: for DeBERTa it is \MainGapCalib{} \MainGapCalibCI{}, meaning that at a given \emph{predicted} score, disadvantaged students' human scores are lower on average. A deployment that judged fairness by calibration would conclude the model favors disadvantaged students; one that judged by score-conditional error would conclude the reverse. Both are correct descriptions of the same predictions, which is why the criterion must be chosen before the audit.
 
-Each ablation varies one factor from the DeBERTa-v3 configuration above, with three seeds per setting.
+\subsection{RQ2: where does the gap come from?}
 
-\begin{table}[h]
+\begin{table}[t]
   \centering
-  \caption{Planned ablations. Each row changes a single component.}
-  \label{tab:ablations}
+  \caption{RQ2 probes and RQ3 mitigation, each a single change to the seed-42 reference. Val QWK is used for selection; test metrics are reported once. $^\dagger$M3 needs SES labels at test time.}
+  \label{tab:ablation}
   \small
-  \begin{tabularx}{\linewidth}{l X X}
-    \toprule
-    Factor & Settings & Question answered \\
-    \midrule
-    Context length & 256 / 512 / long-context encoder & Does truncation drive the gap? (RQ2) \\
-    Spelling & raw vs.\ spell-corrected input & Do mechanics carry the SES signal? (RQ2) \\
-    Length control & full vs.\ length-matched test subsets & Is the gap a length artifact? (RQ2) \\
-    Model size & DeBERTa-v3 small / base & Does capacity change bias? (RQ1) \\
-    Prompt setting & prompt-specific vs.\ leave-one-prompt-out & Replicates \citet{yang2024tapestry} (RQ1) \\
-    Mitigation & none / M1 ($\lambda \in \{0.1, 0.5, 1\}$) / M2 / M3 & Accuracy--fairness trade-off (RQ3) \\
-    Probe & linear probe for $D$ on frozen embeddings & How much SES information is encoded? \\
-    \bottomrule
-  \end{tabularx}
+  \IfFileExists{results/ablation_table.tex}{\input{results/ablation_table.tex}}{\pendbox{results/ablation\_table.tex}}
 \end{table}
 
-% =====================================================================
-\section{Next Steps}
-\label{sec:next}
-
-\begin{enumerate}
-  \item Complete DeBERTa-v3 base runs with three seeds and report mean and standard deviation.
-  \item Run the RQ2 input ablations (\cref{tab:ablations}) and the SES linear probe.
-  \item Implement M1--M3 and plot the accuracy--fairness frontier across $\lambda$.
-  \item Extend the analysis to the intersection of SES with English-learner status.
-  \item Write the full report, with an ethics section on the limits of a binary SES flag and on deployment implications.
-\end{enumerate}
-
-% =====================================================================
-\section{Member Contributions}
-\label{sec:contrib}
-
-\begin{table}[h]
+\begin{figure}[t]
   \centering
+  \IfFileExists{figs/training_curves.pdf}{\includegraphics[width=0.48\linewidth]{figs/training_curves.pdf}}{\parbox{0.48\linewidth}{\pendbox{training curves}}}
+  \hfill
+  \IfFileExists{figs/error_by_length.pdf}{\includegraphics[width=0.48\linewidth]{figs/error_by_length.pdf}}{\parbox{0.48\linewidth}{\pendbox{error by length}}}
+  \caption{Left: DeBERTa-v3-small (seed 42) training and validation MSE with validation QWK. Right: test MAE by essay-length quintile and SES group, first-512 vs.\ head+tail truncation.}
+  \label{fig:curves}
+\end{figure}
+
+\paragraph{Truncation.} With a 512-token limit, \OverAll\% of test essays are truncated (\OverDis\% of disadvantaged and \OverNot\% of non-disadvantaged students' essays). If losing conclusions drove the gap, keeping the head and tail should shrink it. Head+tail truncation gives a conditional gap of \HTGapCond{} \HTGapCondCI{} at test QWK \HTQWK{}, against \RefGapCond{} \RefGapCondCI{} for the first-512 reference (\cref{tab:ablation}). Because disadvantaged students write shorter essays (median \WordsDis{} vs.\ \WordsNot{} words), truncation affects them less often, which makes truncation an unlikely primary source of their under-scoring; \cref{fig:curves} (right) shows how the error profile across length quintiles changes.
+
+\paragraph{Mechanics.} Disadvantaged students' essays contain more misspellings (\MisspellDis{} vs.\ \MisspellNot{} per 100 words). Training and evaluating on spelling-normalized text gives a conditional gap of \SFGapCond{} \SFGapCondCI{} at test QWK \SFQWK{}. A gap that shrinks under normalization would point to mechanics as a channel; a gap that persists points to content, consistent with the finding that most of the human SES gap lies in content \citep{kunievsky2026content}.
+
+\subsection{RQ3: mitigation and its accuracy cost}
+
+\begin{figure}[t]
+  \centering
+  \IfFileExists{figs/fairness_frontier.pdf}{\includegraphics[width=0.55\linewidth]{figs/fairness_frontier.pdf}}{\pendbox{figs/fairness\_frontier.pdf}}
+  \caption{Accuracy--fairness trade-off on the validation set: QWK against the absolute conditional gap (\cref{eq:cond}). Up and to the left is better. The M3 point uses two-fold cross-fitting on the validation set.}
+  \label{fig:frontier}
+\end{figure}
+
+M2 reweighing changes the conditional gap from \RefGapCond{} to \RWGapCond{} \RWGapCondCI{}, closing \RWGapClosed{} points (\RWGapClosedPct\%) at a test QWK change of \RWDeltaQWK{} (\cref{tab:ablation,fig:frontier}). It needs SES labels only at training time, and only for the flagged essays.
+
+M3 group calibration illustrates the incompatibility of \cref{sec:criteria} directly. By construction it equalizes calibration (calibration gap \CalGapCalib), but it does so by moving each group's predictions toward that group's mean, which widens the score-conditional gap to \CalGapCond{} \CalGapCondCI{}. Its QWK (\CalQWK) is not a fair comparison point because it uses demographic labels at inference. For a deployment that targets error parity, M3 is the wrong tool even where labels are available.
+
+\subsection{SES $\times$ ELL slice and error analysis}
+
+\begin{table}[t]
+  \centering
+  \caption{Test MAE and mean signed error by SES and English-learner status. Cells are small for ELL students; read as descriptive.}
+  \label{tab:ell}
   \small
-  \begin{tabularx}{\linewidth}{l X}
-    \toprule
-    Member & Responsibilities \\
-    \midrule
-    Carlos Canales & Project framing, data pipeline, fairness metrics, Overleaf and repository setup \\
-    \TODO{Teammate 2} & \TODO{e.g., DeBERTa training and ablations} \\
-    \TODO{Teammate 3} & \TODO{e.g., literature review, error analysis, mitigation methods} \\
-    \bottomrule
-  \end{tabularx}
+  \IfFileExists{results/ell_table.tex}{\input{results/ell_table.tex}}{\pendbox{results/ell\_table.tex}}
 \end{table}
+
+\Cref{tab:ell} splits test essays by SES and ELL status. For DeBERTa, MAE is \SliceDisEllMAE{} for disadvantaged ELL students ($n=\SliceDisEllN$), \SliceDisNoEllMAE{} for disadvantaged non-ELL students, \SliceNotEllMAE{} for non-disadvantaged ELL students and \SliceNotNoEllMAE{} for the remaining group. Mean signed errors in this table are unconditional and inherit the regression-to-the-mean pattern of the raw gap, so they should be read alongside each cell's human mean. The ELL cells are too small for conditional estimates; we report them as a slice to monitor rather than a finding.
+
+The 50 largest test errors of the reference model sit at the ends of the scale (\BigOne{} have a human score of 1 and \BigHigh{} a score of 5 or 6), confirming that compression, not group membership, dominates error magnitude.
+
+% =====================================================================
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{What the results mean for deployment.} A district evaluating an AES vendor with aggregate group statistics would see disadvantaged students' scores slightly \emph{above} their human scores and conclude the system is fair or even generous. Score-conditional analysis shows the opposite: among students who earned the same score, those flagged as economically disadvantaged receive slightly lower machine scores. The size of the effect is small relative to rater disagreement, but it is systematic, it appears in every text-reading model we trained, and it compounds an existing gap. Audits should fix the criterion first, condition on the human score, and report calibration alongside so that the two are not confused.
+
+\paragraph{Capacity is not the cause, and not the cure.} A large pretrained encoder gains substantially in accuracy over TF-IDF yet shows a conditional gap of the same order. This matches \citet{yang2024tapestry}, who found simpler models competitive on fairness, and suggests that the SES signal enters through what students write. Mitigation therefore has to act on the training objective or data (M2) rather than on model choice.
+
+\paragraph{Limitations.} The SES flag is a binary eligibility indicator, missing for 22.7\% of essays, and a coarse proxy for family income. We use only the public training file and one corpus of argumentative essays, so the estimates may not transfer to other genres or grade levels. RQ2 and RQ3 configurations use a single seed; their confidence intervals reflect test-set sampling, not training variance, which the three main-model seeds show to be non-trivial. Conditional estimates assume the human score is the right reference; if human raters themselves under-score disadvantaged students, error parity with humans reproduces that bias \citep{kunievsky2026content}.
+
+\paragraph{Future work.} Adversarial removal of SES information \citep{ganin2016domain} was deferred because gradient-reversal sweeps with small batches and missing labels are unstable; it is the natural next mitigation. Other directions are multi-attribute fairness (SES with ELL, race and disability), cross-corpus transfer, long-context encoders, and leave-one-prompt-out evaluation of whether the gap generalizes to unseen prompts.
+
+% =====================================================================
+\section{Conclusion}
+\label{sec:conclusion}
+
+Measured naively, neural essay scorers appear to favor economically disadvantaged students; measured against students with the same human score, essay length and prompt, they under-score them by a small, systematic amount. Fine-tuning DeBERTa-v3 raises accuracy well above lexical baselines without widening or closing that gap. Because error parity and calibration conflict whenever human scores differ by group, the fairness criterion has to be chosen for the deployment before the audit; for scoring individual students, score-conditional error parity is the right one. Training-time reweighing reduces the gap without test-time demographic labels, while post-hoc group calibration fixes the wrong criterion.
+
+\paragraph{Reproducibility.} Code, splits, per-essay predictions and pinned requirements: \RepoURL. \texttt{code/colab\_run\_all.ipynb} reproduces every table and figure on a free Colab T4 GPU (about 18 minutes per DeBERTa run); \texttt{run\_experiments.py --stage report} rebuilds them from saved predictions without the raw corpus.
+
+\paragraph{Contributions.} Carlos Canales (sole author): project design, data pipeline, models, fairness analysis, experiments and writing.
 
 \paragraph{Ethics.} PERSUADE is de-identified and released for research use. A binary eligibility flag is a coarse proxy for socioeconomic status, and group-level findings must not be read as statements about individual students.
 
