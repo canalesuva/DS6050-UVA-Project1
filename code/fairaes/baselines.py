@@ -38,29 +38,44 @@ def _save_run(run_dir, name, cfg, metrics, val, val_pred, te, te_pred):
 
 
 def run_features(df, runs_dir):
-    """Train B1 and B2 on the train split; write runs/hand and runs/tfidf."""
+    """Train B1 and B2 on the train split, choosing the ridge penalty by validation QWK."""
     from sklearn.feature_extraction.text import TfidfVectorizer
     from sklearn.linear_model import LogisticRegression, Ridge
     from sklearn.metrics import roc_auc_score
     from sklearn.pipeline import make_pipeline
     from sklearn.preprocessing import StandardScaler
 
+    from .metrics import qwk, to_int
+
     tr, va, te = (df[df.split == s] for s in ("train", "val", "test"))
 
-    m = make_pipeline(StandardScaler(), Ridge(alpha=1.0)).fit(handcrafted(tr.text), tr.score)
-    pv, pt = m.predict(handcrafted(va.text)), m.predict(handcrafted(te.text))
-    _save_run(os.path.join(runs_dir, "hand"), "Handcrafted + Ridge", {"kind": "features"},
+    def select(fit_predict, alphas):
+        best = max(alphas, key=lambda a: qwk(va.score, to_int(fit_predict(a)[0])))
+        pv, pt = fit_predict(best)
+        return best, pv, pt
+
+    Htr, Hva, Hte = handcrafted(tr.text), handcrafted(va.text), handcrafted(te.text)
+
+    def hand(a):
+        m = make_pipeline(StandardScaler(), Ridge(alpha=a)).fit(Htr, tr.score)
+        return m.predict(Hva), m.predict(Hte)
+    a_h, pv, pt = select(hand, [0.1, 1.0, 10.0, 100.0])
+    _save_run(os.path.join(runs_dir, "hand"), "Handcrafted + Ridge", {"kind": "features_v2", "alpha": a_h},
               fairness_report(te, pt), va, pv, te, pt)
 
     vec = TfidfVectorizer(ngram_range=(1, 2), min_df=3, max_features=50000, sublinear_tf=True)
     Xtr = vec.fit_transform(tr.text)
-    r = Ridge(alpha=3.0).fit(Xtr, tr.score)
-    pv, pt = r.predict(vec.transform(va.text)), r.predict(vec.transform(te.text))
+    Xva, Xte = vec.transform(va.text), vec.transform(te.text)
+
+    def tfidf(a):
+        r = Ridge(alpha=a).fit(Xtr, tr.score)
+        return r.predict(Xva), r.predict(Xte)
+    a_t, pv, pt = select(tfidf, [0.3, 1.0, 3.0, 10.0])
     met = fairness_report(te, pt)
-    # How predictable is SES from the words alone? (reference point for the encoder probes)
+    # How predictable is SES from the words alone? (context for the SES-linked error)
     f_tr, f_te = tr.ses_dis.notna().values, te.ses_dis.notna().values
     clf = LogisticRegression(C=1.0, max_iter=2000).fit(Xtr[f_tr], tr.ses_dis[f_tr])
-    met["probe_auc"] = float(roc_auc_score(te.ses_dis[f_te], clf.predict_proba(vec.transform(te.text[f_te]))[:, 1]))
-    _save_run(os.path.join(runs_dir, "tfidf"), "TF-IDF (1--2 gram) + Ridge", {"kind": "features"},
+    met["probe_auc"] = float(roc_auc_score(te.ses_dis[f_te], clf.predict_proba(Xte[f_te])[:, 1]))
+    _save_run(os.path.join(runs_dir, "tfidf"), "TF-IDF (1--2 gram) + Ridge", {"kind": "features_v2", "alpha": a_t},
               met, va, pv, te, pt)
-    print("features: done")
+    print(f"features: done (ridge alpha: handcrafted={a_h}, tfidf={a_t})")

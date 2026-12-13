@@ -28,19 +28,15 @@ import pandas as pd
 
 from fairaes.data import load_data, make_splits, spellfix
 
-# Ordered by priority: a partial run of the plan still yields a usable paper.
+# Ordered by priority (Milestone II feedback): main model x 3 seeds, M2, two RQ2 probes, then M1 if time.
 PLAN = [
     dict(tag="deberta_s512_seed42"),                              # main model
-    dict(tag="pretrained_probe", epochs=0),                       # probe reference, forward only
-    dict(tag="adv0.5_seed42", adv_lambda=0.5),                    # M1
-    dict(tag="reweight_seed42", reweight=True),                   # M2
-    dict(tag="deberta_s256_seed42", max_len=256),                 # ablation: truncation
-    dict(tag="spellfix_seed42", spellfix=True),                   # ablation: spelling
-    dict(tag="adv0.1_seed42", adv_lambda=0.1),                    # M1 sweep
-    dict(tag="adv1.0_seed42", adv_lambda=1.0),
+    dict(tag="reweight_seed42", reweight=True),                   # M2 reweighing (RQ3)
     dict(tag="deberta_s512_seed13", seed=13),                     # seed variance
     dict(tag="deberta_s512_seed7", seed=7),
-    dict(tag="deberta_base_s512_seed42", model="microsoft/deberta-v3-base"),  # capacity
+    dict(tag="headtail_seed42", trunc="headtail"),                # RQ2 (i): first 512 vs head+tail 256+256
+    dict(tag="spellfix_seed42", spellfix=True),                   # RQ2 (ii): mechanics control
+    dict(tag="adv0.5_seed42", adv_lambda=0.5, probe=True),        # M1, only if time allows
 ]
 
 
@@ -106,6 +102,8 @@ def main():
     ap.add_argument("--tag", default="custom")
     ap.add_argument("--model", default="microsoft/deberta-v3-small")
     ap.add_argument("--max_len", type=int, default=512)
+    ap.add_argument("--trunc", choices=["head", "headtail"], default="head")
+    ap.add_argument("--probe", action="store_true", help="also fit the SES linear probe")
     ap.add_argument("--epochs", type=int, default=2)
     ap.add_argument("--bs", type=int, default=8)
     ap.add_argument("--lr", type=float, default=3e-5)
@@ -134,12 +132,15 @@ def main():
     write_meta(df, res_dir)
     write_environment(res_dir)
 
-    if a.stage == "features" or (a.stage == "plan" and not os.path.exists(os.path.join(runs_dir, "tfidf", "done"))):
+    def features_current():
+        c = os.path.join(runs_dir, "tfidf", "config.json")
+        return os.path.exists(os.path.join(runs_dir, "tfidf", "done")) and json.load(open(c)).get("kind") == "features_v2"
+    if a.stage == "features" or (a.stage == "plan" and not features_current()):
         from fairaes.baselines import run_features
         run_features(df, runs_dir)
         build(res_dir, fig_dir)
     if a.stage == "transformer":
-        spec = dict(tag=a.tag, model=a.model, max_len=a.max_len, epochs=a.epochs, bs=a.bs, lr=a.lr,
+        spec = dict(tag=a.tag, model=a.model, max_len=a.max_len, trunc=a.trunc, probe=a.probe, epochs=a.epochs, bs=a.bs, lr=a.lr,
                     seed=a.seed, adv_lambda=a.adv_lambda, reweight=a.reweight, spellfix=a.spellfix, amp=not a.no_amp)
         run_one(df, spec, runs_dir, data_dir, force=a.force)
         build(res_dir, fig_dir)

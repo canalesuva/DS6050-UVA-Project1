@@ -7,8 +7,10 @@ Mitigation options (RQ3):
     adv_lambda > 0   M1 adversarial debiasing: an MLP adversary predicts the SES flag from the
                      pooled representation through a gradient-reversal layer (Ganin et al., 2016),
                      with the usual 2/(1+exp(-10p))-1 warm-up of the reversal strength.
-    reweight         M2 reweighing (Kamiran & Calders, 2012): weight w = P(D)P(y)/P(D,y), which
-                     makes SES status independent of the human score in the weighted training set.
+    reweight         M2 reweighing (Kamiran & Calders, 2012): inverse-frequency weights over
+                     (SES x score) cells, w = P(D)P(y)/P(D,y), on flagged training essays; unflagged
+                     essays keep weight 1. SES status becomes independent of the score in the
+                     weighted training set.
 
 After training, an SES linear probe (logistic regression on frozen pooled embeddings, AUC on the
 test split) measures how much SES information the representation still encodes. epochs=0 runs
@@ -32,6 +34,7 @@ class RunConfig:
     tag: str
     model: str = "microsoft/deberta-v3-small"
     max_len: int = 512
+    trunc: str = "head"      # 'head' = first max_len tokens; 'headtail' = first and last (max_len-2)/2
     epochs: int = 2
     bs: int = 8
     lr: float = 3e-5
@@ -40,7 +43,7 @@ class RunConfig:
     reweight: bool = False
     spellfix: bool = False
     amp: bool = True          # fp16 autocast on CUDA; falls back to fp32 if training diverges
-    probe: bool = True
+    probe: bool = False       # SES linear probe on pooled embeddings (adds a pass over the train set)
     evals_per_epoch: int = 4
 
 
@@ -125,7 +128,7 @@ def _train_and_eval(df, cfg, run_dir):
     dev = "cuda" if torch.cuda.is_available() else "cpu"
     amp = cfg.amp and dev == "cuda"
     print(f"[{cfg.tag}] device={dev}" + (f" ({torch.cuda.get_device_name(0)})" if dev == "cuda" else "")
-          + f" amp={amp} model={cfg.model} max_len={cfg.max_len} epochs={cfg.epochs}")
+          + f" amp={amp} model={cfg.model} max_len={cfg.max_len} trunc={cfg.trunc} epochs={cfg.epochs}")
 
     try:
         tok = AutoTokenizer.from_pretrained(cfg.model)
@@ -138,7 +141,22 @@ def _train_and_eval(df, cfg, run_dir):
         model.head.bias.fill_(float(tr.score.mean()))
 
     def encode(texts):
-        return tok(list(texts), truncation=True, max_length=cfg.max_len, padding=True, return_tensors="pt")
+        if cfg.trunc == "head":
+            return tok(list(texts), truncation=True, max_length=cfg.max_len, padding=True, return_tensors="pt")
+        # head+tail: keep the opening and the conclusion of long essays (Sun et al., 2019)
+        half = (cfg.max_len - 2) // 2
+        seqs = []
+        for ids in tok(list(texts), add_special_tokens=False, truncation=False)["input_ids"]:
+            if len(ids) > 2 * half:
+                ids = ids[:half] + ids[-half:]
+            seqs.append([tok.cls_token_id] + ids + [tok.sep_token_id])
+        L = max(len(x) for x in seqs)
+        input_ids = torch.full((len(seqs), L), tok.pad_token_id, dtype=torch.long)
+        mask = torch.zeros((len(seqs), L), dtype=torch.long)
+        for i, x in enumerate(seqs):
+            input_ids[i, :len(x)] = torch.tensor(x)
+            mask[i, :len(x)] = 1
+        return {"input_ids": input_ids, "attention_mask": mask}
 
     @torch.no_grad()
     def forward_all(texts, want_emb=False):
@@ -149,7 +167,7 @@ def _train_and_eval(df, cfg, run_dir):
         preds, embs = np.zeros(len(texts)), [None] * len(texts)
         for i in range(0, len(order), cfg.bs * 4):
             idx = order[i:i + cfg.bs * 4]
-            enc = encode([texts[j] for j in idx]).to(dev)
+            enc = {k: v.to(dev) for k, v in encode([texts[j] for j in idx]).items()}
             with torch.autocast(dev, dtype=torch.float16, enabled=amp):
                 z = model.embed(enc["input_ids"], enc["attention_mask"])
                 y = model.head(z).squeeze(-1)
@@ -175,7 +193,7 @@ def _train_and_eval(df, cfg, run_dir):
         best, best_state, step, run = -1.0, None, 0, []
         for _ in range(cfg.epochs):
             for b in np.array_split(rng.permutation(len(tr)), n_batches):
-                enc = encode(tr.text.values[b]).to(dev)
+                enc = {k: v.to(dev) for k, v in encode(tr.text.values[b]).items()}
                 y = torch.tensor(y_all[b], device=dev)
                 wt = torch.tensor(w[b], dtype=torch.float32, device=dev)
                 s = torch.tensor(ses[b], dtype=torch.float32, device=dev)

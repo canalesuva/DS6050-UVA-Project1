@@ -52,23 +52,26 @@ python run_experiments.py --stage transformer --tag adv0.5_seed42 --adv_lambda 0
 
 ## Experiment plan (`PLAN` in `run_experiments.py`)
 
+Scoped per the Milestone II feedback.
+
 | Tag | Purpose |
 |---|---|
-| `hand`, `tfidf` | Feature baselines B1, B2 |
-| `deberta_s512_seed{42,13,7}` | Main model, DeBERTa-v3-small, 512 tokens, three seeds |
-| `pretrained_probe` | SES probe on the frozen pretrained encoder |
-| `adv{0.1,0.5,1.0}_seed42` | M1 adversarial debiasing (gradient reversal) |
-| `reweight_seed42` | M2 reweighing (Kamiran & Calders) |
-| (derived) | M3 per-group linear calibration fitted on validation predictions |
-| `deberta_s256_seed42` | Ablation: 256-token context |
-| `spellfix_seed42` | Ablation: spelling-normalized input |
-| `deberta_base_s512_seed42` | Ablation: model capacity |
+| `hand`, `tfidf` | Feature baselines B1, B2 (ridge penalty chosen on validation QWK) |
+| `deberta_s512_seed{42,13,7}` | Main model, DeBERTa-v3-small, first 512 tokens, three seeds |
+| `reweight_seed42` | RQ3, M2 reweighing over (SES x score) cells, unit weight for unflagged essays |
+| (derived) | RQ3, M3 per-group linear calibration fitted on validation predictions (needs SES at test time) |
+| `headtail_seed42` | RQ2 (i): first 512 tokens vs. head+tail 256+256 |
+| `spellfix_seed42` | RQ2 (ii): spelling-normalized training and evaluation |
+| `adv0.5_seed42` | M1 adversarial debiasing, run last and only if time allows |
 
 ## Method notes
 
 - Split: 80/10/10 train/val/test, stratified by prompt x score, seed 42 (`results/splits.csv`).
 - Training: AdamW, lr 3e-5, linear warm-up 10%, batch 8, 2 epochs, fp16 autocast (automatic fp32
   retry on divergence); checkpoint with the best validation QWK is kept.
-- Fairness: signed error e = prediction - human score. We report the raw SES gap and the gap
-  conditional on the human score (and on log essay length), estimated by OLS with score fixed
-  effects, with 1,000-sample bootstrap 95% CIs. Negative = disadvantaged students under-scored.
+- Fairness: signed error e = prediction - human score, on essays with an SES flag (unflagged
+  essays are kept in training with weight 1). Primary metric: the coefficient on SES in
+  e ~ score FE + prompt FE + log(words) + SES (error parity given the human score). Also reported:
+  raw gap, score-only gap, and the calibration gap (conditioning on the rounded prediction instead).
+  All with 1,000-sample bootstrap 95% CIs; negative = disadvantaged students under-scored.
+- Model selection uses the validation split only; the test split is scored once per run.
