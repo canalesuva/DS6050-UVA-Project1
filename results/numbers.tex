@@ -10,10 +10,12 @@
 \renewcommand{\HumanNot}{3.69}
 \renewcommand{\WordsDis}{332}
 \renewcommand{\WordsNot}{420}
+\renewcommand{\MisspellDis}{2.2}
+\renewcommand{\MisspellNot}{1.6}
 \renewcommand{\BoneQWK}{0.756}
 \renewcommand{\BoneMAE}{0.532}
 \renewcommand{\BoneQWKDis}{0.742}
-\renewcommand{\BoneQWKNot}{0.810}
+\renewcommand{\BoneQWKNot}{0.811}
 \renewcommand{\BoneGapRaw}{$+0.237$}
 \renewcommand{\BoneGapRawCI}{$[+0.160, +0.309]$}
 \renewcommand{\BoneGapScore}{$+0.046$}
@@ -23,19 +25,120 @@
 \renewcommand{\BoneGapCalib}{$+0.239$}
 \renewcommand{\BoneGapCalibCI}{$[+0.161, +0.312]$}
 \renewcommand{\BoneValQWK}{0.753}
-\renewcommand{\BtwoQWK}{0.781}
-\renewcommand{\BtwoMAE}{0.494}
-\renewcommand{\BtwoQWKDis}{0.768}
-\renewcommand{\BtwoQWKNot}{0.798}
-\renewcommand{\BtwoGapRaw}{$+0.150$}
-\renewcommand{\BtwoGapRawCI}{$[+0.081, +0.217]$}
-\renewcommand{\BtwoGapScore}{$-0.064$}
-\renewcommand{\BtwoGapScoreCI}{$[-0.116, -0.010]$}
-\renewcommand{\BtwoGapCond}{$-0.118$}
-\renewcommand{\BtwoGapCondCI}{$[-0.158, -0.077]$}
-\renewcommand{\BtwoGapCalib}{$+0.111$}
-\renewcommand{\BtwoGapCalibCI}{$[+0.043, +0.179]$}
-\renewcommand{\BtwoValQWK}{0.766}
-\renewcommand{\BtwoProbeAUC}{0.724}
-\renewcommand{\BigOne}{18}
-\renewcommand{\BigHigh}{15}
+\renewcommand{\BoneValGapCalib}{$+0.157$}
+\renewcommand{\BtwoQWK}{0.811}
+\renewcommand{\BtwoMAE}{0.495}
+\renewcommand{\BtwoQWKDis}{0.801}
+\renewcommand{\BtwoQWKNot}{0.820}
+\renewcommand{\BtwoGapRaw}{$+0.076$}
+\renewcommand{\BtwoGapRawCI}{$[+0.007, +0.143]$}
+\renewcommand{\BtwoGapScore}{$-0.082$}
+\renewcommand{\BtwoGapScoreCI}{$[-0.143, -0.020]$}
+\renewcommand{\BtwoGapCond}{$-0.125$}
+\renewcommand{\BtwoGapCondCI}{$[-0.176, -0.073]$}
+\renewcommand{\BtwoGapCalib}{$+0.097$}
+\renewcommand{\BtwoGapCalibCI}{$[+0.026, +0.166]$}
+\renewcommand{\BtwoValQWK}{0.803}
+\renewcommand{\BtwoValGapCalib}{$+0.045$}
+\renewcommand{\HTQWK}{0.840}
+\renewcommand{\HTMAE}{0.451}
+\renewcommand{\HTQWKDis}{0.822}
+\renewcommand{\HTQWKNot}{0.861}
+\renewcommand{\HTGapRaw}{$+0.042$}
+\renewcommand{\HTGapRawCI}{$[-0.027, +0.102]$}
+\renewcommand{\HTGapScore}{$-0.084$}
+\renewcommand{\HTGapScoreCI}{$[-0.145, -0.027]$}
+\renewcommand{\HTGapCond}{$-0.137$}
+\renewcommand{\HTGapCondCI}{$[-0.186, -0.092]$}
+\renewcommand{\HTGapCalib}{$+0.061$}
+\renewcommand{\HTGapCalibCI}{$[-0.008, +0.124]$}
+\renewcommand{\HTValQWK}{0.840}
+\renewcommand{\HTValGapCalib}{$-0.027$}
+\renewcommand{\RWQWK}{0.840}
+\renewcommand{\RWMAE}{0.445}
+\renewcommand{\RWQWKDis}{0.815}
+\renewcommand{\RWQWKNot}{0.858}
+\renewcommand{\RWGapRaw}{$+0.074$}
+\renewcommand{\RWGapRawCI}{$[+0.009, +0.130]$}
+\renewcommand{\RWGapScore}{$-0.058$}
+\renewcommand{\RWGapScoreCI}{$[-0.117, -0.006]$}
+\renewcommand{\RWGapCond}{$-0.113$}
+\renewcommand{\RWGapCondCI}{$[-0.158, -0.070]$}
+\renewcommand{\RWGapCalib}{$+0.084$}
+\renewcommand{\RWGapCalibCI}{$[+0.017, +0.147]$}
+\renewcommand{\RWValQWK}{0.839}
+\renewcommand{\RWValGapCalib}{$-0.001$}
+\renewcommand{\CalQWK}{0.839}
+\renewcommand{\CalMAE}{0.439}
+\renewcommand{\CalQWKDis}{0.828}
+\renewcommand{\CalQWKNot}{0.849}
+\renewcommand{\CalGapRaw}{$+0.086$}
+\renewcommand{\CalGapRawCI}{$[+0.021, +0.143]$}
+\renewcommand{\CalGapScore}{$-0.049$}
+\renewcommand{\CalGapScoreCI}{$[-0.106, +0.006]$}
+\renewcommand{\CalGapCond}{$-0.104$}
+\renewcommand{\CalGapCondCI}{$[-0.148, -0.062]$}
+\renewcommand{\CalGapCalib}{$+0.092$}
+\renewcommand{\CalGapCalibCI}{$[+0.026, +0.158]$}
+\renewcommand{\CalValQWK}{0.844}
+\renewcommand{\CalValGapCalib}{$-0.007$}
+\renewcommand{\RefQWK}{0.841}
+\renewcommand{\RefMAE}{0.445}
+\renewcommand{\RefQWKDis}{0.825}
+\renewcommand{\RefQWKNot}{0.857}
+\renewcommand{\RefGapRaw}{$+0.056$}
+\renewcommand{\RefGapRawCI}{$[-0.009, +0.113]$}
+\renewcommand{\RefGapScore}{$-0.066$}
+\renewcommand{\RefGapScoreCI}{$[-0.125, -0.011]$}
+\renewcommand{\RefGapCond}{$-0.122$}
+\renewcommand{\RefGapCondCI}{$[-0.168, -0.079]$}
+\renewcommand{\RefGapCalib}{$+0.075$}
+\renewcommand{\RefGapCalibCI}{$[+0.009, +0.141]$}
+\renewcommand{\RefValQWK}{0.845}
+\renewcommand{\RefValGapCalib}{$-0.018$}
+\renewcommand{\ProbeHand}{0.642}
+\renewcommand{\ProbeLen}{0.610}
+\renewcommand{\ProbeTfidf}{0.724}
+\renewcommand{\ProbePre}{0.714}
+\renewcommand{\ProbeFT}{0.726}
+\renewcommand{\HumanGapNum}{0.64}
+\renewcommand{\NSeeds}{3}
+\renewcommand{\MainQWK}{0.842}
+\renewcommand{\MainMAE}{0.448}
+\renewcommand{\MainQWKsd}{0.004}
+\renewcommand{\MainQWKDis}{0.823}
+\renewcommand{\MainQWKNot}{0.860}
+\renewcommand{\MainGapRaw}{$+0.047$}
+\renewcommand{\MainGapRawCI}{$[-0.020, +0.105]$}
+\renewcommand{\MainGapScore}{$-0.071$}
+\renewcommand{\MainGapScoreCI}{$[-0.131, -0.013]$}
+\renewcommand{\MainGapCond}{$-0.128$}
+\renewcommand{\MainGapCondCI}{$[-0.174, -0.083]$}
+\renewcommand{\MainGapCalib}{$+0.069$}
+\renewcommand{\MainGapCalibCI}{$[+0.002, +0.131]$}
+\renewcommand{\MainGapCondMin}{$-0.133$}
+\renewcommand{\MainGapCondMax}{$-0.122$}
+\renewcommand{\RWDeltaQWK}{-0.001}
+\renewcommand{\RWGapClosed}{0.009}
+\renewcommand{\RWGapClosedPct}{7}
+\renewcommand{\OverDis}{28}
+\renewcommand{\OverNot}{43}
+\renewcommand{\OverAll}{38}
+\renewcommand{\BigOne}{9}
+\renewcommand{\BigHigh}{5}
+\renewcommand{\BigOver}{40}
+\renewcommand{\BigLow}{36}
+\renewcommand{\ShrinkK}{0.77}
+\renewcommand{\ShrinkBound}{$-0.146$}
+\renewcommand{\SliceDisEllMAE}{0.427}
+\renewcommand{\SliceDisEllErr}{$+0.141$}
+\renewcommand{\SliceDisEllN}{104}
+\renewcommand{\SliceDisNoEllMAE}{0.420}
+\renewcommand{\SliceDisNoEllErr}{$+0.070$}
+\renewcommand{\SliceDisNoEllN}{429}
+\renewcommand{\SliceNotEllMAE}{0.404}
+\renewcommand{\SliceNotEllErr}{$-0.105$}
+\renewcommand{\SliceNotEllN}{30}
+\renewcommand{\SliceNotNoEllMAE}{0.429}
+\renewcommand{\SliceNotNoEllErr}{$+0.034$}
+\renewcommand{\SliceNotNoEllN}{638}

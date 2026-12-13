@@ -1,0 +1,16 @@
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+Setting (seed 42) & Val QWK & Test QWK $\uparrow$ & MAE $\downarrow$ & Gap $\mid Y$, len., prompt & Calibration gap \\
+\midrule
+DeBERTa-v3-small, first 512 tokens (reference) & 0.845 & 0.841 & 0.445 & $-0.122$\,{\scriptsize$[-0.17, -0.08]$} & $+0.075$\,{\scriptsize$[+0.01, +0.14]$} \\
+\midrule
+\multicolumn{6}{l}{\textit{RQ2: where does the gap come from?}} \\
+Head+tail truncation (256+256) & 0.840 & 0.840 & 0.451 & $-0.137$\,{\scriptsize$[-0.19, -0.09]$} & $+0.061$\,{\scriptsize$[-0.01, +0.12]$} \\
+\midrule
+\multicolumn{6}{l}{\textit{RQ3: mitigation}} \\
+M2 reweighing & 0.839 & 0.840 & 0.445 & $-0.113$\,{\scriptsize$[-0.16, -0.07]$} & $+0.084$\,{\scriptsize$[+0.02, +0.15]$} \\
+M3 group calibration$^\dagger$ & 0.844 & 0.839 & 0.439 & $-0.104$\,{\scriptsize$[-0.15, -0.06]$} & $+0.092$\,{\scriptsize$[+0.03, +0.16]$} \\
+\bottomrule
+\end{tabular}
+}

@@ -1,1561 +1,1561 @@
-id,score,prompt,ses_dis,ell_bin,n_words
-A783D3241786,5,Phones and driving,,,588
-CC296299ABA4,5,Phones and driving,,,540
-89808E74DDC5,5,Phones and driving,,,646
-9FCC32B37608,3,Phones and driving,,,301
-570D8769BE33,4,Phones and driving,,,370
-6926AE8EDFD6,5,Phones and driving,,,624
-006FCE4404E3,4,Phones and driving,,,463
-F068FD4A28D5,2,Phones and driving,,,512
-D6AAE9DC566D,4,Phones and driving,,,608
-159FF32192C1,5,Phones and driving,,,645
-812B06A6EFC4,4,Phones and driving,,,294
-8DB4751C05A1,3,Phones and driving,,,312
-60E368CF51B8,4,Phones and driving,,,419
-E7C2FE6B860D,4,Phones and driving,,,609
-42BCE55192A0,4,Phones and driving,,,343
-F91704A35E31,4,Phones and driving,,,330
-37334F0182B8,3,Phones and driving,,,334
-5E0A963CC199,3,Phones and driving,,,266
-D236B403D7EE,3,Phones and driving,,,314
-F1860C4149BF,3,Phones and driving,,,330
-16FE5612C66E,6,Phones and driving,,,659
-A2B0C80404FD,4,Phones and driving,,,362
-BB2744686A59,4,Phones and driving,,,430
-D0D7E09A5578,3,Phones and driving,,,306
-7F8B9334F059,3,Phones and driving,,,314
-3F400A7BC136,5,Phones and driving,,,823
-FD5C0FE5FE53,5,Phones and driving,,,848
-FCC49A3C15F5,4,Phones and driving,,,291
-3.09272E+11,4,Phones and driving,,,448
-E07EA4606938,2,Phones and driving,,,220
-05A7516C1381,4,Phones and driving,,,315
-8801DEAF5AEB,3,Phones and driving,,,336
-E4BCA8263B5D,5,Phones and driving,,,539
-8E45DE0539F8,2,Phones and driving,,,154
-9535998EE972,5,Phones and driving,,,614
-638D16E51763,4,Phones and driving,,,387
-A408F119D9F2,5,Phones and driving,,,569
-26F9B87C96A6,4,Phones and driving,,,369
-799837826A64,4,Phones and driving,,,390
-E478A1EEF2DC,4,Phones and driving,,,294
-4CD7E8A7BA22,4,Phones and driving,,,320
-E2EFE0909FA9,4,Phones and driving,,,350
-52D29272B016,3,Phones and driving,,,318
-AC89F6717544,3,Phones and driving,,,433
-3F9644F1A9EF,4,Phones and driving,,,426
-7DBD4EBDC0E6,4,Phones and driving,,,531
-A242E84E9D94,3,Phones and driving,,,433
-887ABF4584C2,4,Phones and driving,,,442
-BE04A735B0C5,4,Phones and driving,,,375
-4C587D63904C,3,Phones and driving,,,335
-0F46DCC0C738,3,Phones and driving,,,430
-3453B0EC32D3,4,Phones and driving,,,558
-26B8039AB3E7,3,Phones and driving,,,310
-FAAC3CC5476F,3,Phones and driving,,,251
-0AD7535C58C0,5,Phones and driving,,,671
-4BB2C3FB8670,3,Phones and driving,,,346
-E798ED577B8B,3,Phones and driving,,,325
-BF2C64DF2CC8,4,Phones and driving,,,243
-FA5708DBC13C,3,Phones and driving,,,279
-82F91FFC49DE,2,Phones and driving,,,157
-2C7EDA83B0D4,4,Phones and driving,,,471
-D55D480416B3,3,Phones and driving,,,270
-482DB8018CBA,4,Phones and driving,,,425
-99851E01A1E8,4,Phones and driving,,,471
-B39F2225875C,6,Phones and driving,,,1051
-5AC5AE4F4C4C,4,Phones and driving,,,367
-67204B22ED12,5,Phones and driving,,,603
-8F35E89E87F2,3,Phones and driving,,,316
-8780E3CE2A3E,5,Phones and driving,,,779
-EAE4C1EE9FB9,3,Phones and driving,,,338
-FAEA2DFB9ADB,3,Car-free cities,,0.0,438
-E7E9F568417F,2,Car-free cities,,1.0,285
-63EDB9B87AF6,4,Car-free cities,,0.0,448
-1.54897E+11,3,Car-free cities,,0.0,597
-0CF1CB5E06EE,3,Car-free cities,,0.0,388
-1788B6653312,5,Car-free cities,,0.0,662
-DCCE190A54EE,4,Car-free cities,,0.0,384
-45C958E01BAE,4,Car-free cities,,0.0,544
-5382172C375E,3,Car-free cities,,0.0,582
-45A87F46D89C,2,Car-free cities,,0.0,256
-B0734086A30E,4,Car-free cities,,0.0,396
-2C27E003116B,3,Car-free cities,,0.0,454
-36D915FE56D5,2,Car-free cities,,0.0,257
-CEA8008D03D4,3,Car-free cities,,0.0,233
-5E09E956B0F8,2,Car-free cities,,0.0,207
-C32E1C700BF7,3,Car-free cities,,0.0,504
-E9E78F65AF52,3,Car-free cities,,0.0,431
-A32384C84D4A,5,Car-free cities,,0.0,585
-6A5ED1FDE763,4,Car-free cities,,0.0,513
-F05E4787F954,3,Car-free cities,,0.0,342
-231A89552BD3,1,Car-free cities,,0.0,289
-A4E6F2EF051A,3,Car-free cities,,0.0,591
-25003EA91F98,4,Car-free cities,,0.0,525
-72505815DA10,3,Car-free cities,,0.0,244
-8D41F946EB16,2,Car-free cities,,0.0,385
-E8E5F696B50D,4,Car-free cities,,0.0,400
-5FCEA1E5F5C6,3,Car-free cities,,0.0,774
-54B9CFA95D80,4,Car-free cities,,0.0,440
-B2266B51FEBB,4,Car-free cities,,0.0,598
-078E8FBF4A87,4,Car-free cities,,0.0,649
-7B2C06DDFBEC,3,Car-free cities,,0.0,359
-8BA77BFBC457,2,Car-free cities,,0.0,289
-8A1A6161F47C,4,Car-free cities,,0.0,399
-0F78E96FEA65,4,Car-free cities,,0.0,570
-86BF15DA209C,3,Car-free cities,,0.0,240
-F468E21A6DEE,4,Car-free cities,,0.0,517
-EFF473414159,3,Car-free cities,,0.0,330
-71E9F0BA4A2D,2,Car-free cities,,0.0,308
-ABE35EAFEC00,2,Car-free cities,,0.0,206
-8B5039B5BC1D,2,Car-free cities,,0.0,270
-050E113D6A50,3,Car-free cities,,0.0,437
-9E93D3D95C5F,1,Car-free cities,,1.0,350
-B0F93DDE518C,4,Car-free cities,,0.0,964
-C74CBEFD0B9E,2,Car-free cities,,0.0,278
-A51FCD8809EA,3,Car-free cities,,0.0,363
-1EB2AB9D50B1,3,Car-free cities,,0.0,293
-D2A0B9B93DC3,4,Car-free cities,,0.0,688
-57E6768B4C73,1,Car-free cities,,0.0,674
-AF3D63DA7CB4,5,Car-free cities,,0.0,882
-4D8415D5FABD,3,Car-free cities,,1.0,375
-AC9C58B3F586,3,Car-free cities,,0.0,475
-79B0AA58D079,4,Car-free cities,,0.0,462
-4A3E43F7D72D,4,Car-free cities,,0.0,582
-8CDA355C167C,4,Car-free cities,,0.0,375
-19A91E9484CD,4,Car-free cities,,0.0,471
-8A820976C33D,4,Car-free cities,,0.0,553
-C94D88474063,2,Car-free cities,,0.0,482
-F988DE4C8A4F,2,Car-free cities,,0.0,549
-16585724607E,4,Car-free cities,,0.0,440
-7FF5414710B7,3,Car-free cities,,0.0,263
-A66B88F03338,2,Car-free cities,,0.0,625
-BDEFD408149D,4,Car-free cities,,0.0,623
-930C6F59FAE4,5,Car-free cities,,0.0,667
-A46BF87BBB48,3,Car-free cities,,0.0,397
-83D8A875FA7A,4,Car-free cities,,0.0,686
-3DD087E2F62A,4,Car-free cities,,0.0,664
-54D9E8287B96,3,Car-free cities,,0.0,312
-E6243EA8D1B0,5,Car-free cities,,0.0,554
-37128E3F3AD3,3,Car-free cities,,0.0,387
-37412EBFDB36,3,Car-free cities,,0.0,434
-1232E9091138,5,Car-free cities,,0.0,698
-D34487073C35,1,Car-free cities,,0.0,211
-A303B199A496,3,Car-free cities,,0.0,463
-8A7F6AD46E4E,3,Car-free cities,,0.0,563
-3E8D32D0B569,5,Car-free cities,,0.0,591
-8.06101E+11,1,Car-free cities,,0.0,360
-220FB5D6148A,2,Car-free cities,,0.0,396
-835DF70D576F,4,Car-free cities,,0.0,443
-CB1E9F92066F,3,Car-free cities,,0.0,506
-E40CC4AF740E,3,Car-free cities,,0.0,343
-12F86638F09D,3,Car-free cities,,0.0,360
-58CE19BB61F9,4,Car-free cities,,0.0,551
-2C46F90754CE,4,Car-free cities,,0.0,609
-8783DB652376,1,Car-free cities,,0.0,188
-06E1A0DC956F,4,Car-free cities,,0.0,596
-87084FC97038,3,Car-free cities,,0.0,329
-DCDE7152B94E,1,Car-free cities,,0.0,494
-9FE0683E17D7,2,Car-free cities,,0.0,226
-3F63FCA1BD42,1,Car-free cities,,0.0,183
-8A4231853842,2,Car-free cities,,0.0,215
-6F67FFCB065A,3,Car-free cities,,1.0,358
-481CC2F504C6,2,Car-free cities,,0.0,417
-09861D1CE966,2,Car-free cities,,0.0,339
-E97EE75A6D62,3,Car-free cities,,0.0,399
-9BEB8A30BE1B,5,Car-free cities,,0.0,541
-BF3728CF3A98,2,Car-free cities,,0.0,470
-767FE7E8D2C6,2,Car-free cities,,0.0,1040
-595AA4B43800,3,Car-free cities,,0.0,459
-16DF5181A5C3,5,Car-free cities,,0.0,666
-09ECF76CBD3C,3,Summer projects,0.0,0.0,419
-9733EB28C206,4,Summer projects,0.0,0.0,554
-0C5456B41BD0,2,Summer projects,0.0,0.0,359
-1F8987BC7DAC,4,Summer projects,0.0,0.0,586
-A75EB2F907D9,3,Summer projects,1.0,0.0,546
-59B8A753F73F,4,Summer projects,0.0,0.0,485
-A9DC409C8EEC,5,Summer projects,0.0,0.0,886
-43C6275B5CC8,3,Summer projects,0.0,0.0,573
-5484CC372842,6,Summer projects,0.0,0.0,740
-2671F96E9F5F,5,Summer projects,0.0,0.0,926
-13D055D4F041,5,Summer projects,1.0,0.0,657
-229CBC81F9B7,6,Summer projects,0.0,0.0,974
-80FE1A70F85C,5,Summer projects,0.0,0.0,665
-626DA66E75D9,6,Summer projects,1.0,0.0,823
-6F30A0A740AA,3,Summer projects,1.0,0.0,358
-327C46078B4A,5,Summer projects,0.0,0.0,569
-9C97C5A04635,5,Summer projects,0.0,0.0,670
-5459D1AEA59F,4,Summer projects,0.0,0.0,556
-503DA2534877,5,Summer projects,0.0,0.0,553
-066F06E5E52C,5,Summer projects,0.0,0.0,772
-1C346211657F,6,Summer projects,0.0,0.0,822
-AEEEFCE714A1,6,Summer projects,0.0,0.0,748
-F44662214D2B,3,Summer projects,0.0,0.0,317
-B6467F2220B6,5,Summer projects,1.0,0.0,563
-F7046A9A968A,4,Summer projects,0.0,0.0,606
-84C6F616721B,4,Summer projects,1.0,0.0,417
-8EF7C2316736,5,Summer projects,0.0,0.0,763
-FFF868E06176,3,Summer projects,0.0,0.0,446
-60C9C0AC9F48,2,Summer projects,0.0,0.0,159
-5CD0A11E317E,6,Summer projects,0.0,0.0,651
-22FD17FB1BEB,5,Summer projects,0.0,0.0,702
-E0A4A5FB3C3D,3,Summer projects,1.0,0.0,237
-1449A333A335,4,Summer projects,0.0,0.0,349
-B0AD7021AB07,5,Summer projects,0.0,0.0,705
-AD3821286500,3,Summer projects,1.0,0.0,592
-06BC6DAE198F,4,Summer projects,1.0,0.0,445
-A4AC757E8206,4,Summer projects,0.0,0.0,545
-5.34354E+11,5,Summer projects,1.0,0.0,822
-2EEC70448423,4,Summer projects,0.0,0.0,511
-98A9BF4E795A,4,Summer projects,0.0,0.0,509
-6A273D6F0816,5,Summer projects,1.0,0.0,785
-F486B5722EEB,5,Summer projects,0.0,0.0,665
-4A5760917477,6,Summer projects,0.0,0.0,871
-B7A015945756,4,Summer projects,0.0,0.0,598
-5E460A253EA9,5,Summer projects,0.0,0.0,645
-45EF6A4EDB1A,5,Summer projects,0.0,0.0,728
-E024277769DE,4,Summer projects,0.0,0.0,573
-436E25853B7F,4,Summer projects,1.0,0.0,363
-7429789954ED,5,Summer projects,0.0,0.0,571
-0BB223A348F6,5,Summer projects,0.0,0.0,571
-2A6F79AB6CEA,4,Summer projects,1.0,0.0,803
-9C0904DB557E,6,Summer projects,0.0,0.0,841
-950FBFBDD402,5,Summer projects,0.0,0.0,365
-524CC4D3EEA3,4,Summer projects,0.0,0.0,586
-318C3D719F7C,5,Summer projects,0.0,0.0,586
-E82267D7C2FB,5,Summer projects,1.0,0.0,733
-EA03135D3C88,4,Summer projects,0.0,1.0,1027
-AB5069821C4E,6,Summer projects,0.0,0.0,991
-900EE82A7C8D,5,Summer projects,0.0,0.0,759
-31F4831C794D,4,Summer projects,0.0,0.0,726
-99EBD3D71311,6,Summer projects,0.0,0.0,730
-C621091FAE94,5,Summer projects,0.0,0.0,642
-6AA3A9F9519E,5,Summer projects,0.0,0.0,780
-84DB11599420,6,Summer projects,0.0,0.0,798
-0E5BCFB10650,5,Summer projects,0.0,0.0,710
-56B4E3A8FA68,5,Summer projects,0.0,0.0,464
-C4118746172C,4,Summer projects,1.0,0.0,334
-98EB307EB4CC,5,Summer projects,0.0,0.0,648
-690D9455E629,5,Summer projects,1.0,0.0,479
-F32A2BA3BEC6,5,Summer projects,1.0,0.0,559
-6401CA1C645F,4,Summer projects,1.0,0.0,370
-AA9CF617C348,4,Summer projects,0.0,0.0,421
-022EE73C4244,4,Summer projects,0.0,0.0,531
-F955CE7D650C,6,Summer projects,1.0,0.0,815
-251DC3DC07F9,3,Summer projects,0.0,0.0,375
-1D7E734B4A3D,5,Summer projects,0.0,0.0,510
-1596E1BA9983,4,Summer projects,1.0,0.0,354
-136B9BDB53E0,4,Summer projects,0.0,0.0,473
-C0BB113BE4C6,6,Summer projects,0.0,0.0,927
-FC73A83CF59C,4,Summer projects,0.0,0.0,562
-FC2EF19C51AC,5,Summer projects,0.0,0.0,793
-C05809232F0E,5,Summer projects,0.0,0.0,843
-5E5678C3195A,4,Summer projects,0.0,0.0,502
-BF0ADF374100,4,Summer projects,0.0,0.0,461
-942BFAC1A722,3,Summer projects,0.0,0.0,223
-4BF07DAD296D,4,Summer projects,1.0,0.0,671
-F8C22ACD1774,5,Summer projects,0.0,0.0,789
-DC5BC55992EF,5,Summer projects,0.0,0.0,639
-C535ACEE801E,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,217
-C53AFA3EEA71,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,178
-C4E233F5D9A9,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,297
-54B7666CDA35,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,221
-EBDFD68450A0,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,364
-8EBD6FAE257F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,353
-1AA1968CD760,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,203
-1D6220DAB645,3,"""A Cowboy Who Rode the Waves""",1.0,1.0,244
-EA4FBE20E2D2,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,364
-5.97E+44,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,203
-E70DA4483D3F,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,203
-BE2CBE1F52EE,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,161
-547A04414B54,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,290
-6F809154A248,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,261
-30BEAF533E9F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,353
-1DAD3DD9D08C,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,280
-E383A10B9A09,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,451
-321557EAD41E,4,"""A Cowboy Who Rode the Waves""",1.0,0.0,339
-B8D49BD571C2,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,386
-AD7E8E2D63E3,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,168
-302E9406768D,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,316
-9E447A05EB06,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,268
-A3FD2D8DB5BD,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,465
-F0CCD0A29950,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,166
-BD3AE65B1740,3,"""A Cowboy Who Rode the Waves""",0.0,1.0,329
-0C8DFEAE0ADA,1,"""A Cowboy Who Rode the Waves""",1.0,0.0,201
-EF08234FA6BE,1,"""A Cowboy Who Rode the Waves""",1.0,0.0,189
-A56F6C5F630F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,309
-1A0156495D5C,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,177
-C74EB0A8008F,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,227
-9D4548FABF7A,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,184
-2568DB909791,4,"""A Cowboy Who Rode the Waves""",1.0,0.0,439
-8B7E97D3310D,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,208
-5AF8EE583A33,4,"""A Cowboy Who Rode the Waves""",1.0,0.0,426
-2B37596BD9A5,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,323
-3CB7F7FC1F29,4,"""A Cowboy Who Rode the Waves""",0.0,0.0,684
-617D56A15483,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,320
-5681C8C42F1B,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,305
-E47590B3F2CF,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,294
-26803E3ED218,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,244
-9767CC576831,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,348
-A964C0208F15,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,356
-23AA5F45C05B,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,330
-6BCBEA10B6F8,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,232
-2AA8487E6390,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,205
-DD3932E21527,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,271
-4E8DD68C42AF,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,372
-B48644515CD6,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,273
-C278EDC82048,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,1656
-FB0053511F2F,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,234
-2E57A0350FFD,1,"""A Cowboy Who Rode the Waves""",1.0,0.0,693
-3C3D5BE27F56,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,262
-D1673363C56A,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,203
-71D34EB095E6,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,218
-F00C1DD5FF78,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,436
-2B23459A3938,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,225
-1EC48C7220A9,1,"""A Cowboy Who Rode the Waves""",1.0,1.0,272
-02DACD6071FD,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,238
-AD140FF3FBAB,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,166
-924F1F4490F9,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,234
-317BC7AD88EF,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,410
-427A6B619597,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,246
-7ADE90498A72,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,165
-6ED32B9136F8,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,367
-60B4DF86C05D,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,172
-88AF43473E2F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,298
-FE1F2A5377EF,4,"""A Cowboy Who Rode the Waves""",0.0,0.0,367
-466F93476D84,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,287
-4F97C516C19D,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,173
-87A2153DC6CF,3,Mandatory extracurricular activities,0.0,0.0,292
-F02A6B0F9C92,4,Mandatory extracurricular activities,0.0,0.0,505
-444932A89C28,4,Mandatory extracurricular activities,0.0,0.0,528
-82E1E80B9F3B,5,Mandatory extracurricular activities,0.0,0.0,671
-4C877DD810D4,4,Mandatory extracurricular activities,0.0,0.0,609
-B496C551E6D8,4,Mandatory extracurricular activities,1.0,0.0,326
-5CC94F3773B1,5,Mandatory extracurricular activities,0.0,0.0,1085
-81E073241214,3,Mandatory extracurricular activities,0.0,0.0,378
-EE5022C8157C,4,Mandatory extracurricular activities,0.0,0.0,404
-6E050DCAB4E6,4,Mandatory extracurricular activities,0.0,0.0,668
-92E1CFD27E95,3,Mandatory extracurricular activities,1.0,0.0,390
-CF9FB3659686,3,Mandatory extracurricular activities,0.0,0.0,296
-29371D115009,2,Mandatory extracurricular activities,1.0,0.0,195
-957BE04B350B,3,Mandatory extracurricular activities,1.0,0.0,491
-BFF1386AFBE2,5,Mandatory extracurricular activities,0.0,0.0,477
-A385D6FF97BA,3,Mandatory extracurricular activities,1.0,0.0,362
-9CEF32A439DC,4,Mandatory extracurricular activities,0.0,0.0,432
-4E947C63E6E9,5,Mandatory extracurricular activities,0.0,0.0,542
-2EED7D472A3C,5,Mandatory extracurricular activities,0.0,0.0,518
-AEA3FC7D6E3F,4,Mandatory extracurricular activities,0.0,0.0,359
-2AEEA0A97907,5,Mandatory extracurricular activities,0.0,0.0,416
-84305C417C4B,5,Mandatory extracurricular activities,0.0,0.0,557
-FC15D48EB587,4,Mandatory extracurricular activities,0.0,0.0,529
-0C386AFA6EB4,2,Mandatory extracurricular activities,1.0,0.0,203
-E5B45EC8F365,4,Mandatory extracurricular activities,0.0,0.0,903
-C25CA518A21F,5,Mandatory extracurricular activities,0.0,0.0,491
-4312BE04F2B3,4,Mandatory extracurricular activities,0.0,0.0,610
-9402AF49F2B6,4,Mandatory extracurricular activities,0.0,0.0,464
-A4648DC5FA2A,2,Mandatory extracurricular activities,0.0,0.0,432
-9756E31C449F,5,Mandatory extracurricular activities,0.0,0.0,756
-60B9CA06540D,4,Mandatory extracurricular activities,1.0,0.0,390
-3CA8BC5FDD12,2,Mandatory extracurricular activities,0.0,0.0,409
-D2C7D096655F,6,Mandatory extracurricular activities,0.0,0.0,723
-FB14FF43E876,2,Mandatory extracurricular activities,1.0,0.0,216
-DE7F02980A1D,5,Mandatory extracurricular activities,1.0,0.0,489
-7E873F1E93C2,6,Mandatory extracurricular activities,0.0,0.0,985
-572236CAAFCE,5,Mandatory extracurricular activities,0.0,0.0,763
-690713606EEF,2,Mandatory extracurricular activities,0.0,1.0,328
-62D832A8630C,4,Mandatory extracurricular activities,0.0,0.0,494
-003FDC7E6F20,4,Mandatory extracurricular activities,1.0,0.0,422
-7DB938B61150,3,Mandatory extracurricular activities,0.0,0.0,361
-AFF4F4ABC213,4,Mandatory extracurricular activities,0.0,0.0,345
-C83A7FABBD07,4,Mandatory extracurricular activities,1.0,0.0,440
-8BFA8777316F,6,Mandatory extracurricular activities,0.0,0.0,794
-DC99A891155A,3,Mandatory extracurricular activities,0.0,0.0,425
-A0D96DEF2ADA,3,Mandatory extracurricular activities,1.0,0.0,424
-5093B51E7CBE,4,Mandatory extracurricular activities,1.0,0.0,764
-67C8EC23C79F,4,Mandatory extracurricular activities,0.0,0.0,494
-08FAE6E0BDCC,3,Mandatory extracurricular activities,1.0,1.0,300
-A187E6D70752,3,Mandatory extracurricular activities,1.0,1.0,452
-AF1693F74897,4,Mandatory extracurricular activities,0.0,0.0,522
-B71521CCA4F4,4,Mandatory extracurricular activities,0.0,0.0,349
-BB281953DF01,5,Mandatory extracurricular activities,0.0,0.0,460
-85B700BA5A7C,2,Mandatory extracurricular activities,1.0,0.0,299
-D26D8E38326A,3,Mandatory extracurricular activities,0.0,0.0,250
-DCC03D6E1A60,3,Mandatory extracurricular activities,0.0,0.0,352
-99578BFEDC92,4,Mandatory extracurricular activities,0.0,0.0,476
-5A3EF40C9936,3,Mandatory extracurricular activities,1.0,0.0,380
-BC0D9F77A3DA,4,Mandatory extracurricular activities,0.0,0.0,415
-EDF528C06A8B,4,Mandatory extracurricular activities,0.0,0.0,569
-906B27CFFFA0,3,Mandatory extracurricular activities,1.0,0.0,352
-C7373B980F7E,4,Mandatory extracurricular activities,0.0,0.0,391
-8871239EBCA5,3,Mandatory extracurricular activities,0.0,0.0,317
-99B999A8E782,3,Mandatory extracurricular activities,0.0,0.0,488
-A93072F1F0EC,2,Mandatory extracurricular activities,1.0,1.0,517
-8DF39EDCEE7D,4,Mandatory extracurricular activities,1.0,0.0,327
-A52526F650F3,4,Mandatory extracurricular activities,0.0,0.0,524
-C358C5832938,4,Mandatory extracurricular activities,0.0,0.0,343
-BA38004E2A10,3,Mandatory extracurricular activities,0.0,0.0,330
-7F22BF0859BB,3,Mandatory extracurricular activities,1.0,0.0,564
-AA45F6AB9AA9,4,Mandatory extracurricular activities,1.0,0.0,633
-CC1A3887E593,4,Mandatory extracurricular activities,0.0,0.0,264
-1C596BFDD837,5,Mandatory extracurricular activities,0.0,0.0,531
-77CD03AA7E0F,3,Mandatory extracurricular activities,0.0,0.0,253
-F78C425E3D48,5,Mandatory extracurricular activities,1.0,0.0,891
-92A9A90A1ABB,5,Mandatory extracurricular activities,0.0,0.0,795
-9F6A70DBE7A4,4,Mandatory extracurricular activities,0.0,0.0,625
-D56252583678,3,Mandatory extracurricular activities,1.0,0.0,320
-A603DBD5D182,5,Mandatory extracurricular activities,0.0,0.0,701
-9C52EAA3F005,4,Mandatory extracurricular activities,0.0,0.0,622
-0EA67D518E94,4,Mandatory extracurricular activities,0.0,0.0,489
-387A6ABAC720,3,Mandatory extracurricular activities,1.0,0.0,437
-C421DD678B5E,4,Mandatory extracurricular activities,0.0,0.0,332
-3F949C10F639,4,Exploring Venus,0.0,0.0,513
-AB34D8C23C7F,3,Exploring Venus,0.0,0.0,429
-6E818F7FC8E5,2,Exploring Venus,1.0,1.0,166
-DAA0F90A5C8F,1,Exploring Venus,1.0,0.0,206
-3F94E51E4226,3,Exploring Venus,1.0,0.0,566
-20F9EE3FEC1F,5,Exploring Venus,0.0,0.0,594
-B5D9F34D2CAC,4,Exploring Venus,1.0,0.0,480
-F3644832645E,2,Exploring Venus,1.0,0.0,195
-619224AA3A9A,2,Exploring Venus,1.0,0.0,190
-0B81C3067FF2,2,Exploring Venus,0.0,0.0,200
-CC6CFE6D8CA8,5,Exploring Venus,0.0,0.0,655
-F3E151A8D172,5,Exploring Venus,1.0,0.0,552
-A3A08FDF9D3C,5,Exploring Venus,1.0,0.0,652
-FB6A513EBFC6,6,Exploring Venus,1.0,0.0,752
-1A4F3014C3B4,4,Exploring Venus,0.0,0.0,358
-59F2BDA00C0B,4,Exploring Venus,0.0,0.0,352
-74324AD36BD0,3,Exploring Venus,0.0,0.0,399
-28797216EAA7,2,Exploring Venus,1.0,0.0,231
-65D6566825FE,3,Exploring Venus,0.0,0.0,346
-1E21065D4CDF,3,Exploring Venus,1.0,0.0,290
-D67BA770AB5C,2,Exploring Venus,1.0,1.0,185
-53566DEC3EBD,3,Exploring Venus,1.0,0.0,346
-23982EC8FF86,1,Exploring Venus,1.0,0.0,243
-77594F8A0518,4,Exploring Venus,0.0,0.0,391
-F113E3F0B0BA,3,Exploring Venus,1.0,0.0,355
-3E7CF0FBAF5C,2,Exploring Venus,0.0,0.0,202
-CD4B9F6B311B,2,Exploring Venus,0.0,0.0,223
-DABA4EFB69F8,4,Exploring Venus,1.0,0.0,543
-2A665076893F,2,Exploring Venus,1.0,0.0,394
-CA169FEB53F5,5,Exploring Venus,0.0,0.0,579
-7DA90CFB37DA,4,Exploring Venus,1.0,0.0,557
-527EB3C89F2F,2,Exploring Venus,1.0,0.0,157
-1073917E4351,3,Exploring Venus,1.0,1.0,456
-9F5CE92025D3,2,Exploring Venus,1.0,0.0,174
-5145FF65E5BE,3,Exploring Venus,0.0,1.0,340
-3C0B0AE82FE1,3,Exploring Venus,1.0,0.0,317
-067A034D38A9,2,Exploring Venus,1.0,0.0,249
-1D6188632F9B,3,Exploring Venus,0.0,0.0,223
-5C79BD93A776,3,Exploring Venus,0.0,0.0,328
-F2D89425BF9C,1,Exploring Venus,1.0,1.0,162
-44D73D95E310,1,Exploring Venus,1.0,0.0,222
-AF66DEECF5A6,3,Exploring Venus,1.0,0.0,301
-DD0CD2B6F7CB,3,Exploring Venus,1.0,1.0,338
-A0ECCACB0C5A,2,Exploring Venus,1.0,0.0,173
-352777B2AE3D,2,Exploring Venus,1.0,0.0,222
-1A72E7E7F1F2,1,Exploring Venus,1.0,0.0,250
-8B2B8A57D84B,3,Exploring Venus,0.0,0.0,321
-E88DDA2FB4EA,1,Exploring Venus,1.0,0.0,204
-2DABAC90201A,1,Exploring Venus,1.0,1.0,242
-EE0229233F51,3,Exploring Venus,1.0,0.0,427
-496F3A8F4F7D,3,Exploring Venus,1.0,1.0,263
-3713AC622BFF,1,Exploring Venus,1.0,1.0,195
-2A7755E94148,2,Exploring Venus,1.0,0.0,213
-4660A7A9BCF1,4,Exploring Venus,0.0,0.0,436
-FEA33BCE1FB3,3,Exploring Venus,1.0,0.0,275
-1CF48E3DD535,2,Exploring Venus,1.0,0.0,249
-B89BB1FC1E1F,2,Exploring Venus,0.0,0.0,274
-205A433D0CAC,4,Exploring Venus,1.0,0.0,379
-38F38B0E6F05,3,Exploring Venus,1.0,1.0,301
-7BDF02EBF9F9,4,Exploring Venus,0.0,0.0,416
-BDAAE2AE7BA8,2,Exploring Venus,1.0,1.0,218
-231FDA202B25,4,Exploring Venus,1.0,0.0,768
-13326EED1708,2,Exploring Venus,1.0,0.0,205
-A282A18AA03D,2,Exploring Venus,0.0,0.0,168
-D7D3BE73AD5A,4,Exploring Venus,1.0,0.0,638
-85D4CB998D62,3,Exploring Venus,0.0,0.0,313
-684069E5CD53,3,Exploring Venus,1.0,0.0,254
-44DF080F942A,3,Exploring Venus,0.0,0.0,352
-354B91E06CF0,3,Exploring Venus,0.0,0.0,344
-FA03BD616C6B,2,Exploring Venus,0.0,1.0,154
-099985A2A99C,2,Exploring Venus,1.0,1.0,318
-2C8EB67B3FC6,3,Exploring Venus,1.0,0.0,342
-E063EB4DD769,3,Exploring Venus,1.0,0.0,235
-CDDCA15C29E7,3,Exploring Venus,0.0,0.0,326
-B333D8C9BAE4,3,Exploring Venus,0.0,0.0,257
-5738013BE785,4,Exploring Venus,0.0,0.0,515
-DC29C39CC3E4,4,Exploring Venus,1.0,0.0,419
-CF3453228C91,2,Exploring Venus,0.0,0.0,183
-08EEB6CF8D36,2,Exploring Venus,0.0,0.0,231
-48D41DB0EFB6,4,Exploring Venus,1.0,0.0,495
-D6B40BD81818,2,Exploring Venus,1.0,0.0,175
-EB3398FD0FF5,4,Exploring Venus,0.0,0.0,474
-1.07007E+11,2,Exploring Venus,1.0,0.0,297
-E338F4985FCF,3,Exploring Venus,1.0,0.0,284
-E0CF4993483B,1,Exploring Venus,1.0,1.0,271
-9224F001F074,2,Exploring Venus,1.0,1.0,332
-E49069AE274F,5,Exploring Venus,0.0,0.0,622
-B8476CE22AF9,4,Exploring Venus,0.0,0.0,365
-4871C747C8BB,4,Exploring Venus,0.0,0.0,560
-D9E20EC397C6,2,Exploring Venus,1.0,1.0,310
-CE120A8B4336,5,Exploring Venus,0.0,0.0,799
-4F51DB73DF1E,4,Exploring Venus,1.0,0.0,331
-0E424AAB5B39,1,Exploring Venus,1.0,0.0,227
-AB8D8AED4B28,3,Facial action coding system,0.0,0.0,318
-22916F4BFF97,2,Facial action coding system,1.0,0.0,202
-C21E1457C1D4,2,Facial action coding system,1.0,1.0,343
-315B09492FB4,2,Facial action coding system,0.0,0.0,161
-9E329AE0D772,2,Facial action coding system,0.0,0.0,175
-DEBD20B519DF,2,Facial action coding system,0.0,0.0,161
-12A61F91FC80,3,Facial action coding system,1.0,0.0,411
-E0E527C91133,4,Facial action coding system,1.0,1.0,447
-A157CD4FC4C8,1,Facial action coding system,0.0,0.0,211
-29577A60EA8B,3,Facial action coding system,0.0,0.0,337
-C60B2BD410BD,3,Facial action coding system,1.0,0.0,221
-7091F3705B94,2,Facial action coding system,0.0,,177
-39FB33F80F55,2,Facial action coding system,1.0,0.0,156
-BAF1A52A5380,4,Facial action coding system,0.0,0.0,465
-E4EC09FBBC69,3,Facial action coding system,0.0,0.0,438
-B0A08E744DF1,3,Facial action coding system,0.0,0.0,238
-949F1FCAE7A6,2,Facial action coding system,1.0,0.0,170
-87ABD416A9CF,3,Facial action coding system,1.0,1.0,397
-026FBC564EBC,3,Facial action coding system,1.0,0.0,311
-902A59ECB525,2,Facial action coding system,1.0,1.0,278
-88284981D34E,4,Facial action coding system,1.0,0.0,475
-38F506B031E1,3,Facial action coding system,1.0,0.0,449
-0B528598FD8B,3,Facial action coding system,0.0,0.0,183
-D3B5E0743515,3,Facial action coding system,1.0,0.0,283
-FEB37659C3F1,3,Facial action coding system,0.0,0.0,215
-070ACB7C06F4,4,Facial action coding system,0.0,0.0,308
-905F9E86DE5F,5,Facial action coding system,0.0,0.0,530
-16ED1E19CD0B,3,Facial action coding system,0.0,0.0,265
-9C0B44764ED8,2,Facial action coding system,1.0,1.0,207
-B9E26FE6A3D7,2,Facial action coding system,0.0,0.0,260
-57778A40CC36,2,Facial action coding system,0.0,0.0,206
-D7445DE18A83,3,Facial action coding system,0.0,0.0,379
-98C855AF1F41,4,Facial action coding system,1.0,0.0,523
-BDEAAFE68AA1,4,Facial action coding system,1.0,0.0,451
-9C3DE25AF92A,3,Facial action coding system,0.0,0.0,464
-CE33B0E35C38,3,Facial action coding system,1.0,1.0,333
-44975DEF87EC,2,Facial action coding system,1.0,1.0,152
-996E2B328D4E,2,Facial action coding system,1.0,0.0,398
-7AFF516471C0,2,Facial action coding system,1.0,1.0,430
-E22134365CE5,1,Facial action coding system,0.0,0.0,207
-CB440174C470,5,Facial action coding system,0.0,0.0,543
-4E69F31CDBDF,3,Facial action coding system,1.0,0.0,415
-93C1BA7B565E,4,Facial action coding system,0.0,,464
-20162733792B,4,Facial action coding system,1.0,0.0,508
-EDAF3096F6D6,2,Facial action coding system,1.0,1.0,316
-50F1D8786126,1,Facial action coding system,0.0,0.0,327
-0701FAC6156A,3,Facial action coding system,0.0,0.0,404
-C65EA0A6DFF7,3,Facial action coding system,1.0,0.0,393
-576DED0D725D,3,Facial action coding system,1.0,0.0,342
-EAF0C3F4B2B3,3,Facial action coding system,1.0,0.0,381
-A8FD11F16108,2,Facial action coding system,0.0,0.0,389
-B3C2E6274311,2,Facial action coding system,1.0,1.0,198
-40E7A7FDF48D,1,Facial action coding system,1.0,0.0,173
-50903131CDBF,2,Facial action coding system,1.0,0.0,189
-D2E41252A109,4,Facial action coding system,0.0,0.0,418
-C36FC4CCA47F,3,Facial action coding system,1.0,0.0,407
-5ACC26FF2398,3,Facial action coding system,1.0,0.0,358
-B709F976724E,3,Facial action coding system,0.0,0.0,777
-F46FF42C8B92,2,Facial action coding system,1.0,0.0,277
-963E8B231ED0,6,Facial action coding system,1.0,0.0,652
-ED164A18D77F,3,Facial action coding system,1.0,0.0,296
-E686584E5508,1,Facial action coding system,0.0,0.0,179
-E4F9AEC51ECF,3,Facial action coding system,0.0,0.0,329
-C162431F429E,2,Facial action coding system,0.0,0.0,224
-168502152B51,4,Facial action coding system,0.0,0.0,373
-C30DD2DB1F70,2,Facial action coding system,1.0,0.0,226
-2880493C5B9E,3,Facial action coding system,0.0,0.0,202
-FD361491E6FA,3,Facial action coding system,1.0,0.0,336
-F53275C52A33,3,Facial action coding system,0.0,0.0,387
-66D1803B4CEF,3,Facial action coding system,1.0,0.0,288
-216896F62055,1,Facial action coding system,1.0,0.0,307
-DD920BDB7C4B,2,Facial action coding system,0.0,0.0,163
-5F24E274F61E,5,Facial action coding system,1.0,0.0,516
-7686939B5511,2,Facial action coding system,0.0,0.0,186
-1ADE56C19ACC,3,Facial action coding system,1.0,0.0,361
-5B5FFDB3C761,3,Facial action coding system,0.0,1.0,388
-CFC1F5729C6D,3,Facial action coding system,1.0,0.0,416
-F5FFB56CDD7B,5,Facial action coding system,0.0,0.0,651
-1AD1F738D48B,3,Facial action coding system,1.0,0.0,410
-22C4C204966D,5,Facial action coding system,0.0,0.0,518
-688370E9E6F1,1,Facial action coding system,1.0,1.0,172
-FAF28CA70259,2,Facial action coding system,1.0,0.0,222
-030F2D5F039D,2,Facial action coding system,1.0,0.0,253
-5FB75CCB31F8,4,Facial action coding system,0.0,0.0,353
-CDBECBAD7FCE,2,Facial action coding system,1.0,1.0,205
-558BB83BB400,4,Facial action coding system,0.0,0.0,514
-22E223A16B82,4,Facial action coding system,0.0,0.0,377
-6A27913C2806,2,Facial action coding system,1.0,1.0,212
-031A9577F48B,3,Facial action coding system,0.0,0.0,354
-04ED5F75647F,3,Facial action coding system,0.0,,260
-2676A4459B59,4,Facial action coding system,1.0,0.0,404
-5F3AC4729B09,3,Facial action coding system,1.0,0.0,392
-56193E77BB71,5,Facial action coding system,0.0,0.0,634
-8CAF1B7BD82D,6,Facial action coding system,0.0,0.0,912
-7A9576EE8A6D,2,Facial action coding system,0.0,0.0,185
-3236876CE120,3,Facial action coding system,0.0,0.0,235
-1C3440A3FFD6,1,Facial action coding system,1.0,0.0,292
-95D641A74BF1,3,Facial action coding system,1.0,0.0,366
-40458848F6B5,4,Facial action coding system,0.0,0.0,416
-D3C29EDF49CA,2,Facial action coding system,1.0,1.0,158
-84DC528FB9BC,2,Facial action coding system,1.0,0.0,171
-CC02E6A858C4,2,Facial action coding system,1.0,0.0,206
-5E9B17A298AB,3,Facial action coding system,1.0,0.0,248
-FEFB6689114B,2,Facial action coding system,1.0,0.0,246
-419F236B8A3D,4,Facial action coding system,0.0,0.0,505
-B90C3ED7033F,3,Facial action coding system,1.0,0.0,296
-885BB9CEB593,5,Facial action coding system,0.0,0.0,553
-0DEDD9E3222F,3,Facial action coding system,1.0,1.0,501
-7CF49F831E85,1,Facial action coding system,1.0,1.0,258
-99B930E4932D,2,The Face on Mars,0.0,0.0,216
-BFABC4FF86DA,3,The Face on Mars,1.0,0.0,344
-56556D40C8B4,3,The Face on Mars,0.0,0.0,229
-54351180CD4F,4,The Face on Mars,0.0,0.0,539
-C237996BF240,4,The Face on Mars,0.0,0.0,495
-FD65FEAAB0BC,3,The Face on Mars,0.0,0.0,343
-0DDCAFAEA487,2,The Face on Mars,1.0,0.0,217
-3B563576DE31,3,The Face on Mars,1.0,0.0,451
-6511B3579FF6,4,The Face on Mars,1.0,0.0,447
-0F5CE6695045,3,The Face on Mars,1.0,0.0,272
-B098FABF15D7,2,The Face on Mars,0.0,0.0,222
-73A7AE5D95C4,3,The Face on Mars,0.0,0.0,212
-46325F9405AF,3,The Face on Mars,1.0,0.0,400
-500F35F18E1F,3,The Face on Mars,0.0,0.0,390
-35694DE1F9DE,3,The Face on Mars,1.0,0.0,421
-DA6449D7D94A,5,The Face on Mars,0.0,0.0,558
-4A58986914C8,5,The Face on Mars,1.0,0.0,497
-3EC88BE82F4F,2,The Face on Mars,1.0,0.0,666
-75022F40463D,3,The Face on Mars,0.0,0.0,321
-4425CB6C8585,4,The Face on Mars,0.0,0.0,398
-50380F8FD39A,2,The Face on Mars,1.0,0.0,151
-4DC39F6792CA,4,The Face on Mars,0.0,0.0,462
-2608F5CF2C0B,2,The Face on Mars,0.0,0.0,159
-82514A286403,2,The Face on Mars,1.0,0.0,159
-81BC51842FBB,4,The Face on Mars,0.0,0.0,411
-1037273E86D9,3,The Face on Mars,0.0,0.0,308
-40A475C95D6B,2,The Face on Mars,0.0,0.0,412
-83B1B27DE86E,3,The Face on Mars,1.0,0.0,290
-9063B4E6700D,3,The Face on Mars,0.0,0.0,248
-D26091666C7E,4,The Face on Mars,1.0,0.0,476
-4434757F78FB,3,The Face on Mars,1.0,0.0,346
-C9AC065BB597,2,The Face on Mars,1.0,0.0,173
-CA52F66EBA01,3,The Face on Mars,0.0,0.0,298
-F730A6AECEE2,4,The Face on Mars,1.0,0.0,625
-AFF79308B815,3,The Face on Mars,1.0,0.0,310
-FDC5C6E0B4A7,3,The Face on Mars,0.0,0.0,370
-135D6AEDDA9F,2,The Face on Mars,1.0,0.0,221
-F50C3F04944B,3,The Face on Mars,0.0,1.0,240
-82A897369EA2,3,The Face on Mars,1.0,0.0,282
-06A3DB5E35B4,2,The Face on Mars,0.0,0.0,325
-32AA6576C80B,3,The Face on Mars,1.0,0.0,296
-17E36E840DAC,3,The Face on Mars,1.0,0.0,248
-036FB64EE0FA,2,The Face on Mars,1.0,0.0,180
-3D91748BFF8D,3,The Face on Mars,0.0,0.0,372
-A2EA2EC609DB,2,The Face on Mars,1.0,0.0,195
-FA8735E99D14,4,The Face on Mars,0.0,0.0,471
-ED42630A9FFF,2,The Face on Mars,1.0,0.0,155
-97A158DCC4BF,1,The Face on Mars,0.0,0.0,161
-5F51365C2D91,3,The Face on Mars,1.0,0.0,301
-C5E79E6868E6,3,The Face on Mars,0.0,0.0,380
-47CA068D14AD,2,The Face on Mars,1.0,1.0,180
-E041666F7311,2,The Face on Mars,1.0,1.0,206
-5DB50E75D92A,5,The Face on Mars,1.0,0.0,451
-E6265A333F78,4,The Face on Mars,0.0,0.0,749
-44C7E9C4260F,3,The Face on Mars,1.0,0.0,431
-32846DE096A4,3,The Face on Mars,1.0,0.0,262
-C1BDFD85234D,4,The Face on Mars,0.0,0.0,396
-5B2CE9FB23D0,3,The Face on Mars,1.0,0.0,319
-E450F87DBD79,2,The Face on Mars,0.0,0.0,386
-10C8E486AE3C,3,The Face on Mars,1.0,0.0,360
-5F9EA3F22EDD,2,The Face on Mars,1.0,1.0,431
-C536086A1C31,2,The Face on Mars,1.0,0.0,210
-8F68F0A4F8E2,3,The Face on Mars,0.0,0.0,222
-06FC98543F31,4,The Face on Mars,0.0,0.0,389
-B3CB635C4341,1,The Face on Mars,1.0,0.0,170
-9A413399B420,4,The Face on Mars,0.0,0.0,406
-7348AB38D68E,2,The Face on Mars,1.0,1.0,183
-F73601F409A5,2,The Face on Mars,1.0,1.0,238
-D2C660F78A38,4,The Face on Mars,1.0,0.0,315
-A05FF40CA89A,2,The Face on Mars,1.0,0.0,165
-676DC820EDFD,6,The Face on Mars,0.0,0.0,769
-E57528C2CF2E,3,The Face on Mars,1.0,0.0,212
-269F6428008E,1,The Face on Mars,1.0,0.0,270
-836BE35D2E45,2,The Face on Mars,0.0,0.0,175
-0D0927645C56,5,The Face on Mars,0.0,0.0,599
-DAC3EE11AAD5,2,The Face on Mars,1.0,0.0,194
-7F62201FA024,2,The Face on Mars,0.0,0.0,199
-710A2280E20F,3,The Face on Mars,0.0,0.0,297
-4C1B24495AB7,2,The Face on Mars,1.0,0.0,161
-32D988FC1AA1,4,The Face on Mars,1.0,0.0,392
-3F59617806D4,3,The Face on Mars,0.0,0.0,314
-DAAF78326970,3,The Face on Mars,0.0,0.0,225
-53093659491E,4,Community service,1.0,0.0,363
-91E61EF42E33,3,Community service,1.0,0.0,333
-6006F1328003,4,Community service,1.0,0.0,397
-B02A4DDA8FC7,4,Community service,0.0,0.0,379
-D1C69AFBCE83,3,Community service,1.0,1.0,294
-89DF30396BAE,4,Community service,1.0,0.0,321
-615CFA3ABB2B,2,Community service,,0.0,242
-91F40B0CFCC3,4,Community service,0.0,0.0,433
-6166AF313473,3,Community service,0.0,0.0,309
-1B52BB98FACA,1,Community service,1.0,0.0,170
-634150E86FAE,2,Community service,1.0,0.0,384
-C9408D6689CF,2,Community service,1.0,0.0,184
-F2CD78FA54AD,2,Community service,0.0,0.0,169
-8C5FF7AD4E99,2,Community service,0.0,0.0,192
-2C021FD670EB,2,Community service,0.0,0.0,350
-24708E827578,2,Community service,0.0,0.0,238
-D2918EDA94E9,4,Community service,1.0,0.0,392
-43D612E69031,4,Community service,0.0,0.0,409
-9.80E+35,3,Community service,0.0,0.0,253
-A723DDC8ABF0,5,Community service,0.0,0.0,555
-1FE6D3E74838,2,Community service,0.0,0.0,182
-30935D02377A,3,Community service,0.0,0.0,308
-ED4A8881B092,3,Community service,0.0,0.0,291
-8B24D2970F52,5,Community service,1.0,0.0,416
-3BD1B5A4F714,4,Community service,0.0,0.0,351
-0843E8886EC2,3,Community service,1.0,0.0,302
-79516FC7C54E,4,Community service,1.0,0.0,521
-51D70845DFA5,3,Community service,0.0,0.0,530
-7245B7DB7729,3,Community service,1.0,0.0,370
-0F19DD8FEEDC,2,Community service,0.0,1.0,513
-0BF56A2681D3,2,Community service,0.0,1.0,240
-47D025408E0F,2,Community service,1.0,0.0,159
-0B2C0C1833BF,2,Community service,1.0,0.0,185
-4409FED98F5A,2,Community service,0.0,0.0,164
-37513D076D09,3,Community service,0.0,0.0,253
-99037D0468C8,3,Community service,0.0,0.0,236
-EB3D0704BCF0,2,Community service,1.0,0.0,273
-A279E174CA64,5,Community service,0.0,0.0,488
-D7D1BA7B733C,2,Community service,0.0,0.0,174
-17E78948E2AF,5,Community service,1.0,0.0,514
-943226ED1150,3,Community service,0.0,0.0,267
-BE694C1289EF,2,Community service,1.0,0.0,228
-6.36755E+11,2,Community service,0.0,0.0,181
-B23BDDB4B5FA,3,Community service,1.0,1.0,325
-7D5909D8FBA3,3,Community service,1.0,0.0,350
-B04DEC188939,4,Community service,0.0,0.0,381
-9DC67ADABCA8,2,Community service,0.0,0.0,174
-FBCFA4D35602,2,Community service,1.0,0.0,208
-AEE8D73906FE,2,Community service,1.0,0.0,241
-6F297FC794D9,4,Community service,0.0,0.0,287
-32B5DBE46E09,3,Community service,0.0,0.0,226
-7684EDBD6DB7,2,Community service,1.0,0.0,253
-09C47605F3D6,2,Community service,0.0,0.0,171
-980850873AB7,3,Community service,1.0,0.0,516
-B119CD1A5145,3,Community service,1.0,0.0,231
-BEC46C36BC47,3,Community service,1.0,0.0,344
-DFB9E05148CD,3,Community service,0.0,0.0,305
-85B3B76C4384,2,Community service,1.0,0.0,187
-8B615331164C,3,Community service,1.0,0.0,320
-DB5226FDBAD9,3,Community service,0.0,0.0,203
-E5DD1BEF699E,3,Community service,0.0,0.0,252
-7767F0989650,3,Community service,1.0,0.0,297
-08D6D5B01824,3,Community service,0.0,0.0,380
-D1FBC3B9A8A4,2,Community service,0.0,0.0,322
-03BC86ED932A,3,Community service,1.0,0.0,389
-A7AB95A87C65,2,Community service,1.0,0.0,170
-5D24FD22556E,2,Community service,1.0,0.0,155
-DDB51D1B4A5F,4,Community service,0.0,0.0,263
-309367E834ED,3,Community service,0.0,0.0,335
-59DB96D6A677,3,Community service,0.0,0.0,255
-603D38C864DD,3,Community service,0.0,0.0,567
-1C6B45AF8116,2,Community service,1.0,0.0,196
-2C1D74F72797,3,Community service,1.0,0.0,289
-AC31C0D7AFCA,2,Community service,0.0,0.0,220
-0D18BDF22C59,4,Community service,1.0,0.0,358
-B3BBBAE51416,3,Community service,0.0,0.0,477
-86002C63D9C4,3,Community service,1.0,0.0,256
-16F6DD028926,4,Community service,0.0,0.0,270
-4D7787F1E2CB,2,Grades for extracurricular activities,1.0,0.0,197
-9A03E46C0A51,3,Grades for extracurricular activities,1.0,0.0,336
-9394F1006E9B,3,Grades for extracurricular activities,1.0,0.0,303
-44B9A0BA45A7,3,Grades for extracurricular activities,1.0,0.0,315
-83CAAFEF8194,2,Grades for extracurricular activities,1.0,0.0,170
-A87D3BEDF899,3,Grades for extracurricular activities,1.0,0.0,315
-E877D5AD16DA,2,Grades for extracurricular activities,1.0,1.0,165
-6CDA4CFF1F30,2,Grades for extracurricular activities,0.0,0.0,190
-833EF924344E,2,Grades for extracurricular activities,0.0,0.0,267
-9F78D521CCF5,4,Grades for extracurricular activities,0.0,0.0,361
-B95270A9AB79,4,Grades for extracurricular activities,0.0,0.0,296
-A0D8B0682C5A,5,Grades for extracurricular activities,0.0,0.0,477
-2693AFBE8AEF,2,Grades for extracurricular activities,1.0,0.0,341
-1D222E2831FC,3,Grades for extracurricular activities,0.0,0.0,251
-3182788D84EC,3,Grades for extracurricular activities,0.0,0.0,316
-BE62C5534E8B,2,Grades for extracurricular activities,1.0,0.0,167
-8C3943289925,3,Grades for extracurricular activities,0.0,0.0,425
-D9C9F849DC3E,3,Grades for extracurricular activities,0.0,0.0,532
-0085F7F83D83,2,Grades for extracurricular activities,0.0,0.0,208
-7B3C62105341,2,Grades for extracurricular activities,1.0,0.0,195
-602BF2AD3B3B,2,Grades for extracurricular activities,0.0,0.0,222
-2C3E3E48A880,3,Grades for extracurricular activities,1.0,0.0,261
-96EF3E46E165,3,Grades for extracurricular activities,0.0,0.0,352
-640315EA64A3,3,Grades for extracurricular activities,1.0,0.0,261
-5F4E561AB62A,2,Grades for extracurricular activities,0.0,0.0,244
-987DDD10D32A,4,Grades for extracurricular activities,0.0,0.0,407
-ED62619C520F,2,Grades for extracurricular activities,0.0,0.0,441
-E7C552A90707,3,Grades for extracurricular activities,1.0,0.0,210
-43AF502C49E6,4,Grades for extracurricular activities,0.0,0.0,409
-3C559F318141,3,Grades for extracurricular activities,0.0,0.0,245
-17A4A5CB6DCE,4,Grades for extracurricular activities,0.0,0.0,328
-73B8CA4B266A,2,Grades for extracurricular activities,1.0,0.0,270
-B1DB05B61A1F,4,Grades for extracurricular activities,1.0,0.0,439
-38D227AB68A0,3,Grades for extracurricular activities,1.0,0.0,288
-0FDEE427FD46,2,Grades for extracurricular activities,1.0,0.0,188
-7666D01522A2,5,Grades for extracurricular activities,1.0,0.0,409
-D1618D180128,5,Grades for extracurricular activities,0.0,0.0,458
-8586AF2475F3,4,Grades for extracurricular activities,0.0,0.0,413
-EC42C3E828E7,4,Grades for extracurricular activities,0.0,0.0,244
-3671DB5110C0,4,Grades for extracurricular activities,0.0,0.0,346
-0F787DD4A61A,3,Grades for extracurricular activities,1.0,0.0,218
-B53910E9E75D,4,Grades for extracurricular activities,0.0,0.0,283
-38E5CA5C3B95,3,Grades for extracurricular activities,0.0,0.0,365
-016A403802E8,1,Grades for extracurricular activities,1.0,0.0,378
-8296F0F59F3D,4,Grades for extracurricular activities,1.0,0.0,266
-784C7AB308C6,2,Grades for extracurricular activities,0.0,0.0,217
-AB20C40854C1,2,Grades for extracurricular activities,0.0,0.0,192
-15F52C3B4580,3,Grades for extracurricular activities,0.0,0.0,398
-AB1F3BA8AED2,2,Grades for extracurricular activities,0.0,0.0,255
-07E3AD494BC0,4,Grades for extracurricular activities,0.0,0.0,350
-D7240B7F063A,3,Grades for extracurricular activities,0.0,0.0,349
-29A05955A444,3,Grades for extracurricular activities,1.0,0.0,298
-E5EF52219F63,2,Grades for extracurricular activities,0.0,0.0,201
-87DC9D17D46E,2,Grades for extracurricular activities,0.0,0.0,189
-833696A5748C,3,Grades for extracurricular activities,1.0,0.0,305
-FAB2A6A368E5,3,Grades for extracurricular activities,0.0,0.0,385
-AADCE1E62CE7,4,Grades for extracurricular activities,0.0,0.0,426
-A817A13D651B,3,Grades for extracurricular activities,0.0,0.0,321
-BAB0E8E2AE82,3,Grades for extracurricular activities,0.0,0.0,305
-B74852381DC0,3,Grades for extracurricular activities,1.0,0.0,335
-7CA2BA44B1A6,4,Grades for extracurricular activities,1.0,0.0,328
-DE74EE90011B,2,Grades for extracurricular activities,0.0,0.0,220
-C82BB4F87265,3,Grades for extracurricular activities,0.0,0.0,189
-B8AB4C6E1F5A,4,Grades for extracurricular activities,1.0,0.0,440
-9A1BB0A511B2,2,Grades for extracurricular activities,1.0,0.0,200
-24041E649D2E,3,Grades for extracurricular activities,1.0,0.0,330
-43B24ED85767,3,Grades for extracurricular activities,1.0,0.0,278
-FC9E2A38AFBB,2,Grades for extracurricular activities,0.0,0.0,168
-4C3B693C4E52,2,Grades for extracurricular activities,1.0,0.0,289
-51A5A4C583D2,3,Grades for extracurricular activities,1.0,0.0,244
-B88301B4E6D7,4,Grades for extracurricular activities,0.0,0.0,377
-B48302EAFB68,4,Grades for extracurricular activities,1.0,0.0,378
-AF41FBC320A5,2,Grades for extracurricular activities,1.0,0.0,216
-58FE015253B7,3,Grades for extracurricular activities,0.0,0.0,319
-5A7743501C3A,3,Grades for extracurricular activities,0.0,0.0,300
-EF9677DEFA79,2,Grades for extracurricular activities,1.0,1.0,232
-D0EACBBBD862,3,Grades for extracurricular activities,0.0,0.0,337
-9D2D6842C1B3,2,Grades for extracurricular activities,1.0,0.0,202
-6F7CCB64354C,2,Grades for extracurricular activities,1.0,0.0,258
-26788B95F2F2,2,Grades for extracurricular activities,1.0,1.0,175
-68B1B9C3EA1D,4,Grades for extracurricular activities,1.0,0.0,431
-9C2A464C9716,3,Grades for extracurricular activities,0.0,0.0,253
-99504CB04F5D,3,Driverless cars,0.0,0.0,314
-EECAA6042680,2,Driverless cars,0.0,0.0,209
-009DECF10E3C,4,Driverless cars,1.0,0.0,279
-4595126165A7,4,Driverless cars,1.0,0.0,431
-1D45838B86D6,3,Driverless cars,1.0,0.0,248
-CA4E45151A4A,2,Driverless cars,0.0,0.0,315
-9085A50A73C1,4,Driverless cars,0.0,0.0,553
-0098E077FFE9,3,Driverless cars,0.0,0.0,388
-6EE9F61F7CDA,3,Driverless cars,1.0,0.0,427
-E21AE194E6C7,2,Driverless cars,1.0,0.0,478
-FBB35C3EF339,3,Driverless cars,0.0,0.0,398
-77A10AAB368A,3,Driverless cars,0.0,0.0,475
-15412ACAC038,3,Driverless cars,0.0,0.0,389
-BA655E4F7018,3,Driverless cars,0.0,0.0,319
-D63D952309C4,2,Driverless cars,0.0,0.0,380
-B08778A20E76,4,Driverless cars,0.0,0.0,510
-D9A51EAE079C,2,Driverless cars,0.0,0.0,202
-5E1785B9D370,3,Driverless cars,0.0,0.0,330
-AA04FD5FC3DA,5,Driverless cars,0.0,0.0,483
-28DDECBB02BD,3,Driverless cars,1.0,0.0,524
-3BEFA845FC27,3,Driverless cars,1.0,0.0,374
-6851B722B3E0,3,Driverless cars,1.0,0.0,583
-C7C9C01597EA,3,Driverless cars,0.0,0.0,432
-C1F21F7AD52C,4,Driverless cars,0.0,0.0,295
-B0F645CD20FF,4,Driverless cars,0.0,0.0,561
-2041F435BCE9,3,Driverless cars,0.0,0.0,337
-9F33EFF66E64,3,Driverless cars,1.0,0.0,330
-EAC54C9C8126,3,Driverless cars,1.0,0.0,383
-30622E13A6A9,2,Driverless cars,1.0,0.0,176
-D225223D0260,3,Driverless cars,1.0,0.0,474
-F96734785610,4,Driverless cars,0.0,0.0,386
-40198D11308F,3,Driverless cars,1.0,0.0,360
-EDB48E8AE23A,2,Driverless cars,0.0,0.0,393
-DA4514D5150E,4,Driverless cars,0.0,0.0,427
-0D660B4F76B4,3,Driverless cars,1.0,0.0,318
-C18BB3762DCE,3,Driverless cars,0.0,0.0,363
-126F954995E7,1,Driverless cars,1.0,0.0,234
-887CE761179C,2,Driverless cars,0.0,0.0,180
-AFE9B6AA1365,3,Driverless cars,1.0,0.0,505
-995122425AC5,5,Driverless cars,0.0,0.0,642
-2C8E8E84FB83,3,Driverless cars,1.0,0.0,338
-8DAFC4139C2D,2,Driverless cars,1.0,0.0,289
-8CC4CD61A265,4,Driverless cars,0.0,0.0,378
-FB4EBC7AAF6E,3,Driverless cars,0.0,0.0,479
-46D1A8FC5D49,4,Driverless cars,0.0,0.0,688
-E2E2F1025D32,3,Driverless cars,0.0,0.0,567
-3E95CBF3E357,4,Driverless cars,1.0,0.0,437
-C4AE4A806A75,4,Driverless cars,1.0,1.0,504
-60E5A59113F8,4,Driverless cars,0.0,0.0,570
-5FFC25FE5E00,3,Driverless cars,1.0,0.0,275
-CCF388E0F66C,4,Driverless cars,0.0,0.0,490
-A5977AF16661,3,Driverless cars,0.0,0.0,384
-C9886768AC9F,2,Driverless cars,1.0,1.0,292
-390767AFC219,4,Driverless cars,0.0,0.0,509
-4D4A979B1FB3,2,Driverless cars,1.0,0.0,196
-41B1A68CF24B,3,Driverless cars,0.0,0.0,364
-59CAD930EF50,3,Driverless cars,0.0,0.0,490
-9BBBB0172EF6,4,Driverless cars,0.0,0.0,544
-3E5E0038C60A,4,Driverless cars,1.0,1.0,632
-937CDD403137,4,Driverless cars,0.0,0.0,417
-301D48946CB9,3,Driverless cars,1.0,0.0,522
-52B9BBCFE9B9,2,Driverless cars,1.0,1.0,330
-32D963437AAA,4,Driverless cars,0.0,0.0,550
-159C128C450E,4,Driverless cars,0.0,0.0,566
-42C139EECD62,3,Driverless cars,0.0,0.0,424
-37FBA54D3C15,2,Driverless cars,0.0,0.0,489
-B9EF80FFB58F,3,Driverless cars,0.0,0.0,522
-7E7702C6A641,4,Driverless cars,1.0,0.0,736
-9715D8D6F842,2,Driverless cars,1.0,0.0,177
-1B2F469FBC51,4,Driverless cars,1.0,1.0,478
-6981DE476642,5,Driverless cars,0.0,0.0,980
-D9ED0ECD0C56,2,Driverless cars,0.0,0.0,381
-F5A4987F3E47,3,Driverless cars,1.0,0.0,296
-57CE9B2BAC9A,4,Driverless cars,0.0,0.0,455
-691D6F21C6D9,3,Driverless cars,0.0,0.0,293
-493DE86CC0CD,3,Driverless cars,0.0,0.0,308
-0BEF6D61E359,3,Driverless cars,0.0,0.0,291
-CB749FF6641A,2,Driverless cars,1.0,0.0,281
-612EB8B104BC,2,Driverless cars,1.0,0.0,176
-A6237107A2CA,2,Driverless cars,1.0,0.0,188
-1C881DF6A68F,4,Driverless cars,1.0,0.0,512
-D7ED6EC515BC,3,Driverless cars,1.0,0.0,392
-370577117FFA,5,Driverless cars,1.0,0.0,616
-B1586F3E92EE,2,Driverless cars,0.0,0.0,263
-8A60E09A7062,2,Driverless cars,1.0,0.0,217
-1FBEFF768D88,2,Driverless cars,0.0,0.0,266
-EF6504905F18,2,Driverless cars,0.0,0.0,219
-E6C2FD3578B3,5,Driverless cars,0.0,0.0,610
-7F77FE73B338,5,Driverless cars,0.0,0.0,621
-2.80738E+11,4,Driverless cars,1.0,0.0,478
-45B7681DBE5C,4,Driverless cars,0.0,0.0,731
-F1EB7660CE74,3,Driverless cars,0.0,0.0,273
-634DEE9B6FA1,3,Driverless cars,1.0,0.0,504
-B8FF5353E626,4,Driverless cars,0.0,0.0,581
-9.4582E+11,4,Driverless cars,1.0,0.0,443
-54DEEF555082,3,Driverless cars,1.0,0.0,395
-D33CD8778DE7,4,Driverless cars,0.0,0.0,574
-CF9923CC8D4B,3,Driverless cars,1.0,0.0,477
-6F8286D752B2,3,Driverless cars,1.0,0.0,424
-01E581DF6DD1,3,Driverless cars,0.0,0.0,276
-6796C6B355AC,3,Driverless cars,0.0,0.0,362
-4676279E486E,3,Driverless cars,1.0,0.0,411
-926706BFA109,5,Driverless cars,0.0,0.0,640
-DDB72DE5A7B2,2,Driverless cars,1.0,0.0,244
-0ED7FBC9925B,2,Driverless cars,1.0,0.0,187
-B242BB046FED,4,Driverless cars,1.0,0.0,492
-105730D34E4B,4,Driverless cars,0.0,0.0,602
-397EE421C84E,2,Driverless cars,0.0,0.0,226
-905A76FFA540,5,Driverless cars,0.0,0.0,669
-2D2A304D3EE8,3,Driverless cars,0.0,0.0,363
-7B700EDFF9DB,3,Driverless cars,0.0,0.0,371
-BD4A81EA9360,2,Driverless cars,0.0,0.0,392
-43ADEC748E1A,2,Driverless cars,1.0,0.0,257
-AFB2995F886F,3,Driverless cars,0.0,0.0,757
-6770F94889E2,5,Driverless cars,1.0,0.0,670
-90CC6AD0B385,3,Driverless cars,0.0,0.0,390
-DECAE402BB38,4,Driverless cars,1.0,0.0,649
-62AC1AA7FC86,2,Driverless cars,0.0,0.0,444
-C045C841BB7B,3,Driverless cars,1.0,0.0,239
-94A5C5B0F0AC,3,Driverless cars,1.0,0.0,203
-DC55E9D28966,3,Driverless cars,0.0,0.0,341
-BF195B6C980A,4,Driverless cars,0.0,0.0,444
-71871D5887C9,4,Driverless cars,0.0,0.0,536
-0578EB5B5FFD,4,Driverless cars,0.0,0.0,547
-46E97FDCA469,3,Driverless cars,1.0,0.0,453
-F4C21F226D20,5,Driverless cars,0.0,0.0,762
-2EF5785AE8E6,3,Driverless cars,1.0,0.0,328
-2CDC948AC51A,2,Driverless cars,0.0,0.0,210
-8110DDAAC3CC,5,Driverless cars,0.0,0.0,632
-2DA4174A3B84,4,Driverless cars,1.0,0.0,469
-B9F4C334368C,4,Driverless cars,0.0,0.0,383
-DFAA2FCC5920,3,Driverless cars,0.0,0.0,436
-3D99FC2386BD,1,Driverless cars,1.0,0.0,165
-B8871B9AAEBC,2,Driverless cars,0.0,0.0,303
-AFEE7E7AB2EF,4,Driverless cars,0.0,0.0,342
-49F60B769BD0,3,Driverless cars,1.0,0.0,255
-2690D4B28188,3,Driverless cars,1.0,1.0,405
-6F5B58C28A2D,5,Driverless cars,0.0,0.0,558
-EBD070DAE867,3,Driverless cars,1.0,0.0,604
-9FE339BCFE2C,5,Does the electoral college work?,,0.0,750
-BE6FC06B8795,3,Does the electoral college work?,,0.0,416
-1755C563AFB2,4,Does the electoral college work?,,0.0,461
-2C8521890B5A,5,Does the electoral college work?,,0.0,979
-F64457891D40,3,Does the electoral college work?,,0.0,496
-603108B7285B,6,Does the electoral college work?,,0.0,876
-A5F0ED6DAA05,2,Does the electoral college work?,,0.0,356
-0EAF5E712F0D,3,Does the electoral college work?,,0.0,223
-7879F32BC3FF,2,Does the electoral college work?,,0.0,445
-82FD6318B4A5,2,Does the electoral college work?,,0.0,325
-1C7FDCD3337C,2,Does the electoral college work?,,0.0,254
-B79F66D2BECA,2,Does the electoral college work?,,0.0,340
-B2F4B9604E5F,3,Does the electoral college work?,,0.0,383
-4905342C1EF9,1,Does the electoral college work?,,1.0,177
-39DD51C9D811,1,Does the electoral college work?,,1.0,260
-18860E0DA892,2,Does the electoral college work?,,0.0,214
-7927FA99C0AD,4,Does the electoral college work?,,0.0,400
-251BBD8AD4F2,3,Does the electoral college work?,,0.0,185
-1361D5E04DC3,1,Does the electoral college work?,,0.0,286
-601547CF479B,3,Does the electoral college work?,,0.0,300
-312D8CFDF5DF,2,Does the electoral college work?,,0.0,429
-5FFC06D0F77E,3,Does the electoral college work?,,0.0,403
-B6261FF12B56,2,Does the electoral college work?,,0.0,173
-C25D94FCB2F6,3,Does the electoral college work?,,0.0,576
-2834DAFAB489,3,Does the electoral college work?,,0.0,429
-AE84AD104718,4,Does the electoral college work?,,0.0,345
-BB27E087BE9E,3,Does the electoral college work?,,0.0,410
-945DC098A326,2,Does the electoral college work?,,0.0,273
-09483BB18BC3,3,Does the electoral college work?,,0.0,596
-CE070B80DB6A,3,Does the electoral college work?,,0.0,267
-AB59B37ACAED,1,Does the electoral college work?,,0.0,218
-085306A6A82C,4,Does the electoral college work?,,0.0,363
-B67DFD07510C,3,Does the electoral college work?,,0.0,343
-E23D057A2674,3,Does the electoral college work?,,0.0,268
-3839A6392F64,5,Does the electoral college work?,,0.0,576
-FAF9437BCC50,2,Does the electoral college work?,,0.0,261
-F760D3198FDE,3,Does the electoral college work?,,0.0,334
-DCF72C5A4C3B,4,Does the electoral college work?,,0.0,485
-0195CE164102,1,Does the electoral college work?,,0.0,181
-53075D4CA4B0,4,Does the electoral college work?,,0.0,322
-B3A666840EE1,2,Does the electoral college work?,,0.0,450
-3C5CFABBA1F0,5,Does the electoral college work?,,0.0,854
-F1A43B355944,2,Does the electoral college work?,,0.0,315
-1CD84A125450,2,Does the electoral college work?,,0.0,571
-B33BA4AD552E,3,Does the electoral college work?,,0.0,309
-A8E73414941A,3,Does the electoral college work?,,0.0,468
-610F5BE289C4,5,Does the electoral college work?,,0.0,622
-0A3BD65C583A,4,Does the electoral college work?,,0.0,408
-0A9A938F883C,4,Does the electoral college work?,,0.0,494
-0EF91AC5D457,2,Does the electoral college work?,,0.0,211
-E5C0A11D06E2,3,Does the electoral college work?,,0.0,263
-E7E236D1E209,4,Does the electoral college work?,,0.0,460
-9FDB425F1FE9,6,Does the electoral college work?,,0.0,659
-7D681EE99FF3,1,Does the electoral college work?,,0.0,201
-228001464BD0,3,Does the electoral college work?,,0.0,358
-720030D83705,1,Does the electoral college work?,,0.0,212
-D605E53F7D16,3,Does the electoral college work?,,0.0,433
-5991DAD0977F,4,Does the electoral college work?,,0.0,676
-784E5F6EF6E1,4,Does the electoral college work?,,0.0,630
-13C78F5B1679,1,Does the electoral college work?,,1.0,415
-4A19AA269331,2,Does the electoral college work?,,0.0,295
-148CA62EF887,3,Does the electoral college work?,,1.0,493
-0CA3A2E98524,3,Does the electoral college work?,,0.0,293
-3A3AD368D10E,5,Does the electoral college work?,,0.0,1022
-E75466C9E022,4,Does the electoral college work?,,0.0,490
-1A5882613E94,3,Does the electoral college work?,,0.0,363
-D5CF013276DB,2,Does the electoral college work?,,0.0,177
-B6C009160238,2,Does the electoral college work?,,0.0,238
-A23FF67A91B5,2,Does the electoral college work?,,0.0,303
-3FF2F530D590,2,Does the electoral college work?,,0.0,208
-BA13D9BB033E,3,Does the electoral college work?,,0.0,321
-890041E3B381,3,Does the electoral college work?,,0.0,489
-EED4EEF4523A,3,Does the electoral college work?,,0.0,453
-E862C9EC5EC5,3,Does the electoral college work?,,0.0,375
-3DF2CC265EF3,4,Does the electoral college work?,,0.0,520
-4453444AF383,3,Does the electoral college work?,,0.0,306
-3F15318ECD44,3,Does the electoral college work?,,0.0,478
-FE15824E02F0,3,Does the electoral college work?,,0.0,510
-530F622827DE,3,Does the electoral college work?,,0.0,440
-C07E3C23CE7B,1,Does the electoral college work?,,0.0,327
-F6FFC6846BEC,4,Does the electoral college work?,,0.0,392
-9AEBAA2BE62D,2,Does the electoral college work?,,0.0,283
-20A0C1C766DF,4,Does the electoral college work?,,0.0,503
-D78BFBFC52CC,4,Does the electoral college work?,,0.0,555
-671AEA2900EF,1,Does the electoral college work?,,0.0,427
-F5419CDEF2D6,4,Does the electoral college work?,,0.0,523
-4E9C1118F452,3,Does the electoral college work?,,0.0,245
-E6FDA0489273,3,Does the electoral college work?,,0.0,350
-74CA2200A7FB,4,Does the electoral college work?,,0.0,477
-48D4153FEA5C,2,Does the electoral college work?,,0.0,188
-824C74C0A20F,3,Does the electoral college work?,,0.0,383
-63268F421EE1,2,Does the electoral college work?,,0.0,281
-2B3DBFA4579D,3,Does the electoral college work?,,0.0,471
-B53ED19CD783,3,Does the electoral college work?,,0.0,304
-091375884D88,3,Does the electoral college work?,,0.0,398
-F680F4460788,5,Does the electoral college work?,,0.0,667
-ED3AE3322B08,4,Does the electoral college work?,,0.0,631
-2EE82B77E7E8,4,Does the electoral college work?,,0.0,294
-EFD083A64487,3,Does the electoral college work?,,0.0,319
-F33716BB250A,2,Does the electoral college work?,,0.0,248
-6C3E863C67FC,5,Does the electoral college work?,,0.0,618
-7B1981581BC7,4,Does the electoral college work?,,0.0,654
-DF72D063A74D,4,Does the electoral college work?,,0.0,564
-67569429BA4F,2,Does the electoral college work?,,0.0,325
-29A278268FA2,3,Does the electoral college work?,,0.0,427
-8B7A871FC14B,1,Does the electoral college work?,,0.0,269
-F36CC3998B8C,2,Does the electoral college work?,,0.0,309
-7992A703BD00,4,Does the electoral college work?,,0.0,528
-40714DE69215,4,Does the electoral college work?,,1.0,542
-11461A6C46C6,3,Does the electoral college work?,,0.0,414
-FB07A07B9082,3,Does the electoral college work?,,0.0,473
-4478B3244F49,2,Does the electoral college work?,,0.0,328
-0DBE82E9933F,1,Does the electoral college work?,,0.0,462
-D8824F42C5CF,4,Does the electoral college work?,,0.0,498
-EE426846F3D3,5,Does the electoral college work?,,0.0,572
-08E7FC23D9C9,2,Does the electoral college work?,,1.0,216
-659461FD20E3,3,Does the electoral college work?,,0.0,277
-C1D354F07E03,5,Does the electoral college work?,,0.0,598
-080912B0093E,2,Does the electoral college work?,,0.0,305
-A9E9593131B3,2,Does the electoral college work?,,0.0,235
-98F212E552EC,3,Does the electoral college work?,,0.0,293
-422A3A47C33E,3,Does the electoral college work?,,0.0,574
-19AE5A267720,1,Does the electoral college work?,,1.0,225
-2ABF91C208B8,3,Does the electoral college work?,,0.0,501
-9C2E6F09CC73,5,Does the electoral college work?,,0.0,555
-0E37E20C3021,4,Does the electoral college work?,,0.0,461
-97DD2D770B03,4,Does the electoral college work?,,0.0,399
-2D617E37684A,2,Does the electoral college work?,,0.0,262
-F77057DAD75B,3,Does the electoral college work?,,0.0,320
-83998F1D3F9F,4,Does the electoral college work?,,0.0,533
-B9E9DC1D176F,2,Does the electoral college work?,,0.0,234
-07D075719A6D,3,Does the electoral college work?,,0.0,358
-0B30792F314D,3,Does the electoral college work?,,0.0,557
-7E0264CD0ADF,6,Does the electoral college work?,,0.0,805
-7F3555304C81,2,Does the electoral college work?,,1.0,186
-44128AB790AD,3,Does the electoral college work?,,0.0,242
-06397A757BA9,3,Does the electoral college work?,,0.0,562
-65E9951C2D75,4,Does the electoral college work?,,1.0,472
-1A25F592A8B1,1,Does the electoral college work?,,0.0,280
-72F56A4CC1DE,2,Does the electoral college work?,,0.0,321
-917E4889D3EF,2,Does the electoral college work?,,0.0,168
-52AB12F80AAA,2,Does the electoral college work?,,0.0,205
-54DE9CAB7083,4,Does the electoral college work?,,0.0,579
-43B1B2261B09,4,Does the electoral college work?,,0.0,504
-CC96CF4D3854,5,Does the electoral college work?,,0.0,465
-B92A891555CA,3,Does the electoral college work?,,0.0,406
-B396296EF19F,4,Does the electoral college work?,,0.0,601
-F2FB7E31855B,2,Does the electoral college work?,,0.0,425
-992AD0F505B0,3,Does the electoral college work?,,0.0,473
-67325C66D1E0,2,Does the electoral college work?,,0.0,155
-D8DDA0317E6D,4,Does the electoral college work?,,0.0,577
-E8D0E2444ADD,2,Does the electoral college work?,,0.0,288
-4920AFA7EF14,4,Does the electoral college work?,,0.0,296
-9A14DA33B8EC,3,Does the electoral college work?,,0.0,361
-08BE7B30414F,3,Does the electoral college work?,,0.0,321
-2D8C767B44E7,1,Does the electoral college work?,,1.0,308
-98FD2BF096A9,2,Does the electoral college work?,,0.0,322
-5694D233EAF6,4,Does the electoral college work?,,0.0,316
-8170BE912389,3,Does the electoral college work?,,0.0,346
-7219B95E033D,1,Does the electoral college work?,,0.0,176
-EA72C7134BEF,4,Does the electoral college work?,,0.0,815
-9DE2E5AB1889,3,Does the electoral college work?,,0.0,312
-7369F8A33958,2,Does the electoral college work?,,0.0,280
-D7401AE3A016,4,Does the electoral college work?,,0.0,500
-7F01B2A58AF8,2,Does the electoral college work?,,0.0,262
-8B20E42A2FCD,2,Does the electoral college work?,,0.0,214
-DCDE1C43C218,5,Does the electoral college work?,,0.0,532
-A49E1A5FA91B,5,Does the electoral college work?,,0.0,580
-4E8B94ED1F82,3,Does the electoral college work?,,0.0,513
-B374D93D2A76,1,Does the electoral college work?,,0.0,214
-54FB3EA961E4,3,Does the electoral college work?,,0.0,309
-46527BA000FB,4,Does the electoral college work?,,0.0,521
-EB901EEC8E98,2,Does the electoral college work?,,0.0,222
-3FDCA0372760,3,Does the electoral college work?,,0.0,689
-146550E45D18,2,Does the electoral college work?,,0.0,522
-56F4DD4B33D1,4,Does the electoral college work?,,0.0,420
-F789157CB6E6,3,Does the electoral college work?,,0.0,310
-9B968665218F,5,Does the electoral college work?,,0.0,693
-B4D70523689C,4,Does the electoral college work?,,0.0,385
-2B8301B2C7B7,2,Does the electoral college work?,,0.0,376
-1EC5C39D73B1,4,Does the electoral college work?,,0.0,506
-69FFE53A2E5E,4,Does the electoral college work?,,0.0,438
-16D1DCBC366E,4,Cell phones at school,0.0,0.0,337
-1C8564154C20,2,Cell phones at school,1.0,0.0,234
-9ABAA03ACB4B,3,Cell phones at school,1.0,0.0,268
-3E2C1148077C,3,Cell phones at school,1.0,0.0,362
-EAC3596461E7,3,Cell phones at school,0.0,0.0,304
-53B9330A8106,3,Cell phones at school,1.0,0.0,308
-7BE7CE9DA4E9,3,Cell phones at school,0.0,0.0,453
-A27F852ECCC3,3,Cell phones at school,1.0,0.0,284
-62BE2CD4427F,2,Cell phones at school,0.0,0.0,163
-33D741DE2BCA,3,Cell phones at school,1.0,0.0,331
-EE92D5471D45,3,Cell phones at school,0.0,0.0,262
-87186C957B20,2,Cell phones at school,1.0,0.0,163
-326DEFF8D486,4,Cell phones at school,1.0,0.0,371
-05FFBFA9B3BA,3,Cell phones at school,0.0,0.0,268
-AE6462B51991,3,Cell phones at school,0.0,0.0,280
-9EADCECA2FB8,2,Cell phones at school,0.0,1.0,225
-CF7F36B7EA2E,5,Cell phones at school,1.0,0.0,441
-51E211998DF0,3,Cell phones at school,1.0,0.0,298
-EA9AFF6762A7,4,Cell phones at school,1.0,0.0,304
-52C5975044F4,4,Cell phones at school,0.0,0.0,333
-A6B380D5DEBB,3,Cell phones at school,,1.0,407
-F4F623308FCF,4,Cell phones at school,0.0,0.0,295
-1A6338E69BC6,5,Cell phones at school,0.0,0.0,547
-60D68C264688,3,Cell phones at school,0.0,0.0,177
-2ACDFF7FCAAA,2,Cell phones at school,1.0,1.0,163
-A7EB29E9B6E4,4,Cell phones at school,1.0,0.0,411
-37FDBF9C7EE7,3,Cell phones at school,0.0,0.0,234
-E4DA68D2918E,3,Cell phones at school,1.0,0.0,419
-71A85D2651C3,4,Cell phones at school,0.0,0.0,481
-C6F509A96B5B,3,Cell phones at school,1.0,0.0,250
-0F571C3502D3,4,Cell phones at school,1.0,0.0,373
-3FB024B6D050,3,Cell phones at school,1.0,0.0,338
-8BA0BFC49C4F,4,Cell phones at school,1.0,0.0,372
-2EC2D5F64FD8,2,Cell phones at school,1.0,0.0,173
-0F2FAAC3EEA0,4,Cell phones at school,0.0,0.0,261
-561F034DEF7C,4,Cell phones at school,0.0,0.0,406
-EAF09825C7C6,4,Cell phones at school,0.0,0.0,430
-D9DD8E066439,4,Cell phones at school,0.0,0.0,359
-199980ADEC34,3,Cell phones at school,0.0,0.0,306
-40355ED1C675,3,Cell phones at school,0.0,0.0,301
-BAAE75D65C1D,3,Cell phones at school,0.0,0.0,257
-E3752B328709,3,Cell phones at school,1.0,0.0,256
-AEBBFD25000D,2,Cell phones at school,0.0,0.0,201
-E0BC570E02EF,3,Cell phones at school,1.0,0.0,366
-0BAF08001514,2,Cell phones at school,0.0,0.0,272
-CB648246281B,3,Cell phones at school,0.0,0.0,474
-78A6A188B132,4,Cell phones at school,1.0,0.0,261
-08BFFA9AD871,3,Cell phones at school,0.0,0.0,282
-90764819E3A9,3,Cell phones at school,0.0,0.0,411
-DA0BA97C216D,5,Cell phones at school,0.0,0.0,552
-70164FD46A60,5,Cell phones at school,0.0,0.0,370
-65AFC6455E89,3,Cell phones at school,1.0,0.0,333
-E83B8BD5D5A4,3,Cell phones at school,0.0,0.0,323
-B30F7524C444,3,Cell phones at school,0.0,0.0,230
-C9C61B8A1FEC,3,Cell phones at school,0.0,0.0,396
-30DB0EC83D10,3,Cell phones at school,1.0,0.0,244
-23011CDB368B,2,Cell phones at school,0.0,0.0,356
-EF907722A512,3,Cell phones at school,1.0,0.0,212
-C20C1032FA1C,3,Cell phones at school,0.0,0.0,268
-E97A5C116E30,4,Cell phones at school,0.0,0.0,344
-2C1BB6C07105,3,Cell phones at school,0.0,0.0,377
-C9CB05ABAE95,3,Cell phones at school,0.0,0.0,336
-A3EA9A580A6A,2,Cell phones at school,1.0,0.0,281
-19B5612E4AC4,3,Cell phones at school,1.0,0.0,165
-36AADFA80764,4,Cell phones at school,0.0,0.0,296
-0563F089C239,3,Cell phones at school,1.0,1.0,339
-D401F5D87E45,3,Cell phones at school,1.0,1.0,254
-067A65349063,2,Cell phones at school,0.0,0.0,237
-C702182B24A5,4,Cell phones at school,0.0,0.0,292
-9A1B79DE1DBC,3,Cell phones at school,1.0,0.0,236
-A0DE768B504A,2,Cell phones at school,1.0,0.0,277
-4390794B2751,2,Cell phones at school,1.0,0.0,218
-6621856784A9,2,Cell phones at school,1.0,0.0,211
-4295337EFE17,2,Cell phones at school,1.0,0.0,197
-51DD6A82BD9D,2,Cell phones at school,1.0,1.0,185
-788E89F6806C,2,Cell phones at school,0.0,0.0,152
-7CDF01D1DB32,3,Cell phones at school,1.0,0.0,258
-01ACD1326679,2,Cell phones at school,0.0,0.0,258
-A3E8BB69CC48,2,Cell phones at school,1.0,0.0,185
-934980B8A79A,3,Cell phones at school,0.0,0.0,277
-E9739967700C,2,Cell phones at school,1.0,0.0,248
-393BDF8C7897,2,Cell phones at school,1.0,0.0,163
-E12450BAE343,4,Distance learning,0.0,1.0,523
-0982DD0EB8E5,3,Distance learning,0.0,1.0,320
-B48D82A4EC73,5,Distance learning,0.0,0.0,459
-F7D8A49D3396,5,Distance learning,0.0,0.0,1001
-9F1CC7603B64,3,Distance learning,1.0,1.0,322
-D8EAAA9AB53B,5,Distance learning,1.0,0.0,644
-CEF302996231,4,Distance learning,1.0,1.0,473
-07397A3E9D8D,5,Distance learning,0.0,0.0,773
-FC9DA73D1EA0,4,Distance learning,0.0,1.0,503
-2379C4EA00DF,5,Distance learning,1.0,0.0,602
-453F56D5BB3E,3,Distance learning,1.0,1.0,366
-A5A55FE930C4,5,Distance learning,0.0,0.0,1035
-CF0214901725,3,Distance learning,1.0,1.0,338
-7BA662FCD635,3,Distance learning,0.0,0.0,356
-BC27CDCD1A45,5,Distance learning,0.0,0.0,656
-EE1661BF8227,6,Distance learning,0.0,0.0,808
-BF205C369289,4,Distance learning,0.0,0.0,469
-705C7BF3BCF0,4,Distance learning,0.0,0.0,353
-75727BE9749A,4,Distance learning,1.0,0.0,510
-65D771A9D1FD,6,Distance learning,0.0,0.0,735
-3BE469553D75,3,Distance learning,1.0,1.0,245
-E0C638AF8B52,5,Distance learning,1.0,0.0,716
-F7AAC922ED23,4,Distance learning,0.0,0.0,424
-33F18D5D8867,5,Distance learning,0.0,1.0,589
-24E7F271035B,3,Distance learning,0.0,1.0,345
-AE0675B526C2,4,Distance learning,1.0,0.0,392
-CE2EC298670A,3,Distance learning,1.0,1.0,957
-E272662CDFFC,5,Distance learning,0.0,0.0,517
-7DD12D888212,3,Distance learning,1.0,1.0,364
-343A95F8B1A2,5,Distance learning,0.0,0.0,663
-56AC4BE71C2F,2,Distance learning,0.0,1.0,212
-B736B35EC849,4,Distance learning,0.0,0.0,478
-5B0F0C4C998D,4,Distance learning,0.0,0.0,512
-8DD6B1101415,6,Distance learning,1.0,0.0,792
-318F40822873,6,Distance learning,0.0,0.0,904
-5690C4B1DE7E,5,Distance learning,0.0,0.0,831
-ABED0C27DF2D,5,Distance learning,0.0,0.0,719
-B6F12A1662D4,5,Distance learning,0.0,0.0,783
-3E0A9E722795,4,Distance learning,1.0,1.0,378
-42D8CCA3643E,5,Distance learning,1.0,0.0,692
-572258CAB3B0,6,Distance learning,1.0,0.0,934
-B932887DC40A,4,Distance learning,1.0,0.0,371
-2165829CACBD,4,Distance learning,0.0,0.0,710
-F67D6B12D494,5,Distance learning,1.0,0.0,685
-F7DFF6D988A0,5,Distance learning,1.0,0.0,562
-4548C04F9AC7,1,Distance learning,0.0,1.0,959
-5F8C39B2B552,4,Distance learning,1.0,0.0,437
-46A196DFB54F,4,Distance learning,0.0,1.0,492
-E46C52182D66,6,Distance learning,1.0,0.0,762
-D1ACADAC5ED4,6,Distance learning,0.0,0.0,906
-01C53183305A,2,Distance learning,1.0,1.0,183
-A24A28C64B6B,5,Distance learning,1.0,0.0,748
-54E67CFD7039,6,Distance learning,0.0,0.0,825
-A3A00BA86199,5,Distance learning,1.0,0.0,526
-098FA5D40CF6,4,Distance learning,0.0,0.0,448
-2FC6AA5BBAE9,5,Distance learning,1.0,0.0,640
-D51B0DF8AEEA,4,Distance learning,0.0,0.0,356
-5419620CA869,5,Distance learning,1.0,0.0,650
-5A39C21B332E,6,Distance learning,0.0,0.0,1062
-678F9DC7579A,5,Distance learning,0.0,0.0,540
-49619EA08A55,3,Distance learning,1.0,1.0,300
-C743CBC9C988,5,Distance learning,0.0,0.0,721
-10E7A0414D14,3,Distance learning,0.0,1.0,511
-DA892A0397A7,6,Distance learning,0.0,0.0,840
-77AD6EF55B2C,5,Distance learning,1.0,0.0,843
-3F4D8262235A,3,Distance learning,1.0,1.0,377
-64EB91C84A32,4,Distance learning,1.0,1.0,343
-D92E631AA886,5,Distance learning,0.0,0.0,434
-6CF7172119EB,5,Distance learning,0.0,0.0,891
-27AFA00901D3,4,Distance learning,1.0,0.0,318
-1C088E6CD17E,6,Distance learning,0.0,0.0,851
-08FC0154E0EF,2,Distance learning,1.0,1.0,279
-073F001C3DAB,6,Distance learning,0.0,0.0,832
-1D0EC331D8F6,5,Distance learning,0.0,0.0,689
-B1687066F985,6,Distance learning,0.0,0.0,855
-9256EDDD856B,5,Distance learning,1.0,0.0,1058
-88860671767F,4,Distance learning,1.0,1.0,317
-BA541CCAA2FF,3,Distance learning,1.0,1.0,360
-F2AF7AB56B7A,6,Distance learning,1.0,0.0,859
-16A2070EB15F,6,Distance learning,0.0,0.0,944
-9401DDD45E43,4,Distance learning,0.0,0.0,492
-908906779AB1,5,Distance learning,1.0,0.0,894
-3FC093EFB96C,6,Distance learning,0.0,0.0,1008
-C0307836F819,4,Distance learning,0.0,0.0,587
-BD4BFB4E8C6B,4,Distance learning,1.0,1.0,357
-86245BB1A314,5,Distance learning,0.0,0.0,628
-20E2A9554CFD,4,Distance learning,0.0,0.0,470
-5EE526AB840B,4,Distance learning,0.0,1.0,530
-4EAB0293267B,3,Distance learning,0.0,0.0,264
-B60BD5B9D118,4,Distance learning,0.0,0.0,414
-52DC3B7C3952,4,Distance learning,1.0,1.0,508
-87A8B315A26E,3,Distance learning,1.0,1.0,346
-50E6B14375AB,5,Distance learning,1.0,0.0,521
-74A1DF7F9403,4,Distance learning,0.0,0.0,568
-1DB195AA7BE3,2,Distance learning,0.0,1.0,609
-14DC8313ACDD,5,Distance learning,1.0,0.0,566
-287F79B6D6F6,6,Distance learning,0.0,0.0,836
-F29244150DCB,4,Distance learning,1.0,1.0,495
-62AFBD98AFA9,5,Distance learning,0.0,0.0,576
-AE425A221021,5,Distance learning,1.0,0.0,370
-C5F5F1D83B63,4,Distance learning,0.0,0.0,476
-E661EBA39ADC,5,Distance learning,1.0,0.0,877
-EAD34355445F,5,Distance learning,0.0,0.0,603
-0DF2DA5C58FA,4,Distance learning,1.0,0.0,430
-F368BBECCCD1,4,Distance learning,0.0,0.0,352
-D7DB18D1807F,6,Distance learning,1.0,0.0,766
-5D438CA4AE18,5,Distance learning,0.0,0.0,465
-774AC0E422C9,4,Distance learning,0.0,0.0,470
-60C183CFA58F,5,Distance learning,1.0,0.0,1004
-E099AB8BFFC5,3,Distance learning,1.0,0.0,533
-552E1E612147,5,Distance learning,0.0,0.0,772
-805817402C5E,5,Distance learning,0.0,0.0,729
-1BB2EB85C41C,3,Distance learning,1.0,0.0,700
-B86D09F6A43A,5,Distance learning,1.0,0.0,820
-88A4F79B5203,4,Distance learning,0.0,0.0,409
-2089EF1099EB,3,Distance learning,1.0,1.0,1144
-EFDC396D9F7A,3,Distance learning,0.0,1.0,343
-16D2B327B978,6,Distance learning,0.0,0.0,840
-0527DB04DCC0,6,Distance learning,0.0,0.0,945
-ABC59FCA6150,4,Distance learning,1.0,1.0,549
-D800E94913B4,4,Distance learning,0.0,0.0,556
-D6E2AF2B1B54,5,Distance learning,0.0,0.0,519
-4332C80A5690,4,Distance learning,0.0,0.0,402
-1B9E20C72CD3,4,Distance learning,0.0,0.0,419
-0B720B5EA0E9,4,Distance learning,1.0,1.0,405
-22164E215B04,3,Distance learning,1.0,1.0,330
-366BB66B5A89,4,Distance learning,1.0,0.0,463
-BA881F8A8909,5,Distance learning,0.0,0.0,717
-866DC580CBF3,5,Distance learning,0.0,0.0,606
-11F106935EDA,5,Distance learning,0.0,1.0,614
-294C41270CAB,4,Distance learning,0.0,1.0,389
-8D2C20BDCDE0,6,Distance learning,0.0,0.0,870
-13CFDB110C7C,4,Distance learning,0.0,0.0,638
-0A082DA0A890,3,Distance learning,1.0,1.0,319
-2D508127DEF1,4,Distance learning,1.0,1.0,492
-55F9635ECFD7,4,Distance learning,0.0,0.0,442
-669954011A4C,6,Distance learning,0.0,0.0,1115
-764CF7C9DF70,6,Distance learning,0.0,0.0,1023
-E974D272C14E,5,Distance learning,0.0,0.0,708
-F38B43CAEEEB,5,Distance learning,0.0,0.0,535
-3821238FE334,4,Distance learning,0.0,1.0,462
-C5E72440FE13,4,Distance learning,0.0,0.0,358
-134BAA2D43CF,2,Distance learning,0.0,1.0,305
-2BA422F3619F,3,Distance learning,1.0,1.0,600
-49D702493C91,6,Distance learning,0.0,0.0,790
-A6B037934481,3,Distance learning,1.0,0.0,434
-391FDAA58AA0,3,Distance learning,0.0,1.0,248
-B68ED8EDBA5D,6,Distance learning,0.0,0.0,796
-DE17AE0AFF7D,5,Distance learning,1.0,0.0,992
-C8359CAD745F,3,Distance learning,0.0,0.0,211
-AF9AAA672210,4,Seeking multiple opinions,0.0,0.0,891
-1AE40323F062,4,Seeking multiple opinions,1.0,0.0,480
-08C34A980940,5,Seeking multiple opinions,0.0,0.0,1163
-1C6B5FFBD027,3,Seeking multiple opinions,0.0,0.0,388
-63C087C70C54,4,Seeking multiple opinions,0.0,0.0,430
-51EFEB9D8D09,3,Seeking multiple opinions,0.0,0.0,291
-8E89A7A62A82,3,Seeking multiple opinions,1.0,0.0,437
-AFF314E99BF2,3,Seeking multiple opinions,1.0,1.0,494
-2DCD1AE7AED4,4,Seeking multiple opinions,1.0,0.0,323
-42BBC5BB7D71,4,Seeking multiple opinions,0.0,0.0,523
-AE7DE878CED5,4,Seeking multiple opinions,0.0,0.0,932
-5A8F4BFCF4F1,4,Seeking multiple opinions,0.0,0.0,500
-8B5B15211390,4,Seeking multiple opinions,0.0,0.0,483
-2DE95E7D6776,5,Seeking multiple opinions,0.0,0.0,533
-D7301CAAFAB0,3,Seeking multiple opinions,1.0,1.0,496
-5F27253980BB,4,Seeking multiple opinions,0.0,0.0,504
-11BEB30F68EA,2,Seeking multiple opinions,0.0,1.0,193
-893B6A0CDB2D,4,Seeking multiple opinions,0.0,0.0,546
-0EA59AC549C4,4,Seeking multiple opinions,0.0,0.0,399
-8E2246CF7F85,4,Seeking multiple opinions,0.0,0.0,443
-0611BEFA3685,4,Seeking multiple opinions,0.0,0.0,555
-44A73349B60A,6,Seeking multiple opinions,0.0,0.0,758
-B38CEB26C2AB,2,Seeking multiple opinions,1.0,0.0,642
-2E04D645D0AD,4,Seeking multiple opinions,0.0,0.0,564
-97AD49AE2944,5,Seeking multiple opinions,0.0,0.0,1131
-0B998187123D,4,Seeking multiple opinions,0.0,0.0,443
-6B32D01DB822,4,Seeking multiple opinions,0.0,0.0,464
-57D8DC790742,3,Seeking multiple opinions,0.0,0.0,305
-4BE21E5EFBA9,4,Seeking multiple opinions,0.0,0.0,414
-1546CF3CFEEF,4,Seeking multiple opinions,0.0,0.0,570
-9E8F3C6405CA,3,Seeking multiple opinions,1.0,1.0,278
-BF7DA06D503F,6,Seeking multiple opinions,0.0,0.0,1082
-72EEE627E450,4,Seeking multiple opinions,0.0,0.0,447
-6629CFE36B2C,4,Seeking multiple opinions,0.0,0.0,674
-C262CF549A63,2,Seeking multiple opinions,1.0,0.0,293
-29CA453A339D,4,Seeking multiple opinions,0.0,0.0,575
-6C6F9213C5C4,4,Seeking multiple opinions,0.0,0.0,376
-EDDFFD34DBD4,3,Seeking multiple opinions,0.0,0.0,509
-AC04DCF3041C,3,Seeking multiple opinions,0.0,0.0,341
-06C145EE7C45,4,Seeking multiple opinions,0.0,0.0,629
-D06845D6FB0B,4,Seeking multiple opinions,1.0,0.0,1032
-B996860E00A4,5,Seeking multiple opinions,0.0,0.0,610
-2189471C5C78,4,Seeking multiple opinions,1.0,0.0,780
-5C5B17B1E3FA,4,Seeking multiple opinions,1.0,0.0,669
-4BB688100D15,4,Seeking multiple opinions,0.0,0.0,522
-F463CF95C8EF,4,Seeking multiple opinions,0.0,0.0,502
-18925C953322,3,Seeking multiple opinions,0.0,0.0,307
-C555B9B02440,2,Seeking multiple opinions,0.0,0.0,286
-A868395AEAAB,4,Seeking multiple opinions,0.0,0.0,457
-8C9F3C1C03BF,4,Seeking multiple opinions,1.0,0.0,403
-D6FD06B5AAEA,5,Seeking multiple opinions,0.0,0.0,529
-2B605EED5E4E,4,Seeking multiple opinions,1.0,0.0,553
-27A071CC4338,2,Seeking multiple opinions,0.0,0.0,308
-E949DAF7C54B,5,Seeking multiple opinions,0.0,0.0,877
-5DACADC48565,3,Seeking multiple opinions,1.0,0.0,334
-A9872AFF064E,5,Seeking multiple opinions,1.0,0.0,1025
-9F58F5814567,3,Seeking multiple opinions,1.0,0.0,459
-D7497B662A49,5,Seeking multiple opinions,1.0,0.0,661
-7A532625FFDC,3,Seeking multiple opinions,0.0,0.0,447
-19D02F757F74,3,Seeking multiple opinions,1.0,0.0,331
-B5BE21756CF7,4,Seeking multiple opinions,0.0,0.0,445
-6C59EAA45BC1,5,Seeking multiple opinions,0.0,0.0,817
-9451FC111896,4,Seeking multiple opinions,0.0,0.0,397
-FBBA8C2C378A,2,Seeking multiple opinions,0.0,0.0,180
-EC591630ED15,4,Seeking multiple opinions,0.0,0.0,842
-7B175B939A72,3,Seeking multiple opinions,0.0,0.0,222
-900853D24E86,3,Seeking multiple opinions,0.0,0.0,594
-1BA91BC3D89A,5,Seeking multiple opinions,0.0,0.0,1064
-D344430F21DA,4,Seeking multiple opinions,0.0,0.0,668
-D3AA884640DB,5,Seeking multiple opinions,1.0,0.0,574
-3253860FE997,4,Seeking multiple opinions,1.0,0.0,468
-4A81C9528150,4,Seeking multiple opinions,0.0,0.0,363
-A0928D4B7EC7,4,Seeking multiple opinions,0.0,0.0,478
-3FF04D1D12B0,5,Seeking multiple opinions,0.0,0.0,635
-C4DFB24CF0DB,3,Seeking multiple opinions,1.0,1.0,329
-04810832D23A,2,Seeking multiple opinions,1.0,0.0,180
-1706A44CC656,4,Seeking multiple opinions,0.0,0.0,774
-FCEC225CA2D0,3,Seeking multiple opinions,0.0,0.0,329
-0C80AA2C816D,3,Seeking multiple opinions,0.0,0.0,277
-7F2C3D877C97,4,Seeking multiple opinions,1.0,0.0,562
-AB8EFBD82820,4,Seeking multiple opinions,0.0,0.0,364
-E774D4694AFA,3,Seeking multiple opinions,0.0,0.0,330
-CA488B39385B,4,Seeking multiple opinions,0.0,0.0,453
-35242F4AB789,3,Seeking multiple opinions,0.0,0.0,305
-95ED30690B8C,4,Seeking multiple opinions,0.0,0.0,482
-3C8360258FE5,4,Seeking multiple opinions,1.0,0.0,365
-D2B408505884,5,Seeking multiple opinions,0.0,0.0,646
-F0AE4067D9AA,2,Seeking multiple opinions,1.0,0.0,176
-A8E16767A2DA,5,Seeking multiple opinions,0.0,0.0,628
-94C41739F214,5,Seeking multiple opinions,0.0,0.0,597
-7476076AF500,4,Seeking multiple opinions,0.0,0.0,500
-DE2A70D1284E,6,Seeking multiple opinions,0.0,0.0,814
-47228B569E22,4,Seeking multiple opinions,1.0,0.0,1009
-5F9112AA4917,6,Seeking multiple opinions,0.0,0.0,822
-34FB9E0DF44A,3,Seeking multiple opinions,1.0,0.0,304
-E62935191079,4,Seeking multiple opinions,0.0,0.0,491
-DD1D41CC5388,4,Seeking multiple opinions,0.0,0.0,700
-727F83C82B08,4,Seeking multiple opinions,1.0,0.0,512
-3E8567275081,4,Seeking multiple opinions,0.0,0.0,431
-999664D56FFC,4,Seeking multiple opinions,0.0,0.0,522
-2AFADBF8D316,5,Seeking multiple opinions,1.0,0.0,564
-135F922187BC,4,Seeking multiple opinions,1.0,0.0,452
-4CC422B5E710,3,Seeking multiple opinions,1.0,0.0,282
-04F17031683C,2,Seeking multiple opinions,1.0,0.0,255
-7CED441887D8,4,Seeking multiple opinions,0.0,0.0,459
-7C7B4E411791,4,Seeking multiple opinions,1.0,0.0,496
-53B5A0C383D7,4,Seeking multiple opinions,0.0,0.0,521
-E0641441E7B6,3,Seeking multiple opinions,0.0,0.0,295
-8DFFA4FB6135,5,Seeking multiple opinions,1.0,0.0,1145
-E7E7F9BA0F30,4,Seeking multiple opinions,0.0,0.0,579
-9741216B0425,5,Seeking multiple opinions,0.0,0.0,744
-50BCAECC0F0B,5,Seeking multiple opinions,0.0,0.0,439
-F4280C0353B0,4,Seeking multiple opinions,0.0,0.0,464
-45D156498F73,3,Seeking multiple opinions,0.0,0.0,322
-56A410AD96CD,3,Seeking multiple opinions,1.0,0.0,358
-56D0D649CBB7,4,Seeking multiple opinions,0.0,0.0,591
-0F13AFF35C0C,4,Seeking multiple opinions,0.0,0.0,542
-8E668341EE05,5,Seeking multiple opinions,1.0,0.0,921
-B08943432C17,5,Seeking multiple opinions,1.0,0.0,649
-400715BAA227,5,Seeking multiple opinions,0.0,0.0,565
-864EE35A4744,4,Seeking multiple opinions,1.0,0.0,404
-92933212F4D9,4,Seeking multiple opinions,0.0,0.0,655
-73FB23F4670B,4,Seeking multiple opinions,0.0,0.0,746
-F02A721B1221,2,Seeking multiple opinions,1.0,0.0,171
-DD0F3E7B4DDE,5,Seeking multiple opinions,1.0,0.0,966
-8E98853DF374,3,Seeking multiple opinions,0.0,0.0,356
-4A8AC5E138FA,4,Seeking multiple opinions,0.0,0.0,652
-B59B6731525B,3,Seeking multiple opinions,1.0,1.0,332
-C4FC27B38A8F,4,Seeking multiple opinions,0.0,0.0,407
-B5868ECDF875,4,Seeking multiple opinions,1.0,0.0,491
-2B5011D4C860,3,Seeking multiple opinions,0.0,0.0,493
-034F335E1B82,5,Seeking multiple opinions,0.0,0.0,602
-41B139DE66D1,3,Seeking multiple opinions,0.0,0.0,244
-AC8F2F26AB2E,2,Seeking multiple opinions,0.0,0.0,669
-FA1CE35CA43F,2,Seeking multiple opinions,0.0,0.0,235
-95AAC538586F,5,Seeking multiple opinions,0.0,0.0,629
-C0611756DF81,4,Seeking multiple opinions,1.0,0.0,367
-3609B5F15C8C,3,Seeking multiple opinions,1.0,0.0,205
-D3068B0EFF17,5,Seeking multiple opinions,0.0,0.0,880
-5B762EBD64C1,5,Seeking multiple opinions,1.0,0.0,811
-E157A46F6620,5,Seeking multiple opinions,0.0,0.0,596
-A24F3C793D72,4,Seeking multiple opinions,1.0,0.0,450
-4CC56880FDF0,3,Seeking multiple opinions,0.0,0.0,329
-871287046F85,4,Seeking multiple opinions,0.0,0.0,550
-AF345723174D,5,Seeking multiple opinions,0.0,0.0,660
-F6E6BF805605,5,Seeking multiple opinions,0.0,0.0,696
-D9F9E6C83C42,3,Seeking multiple opinions,0.0,0.0,354
-97E7DD4E7C69,4,Seeking multiple opinions,1.0,0.0,527
-DD5516A5BDD5,4,Seeking multiple opinions,1.0,0.0,624
-24969BC6AB56,4,Seeking multiple opinions,0.0,0.0,503
-DBFD15D537CA,3,Seeking multiple opinions,1.0,0.0,378
-4FD4CE18CCDF,4,Seeking multiple opinions,0.0,1.0,468
-7A83EB6D2278,3,Seeking multiple opinions,0.0,0.0,451
-6B5809C83978,3,Seeking multiple opinions,0.0,0.0,367
+id,score,prompt,ses_dis,ell_bin,n_words,misspell_per100
+A783D3241786,5,Phones and driving,,,588,3.401360544217687
+CC296299ABA4,5,Phones and driving,,,540,3.1481481481481484
+89808E74DDC5,5,Phones and driving,,,646,1.3931888544891642
+9FCC32B37608,3,Phones and driving,,,301,0.0
+570D8769BE33,4,Phones and driving,,,370,0.5405405405405406
+6926AE8EDFD6,5,Phones and driving,,,624,0.4807692307692308
+006FCE4404E3,4,Phones and driving,,,463,1.079913606911447
+F068FD4A28D5,2,Phones and driving,,,512,1.5625
+D6AAE9DC566D,4,Phones and driving,,,608,1.8092105263157892
+159FF32192C1,5,Phones and driving,,,645,0.9302325581395348
+812B06A6EFC4,4,Phones and driving,,,294,0.0
+8DB4751C05A1,3,Phones and driving,,,312,2.5641025641025643
+60E368CF51B8,4,Phones and driving,,,419,1.6706443914081146
+E7C2FE6B860D,4,Phones and driving,,,609,4.433497536945813
+42BCE55192A0,4,Phones and driving,,,343,0.8746355685131195
+F91704A35E31,4,Phones and driving,,,330,0.9090909090909092
+37334F0182B8,3,Phones and driving,,,334,0.8982035928143712
+5E0A963CC199,3,Phones and driving,,,266,0.0
+D236B403D7EE,3,Phones and driving,,,314,1.5923566878980893
+F1860C4149BF,3,Phones and driving,,,330,0.6060606060606061
+16FE5612C66E,6,Phones and driving,,,659,0.7587253414264037
+A2B0C80404FD,4,Phones and driving,,,362,0.5524861878453039
+BB2744686A59,4,Phones and driving,,,430,3.255813953488372
+D0D7E09A5578,3,Phones and driving,,,306,0.326797385620915
+7F8B9334F059,3,Phones and driving,,,314,0.9554140127388536
+3F400A7BC136,5,Phones and driving,,,823,1.2150668286755772
+FD5C0FE5FE53,5,Phones and driving,,,848,2.4764150943396226
+FCC49A3C15F5,4,Phones and driving,,,291,0.6872852233676976
+3.09272E+11,4,Phones and driving,,,448,0.0
+E07EA4606938,2,Phones and driving,,,220,2.272727272727273
+05A7516C1381,4,Phones and driving,,,315,2.857142857142857
+8801DEAF5AEB,3,Phones and driving,,,336,0.8928571428571429
+E4BCA8263B5D,5,Phones and driving,,,539,0.5565862708719852
+8E45DE0539F8,2,Phones and driving,,,154,2.5974025974025974
+9535998EE972,5,Phones and driving,,,614,1.6286644951140066
+638D16E51763,4,Phones and driving,,,387,0.5167958656330749
+A408F119D9F2,5,Phones and driving,,,569,1.9332161687170475
+26F9B87C96A6,4,Phones and driving,,,369,0.8130081300813008
+799837826A64,4,Phones and driving,,,390,1.794871794871795
+E478A1EEF2DC,4,Phones and driving,,,294,1.020408163265306
+4CD7E8A7BA22,4,Phones and driving,,,320,0.3125
+E2EFE0909FA9,4,Phones and driving,,,350,1.1428571428571428
+52D29272B016,3,Phones and driving,,,318,5.345911949685535
+AC89F6717544,3,Phones and driving,,,433,1.6166281755196306
+3F9644F1A9EF,4,Phones and driving,,,426,1.408450704225352
+7DBD4EBDC0E6,4,Phones and driving,,,531,1.1299435028248588
+A242E84E9D94,3,Phones and driving,,,433,2.07852193995381
+887ABF4584C2,4,Phones and driving,,,442,0.4524886877828054
+BE04A735B0C5,4,Phones and driving,,,375,1.0666666666666669
+4C587D63904C,3,Phones and driving,,,335,2.388059701492537
+0F46DCC0C738,3,Phones and driving,,,430,1.3953488372093024
+3453B0EC32D3,4,Phones and driving,,,558,0.8960573476702509
+26B8039AB3E7,3,Phones and driving,,,310,1.2903225806451613
+FAAC3CC5476F,3,Phones and driving,,,251,3.187250996015936
+0AD7535C58C0,5,Phones and driving,,,671,2.384500745156483
+4BB2C3FB8670,3,Phones and driving,,,346,1.1560693641618498
+E798ED577B8B,3,Phones and driving,,,325,0.0
+BF2C64DF2CC8,4,Phones and driving,,,243,0.411522633744856
+FA5708DBC13C,3,Phones and driving,,,279,6.451612903225806
+82F91FFC49DE,2,Phones and driving,,,157,2.5477707006369426
+2C7EDA83B0D4,4,Phones and driving,,,471,1.0615711252653928
+D55D480416B3,3,Phones and driving,,,270,0.7407407407407407
+482DB8018CBA,4,Phones and driving,,,425,1.411764705882353
+99851E01A1E8,4,Phones and driving,,,471,2.760084925690021
+B39F2225875C,6,Phones and driving,,,1051,6.37488106565176
+5AC5AE4F4C4C,4,Phones and driving,,,367,1.9073569482288828
+67204B22ED12,5,Phones and driving,,,603,1.658374792703151
+8F35E89E87F2,3,Phones and driving,,,316,0.6329113924050633
+8780E3CE2A3E,5,Phones and driving,,,779,0.2567394094993581
+EAE4C1EE9FB9,3,Phones and driving,,,338,4.733727810650888
+FAEA2DFB9ADB,3,Car-free cities,,0.0,438,2.054794520547945
+E7E9F568417F,2,Car-free cities,,1.0,285,3.8596491228070176
+63EDB9B87AF6,4,Car-free cities,,0.0,448,3.571428571428572
+1.54897E+11,3,Car-free cities,,0.0,597,6.867671691792295
+0CF1CB5E06EE,3,Car-free cities,,0.0,388,0.7731958762886598
+1788B6653312,5,Car-free cities,,0.0,662,1.0574018126888218
+DCCE190A54EE,4,Car-free cities,,0.0,384,1.0416666666666667
+45C958E01BAE,4,Car-free cities,,0.0,544,1.838235294117647
+5382172C375E,3,Car-free cities,,0.0,582,2.405498281786941
+45A87F46D89C,2,Car-free cities,,0.0,256,6.25
+B0734086A30E,4,Car-free cities,,0.0,396,6.818181818181818
+2C27E003116B,3,Car-free cities,,0.0,454,1.1013215859030836
+36D915FE56D5,2,Car-free cities,,0.0,257,3.501945525291829
+CEA8008D03D4,3,Car-free cities,,0.0,233,3.004291845493562
+5E09E956B0F8,2,Car-free cities,,0.0,207,1.4492753623188406
+C32E1C700BF7,3,Car-free cities,,0.0,504,2.9761904761904763
+E9E78F65AF52,3,Car-free cities,,0.0,431,2.7842227378190256
+A32384C84D4A,5,Car-free cities,,0.0,585,1.8803418803418803
+6A5ED1FDE763,4,Car-free cities,,0.0,513,1.5594541910331383
+F05E4787F954,3,Car-free cities,,0.0,342,4.678362573099415
+231A89552BD3,1,Car-free cities,,0.0,289,4.844290657439446
+A4E6F2EF051A,3,Car-free cities,,0.0,591,1.8612521150592216
+25003EA91F98,4,Car-free cities,,0.0,525,3.619047619047619
+72505815DA10,3,Car-free cities,,0.0,244,2.0491803278688523
+8D41F946EB16,2,Car-free cities,,0.0,385,2.3376623376623376
+E8E5F696B50D,4,Car-free cities,,0.0,400,1.75
+5FCEA1E5F5C6,3,Car-free cities,,0.0,774,2.713178294573644
+54B9CFA95D80,4,Car-free cities,,0.0,440,2.272727272727273
+B2266B51FEBB,4,Car-free cities,,0.0,598,5.183946488294314
+078E8FBF4A87,4,Car-free cities,,0.0,649,1.2326656394453004
+7B2C06DDFBEC,3,Car-free cities,,0.0,359,2.2284122562674096
+8BA77BFBC457,2,Car-free cities,,0.0,289,1.038062283737024
+8A1A6161F47C,4,Car-free cities,,0.0,399,1.5037593984962403
+0F78E96FEA65,4,Car-free cities,,0.0,570,1.7543859649122806
+86BF15DA209C,3,Car-free cities,,0.0,240,3.75
+F468E21A6DEE,4,Car-free cities,,0.0,517,1.1605415860735009
+EFF473414159,3,Car-free cities,,0.0,330,5.151515151515151
+71E9F0BA4A2D,2,Car-free cities,,0.0,308,2.272727272727273
+ABE35EAFEC00,2,Car-free cities,,0.0,206,2.4271844660194173
+8B5039B5BC1D,2,Car-free cities,,0.0,270,3.333333333333333
+050E113D6A50,3,Car-free cities,,0.0,437,1.6018306636155606
+9E93D3D95C5F,1,Car-free cities,,1.0,350,4.285714285714286
+B0F93DDE518C,4,Car-free cities,,0.0,964,2.6970954356846475
+C74CBEFD0B9E,2,Car-free cities,,0.0,278,12.949640287769784
+A51FCD8809EA,3,Car-free cities,,0.0,363,1.9283746556473829
+1EB2AB9D50B1,3,Car-free cities,,0.0,293,1.3651877133105803
+D2A0B9B93DC3,4,Car-free cities,,0.0,688,4.651162790697675
+57E6768B4C73,1,Car-free cities,,0.0,674,2.967359050445104
+AF3D63DA7CB4,5,Car-free cities,,0.0,882,2.0408163265306123
+4D8415D5FABD,3,Car-free cities,,1.0,375,4.8
+AC9C58B3F586,3,Car-free cities,,0.0,475,5.2631578947368425
+79B0AA58D079,4,Car-free cities,,0.0,462,0.8658008658008658
+4A3E43F7D72D,4,Car-free cities,,0.0,582,0.6872852233676976
+8CDA355C167C,4,Car-free cities,,0.0,375,1.8666666666666667
+19A91E9484CD,4,Car-free cities,,0.0,471,2.335456475583864
+8A820976C33D,4,Car-free cities,,0.0,553,4.520795660036167
+C94D88474063,2,Car-free cities,,0.0,482,1.4522821576763485
+F988DE4C8A4F,2,Car-free cities,,0.0,549,4.371584699453552
+16585724607E,4,Car-free cities,,0.0,440,3.636363636363636
+7FF5414710B7,3,Car-free cities,,0.0,263,4.182509505703422
+A66B88F03338,2,Car-free cities,,0.0,625,2.4
+BDEFD408149D,4,Car-free cities,,0.0,623,1.6051364365971108
+930C6F59FAE4,5,Car-free cities,,0.0,667,1.949025487256372
+A46BF87BBB48,3,Car-free cities,,0.0,397,4.785894206549118
+83D8A875FA7A,4,Car-free cities,,0.0,686,1.020408163265306
+3DD087E2F62A,4,Car-free cities,,0.0,664,2.2590361445783134
+54D9E8287B96,3,Car-free cities,,0.0,312,3.525641025641025
+E6243EA8D1B0,5,Car-free cities,,0.0,554,2.166064981949458
+37128E3F3AD3,3,Car-free cities,,0.0,387,0.5167958656330749
+37412EBFDB36,3,Car-free cities,,0.0,434,3.91705069124424
+1232E9091138,5,Car-free cities,,0.0,698,1.002865329512894
+D34487073C35,1,Car-free cities,,0.0,211,2.843601895734597
+A303B199A496,3,Car-free cities,,0.0,463,1.079913606911447
+8A7F6AD46E4E,3,Car-free cities,,0.0,563,2.3090586145648317
+3E8D32D0B569,5,Car-free cities,,0.0,591,6.260575296108291
+8.06101E+11,1,Car-free cities,,0.0,360,2.2222222222222223
+220FB5D6148A,2,Car-free cities,,0.0,396,1.2626262626262623
+835DF70D576F,4,Car-free cities,,0.0,443,3.611738148984199
+CB1E9F92066F,3,Car-free cities,,0.0,506,3.7549407114624502
+E40CC4AF740E,3,Car-free cities,,0.0,343,3.498542274052478
+12F86638F09D,3,Car-free cities,,0.0,360,8.333333333333334
+58CE19BB61F9,4,Car-free cities,,0.0,551,2.9038112522686026
+2C46F90754CE,4,Car-free cities,,0.0,609,0.9852216748768472
+8783DB652376,1,Car-free cities,,0.0,188,2.6595744680851063
+06E1A0DC956F,4,Car-free cities,,0.0,596,6.040268456375839
+87084FC97038,3,Car-free cities,,0.0,329,8.206686930091186
+DCDE7152B94E,1,Car-free cities,,0.0,494,4.251012145748988
+9FE0683E17D7,2,Car-free cities,,0.0,226,4.867256637168142
+3F63FCA1BD42,1,Car-free cities,,0.0,183,8.19672131147541
+8A4231853842,2,Car-free cities,,0.0,215,1.8604651162790695
+6F67FFCB065A,3,Car-free cities,,1.0,358,1.9553072625698324
+481CC2F504C6,2,Car-free cities,,0.0,417,2.8776978417266186
+09861D1CE966,2,Car-free cities,,0.0,339,2.6548672566371683
+E97EE75A6D62,3,Car-free cities,,0.0,399,2.255639097744361
+9BEB8A30BE1B,5,Car-free cities,,0.0,541,2.402957486136784
+BF3728CF3A98,2,Car-free cities,,0.0,470,5.74468085106383
+767FE7E8D2C6,2,Car-free cities,,0.0,1040,1.1538461538461535
+595AA4B43800,3,Car-free cities,,0.0,459,2.178649237472767
+16DF5181A5C3,5,Car-free cities,,0.0,666,1.2012012012012012
+09ECF76CBD3C,3,Summer projects,0.0,0.0,419,0.2386634844868735
+9733EB28C206,4,Summer projects,0.0,0.0,554,0.0
+0C5456B41BD0,2,Summer projects,0.0,0.0,359,0.0
+1F8987BC7DAC,4,Summer projects,0.0,0.0,586,0.0
+A75EB2F907D9,3,Summer projects,1.0,0.0,546,0.1831501831501831
+59B8A753F73F,4,Summer projects,0.0,0.0,485,0.0
+A9DC409C8EEC,5,Summer projects,0.0,0.0,886,0.3386004514672686
+43C6275B5CC8,3,Summer projects,0.0,0.0,573,0.6980802792321117
+5484CC372842,6,Summer projects,0.0,0.0,740,0.4054054054054054
+2671F96E9F5F,5,Summer projects,0.0,0.0,926,0.3239740820734341
+13D055D4F041,5,Summer projects,1.0,0.0,657,0.0
+229CBC81F9B7,6,Summer projects,0.0,0.0,974,0.8213552361396304
+80FE1A70F85C,5,Summer projects,0.0,0.0,665,0.4511278195488721
+626DA66E75D9,6,Summer projects,1.0,0.0,823,0.9720534629404616
+6F30A0A740AA,3,Summer projects,1.0,0.0,358,0.5586592178770949
+327C46078B4A,5,Summer projects,0.0,0.0,569,0.0
+9C97C5A04635,5,Summer projects,0.0,0.0,670,1.3432835820895523
+5459D1AEA59F,4,Summer projects,0.0,0.0,556,0.8992805755395683
+503DA2534877,5,Summer projects,0.0,0.0,553,0.1808318264014466
+066F06E5E52C,5,Summer projects,0.0,0.0,772,0.0
+1C346211657F,6,Summer projects,0.0,0.0,822,0.0
+AEEEFCE714A1,6,Summer projects,0.0,0.0,748,0.6684491978609626
+F44662214D2B,3,Summer projects,0.0,0.0,317,0.0
+B6467F2220B6,5,Summer projects,1.0,0.0,563,2.131438721136768
+F7046A9A968A,4,Summer projects,0.0,0.0,606,0.0
+84C6F616721B,4,Summer projects,1.0,0.0,417,0.7194244604316546
+8EF7C2316736,5,Summer projects,0.0,0.0,763,0.5242463958060288
+FFF868E06176,3,Summer projects,0.0,0.0,446,1.345291479820628
+60C9C0AC9F48,2,Summer projects,0.0,0.0,159,0.0
+5CD0A11E317E,6,Summer projects,0.0,0.0,651,0.1536098310291858
+22FD17FB1BEB,5,Summer projects,0.0,0.0,702,0.4273504273504273
+E0A4A5FB3C3D,3,Summer projects,1.0,0.0,237,0.4219409282700422
+1449A333A335,4,Summer projects,0.0,0.0,349,0.2865329512893982
+B0AD7021AB07,5,Summer projects,0.0,0.0,705,0.425531914893617
+AD3821286500,3,Summer projects,1.0,0.0,592,1.0135135135135136
+06BC6DAE198F,4,Summer projects,1.0,0.0,445,0.0
+A4AC757E8206,4,Summer projects,0.0,0.0,545,0.0
+5.34354E+11,5,Summer projects,1.0,0.0,822,0.121654501216545
+2EEC70448423,4,Summer projects,0.0,0.0,511,1.9569471624266144
+98A9BF4E795A,4,Summer projects,0.0,0.0,509,0.7858546168958742
+6A273D6F0816,5,Summer projects,1.0,0.0,785,0.2547770700636942
+F486B5722EEB,5,Summer projects,0.0,0.0,665,2.556390977443609
+4A5760917477,6,Summer projects,0.0,0.0,871,0.1148105625717566
+B7A015945756,4,Summer projects,0.0,0.0,598,1.0033444816053512
+5E460A253EA9,5,Summer projects,0.0,0.0,645,0.6201550387596899
+45EF6A4EDB1A,5,Summer projects,0.0,0.0,728,0.8241758241758241
+E024277769DE,4,Summer projects,0.0,0.0,573,0.5235602094240838
+436E25853B7F,4,Summer projects,1.0,0.0,363,0.8264462809917356
+7429789954ED,5,Summer projects,0.0,0.0,571,0.0
+0BB223A348F6,5,Summer projects,0.0,0.0,571,0.8756567425569177
+2A6F79AB6CEA,4,Summer projects,1.0,0.0,803,0.37359900373599
+9C0904DB557E,6,Summer projects,0.0,0.0,841,0.8323424494649228
+950FBFBDD402,5,Summer projects,0.0,0.0,365,0.273972602739726
+524CC4D3EEA3,4,Summer projects,0.0,0.0,586,2.901023890784983
+318C3D719F7C,5,Summer projects,0.0,0.0,586,0.5119453924914675
+E82267D7C2FB,5,Summer projects,1.0,0.0,733,0.4092769440654843
+EA03135D3C88,4,Summer projects,0.0,1.0,1027,1.071080817916261
+AB5069821C4E,6,Summer projects,0.0,0.0,991,0.5045408678102926
+900EE82A7C8D,5,Summer projects,0.0,0.0,759,0.1317523056653491
+31F4831C794D,4,Summer projects,0.0,0.0,726,1.790633608815427
+99EBD3D71311,6,Summer projects,0.0,0.0,730,0.410958904109589
+C621091FAE94,5,Summer projects,0.0,0.0,642,0.4672897196261682
+6AA3A9F9519E,5,Summer projects,0.0,0.0,780,0.0
+84DB11599420,6,Summer projects,0.0,0.0,798,0.12531328320802
+0E5BCFB10650,5,Summer projects,0.0,0.0,710,0.0
+56B4E3A8FA68,5,Summer projects,0.0,0.0,464,4.741379310344827
+C4118746172C,4,Summer projects,1.0,0.0,334,0.2994011976047904
+98EB307EB4CC,5,Summer projects,0.0,0.0,648,0.4629629629629629
+690D9455E629,5,Summer projects,1.0,0.0,479,0.0
+F32A2BA3BEC6,5,Summer projects,1.0,0.0,559,0.5366726296958855
+6401CA1C645F,4,Summer projects,1.0,0.0,370,2.4324324324324325
+AA9CF617C348,4,Summer projects,0.0,0.0,421,0.7125890736342043
+022EE73C4244,4,Summer projects,0.0,0.0,531,0.1883239171374764
+F955CE7D650C,6,Summer projects,1.0,0.0,815,0.2453987730061349
+251DC3DC07F9,3,Summer projects,0.0,0.0,375,0.2666666666666666
+1D7E734B4A3D,5,Summer projects,0.0,0.0,510,0.7843137254901961
+1596E1BA9983,4,Summer projects,1.0,0.0,354,0.2824858757062147
+136B9BDB53E0,4,Summer projects,0.0,0.0,473,0.2114164904862579
+C0BB113BE4C6,6,Summer projects,0.0,0.0,927,4.099244875943905
+FC73A83CF59C,4,Summer projects,0.0,0.0,562,1.0676156583629892
+FC2EF19C51AC,5,Summer projects,0.0,0.0,793,0.1261034047919293
+C05809232F0E,5,Summer projects,0.0,0.0,843,0.0
+5E5678C3195A,4,Summer projects,0.0,0.0,502,0.199203187250996
+BF0ADF374100,4,Summer projects,0.0,0.0,461,0.4338394793926247
+942BFAC1A722,3,Summer projects,0.0,0.0,223,0.4484304932735426
+4BF07DAD296D,4,Summer projects,1.0,0.0,671,0.2980625931445603
+F8C22ACD1774,5,Summer projects,0.0,0.0,789,0.0
+DC5BC55992EF,5,Summer projects,0.0,0.0,639,0.1564945226917058
+C535ACEE801E,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,217,1.8433179723502304
+C53AFA3EEA71,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,178,3.3707865168539324
+C4E233F5D9A9,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,297,0.3367003367003367
+54B7666CDA35,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,221,3.619909502262444
+EBDFD68450A0,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,364,1.6483516483516485
+8EBD6FAE257F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,353,1.69971671388102
+1AA1968CD760,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,203,2.955665024630542
+1D6220DAB645,3,"""A Cowboy Who Rode the Waves""",1.0,1.0,244,2.459016393442623
+EA4FBE20E2D2,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,364,0.5494505494505495
+5.97E+44,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,203,4.433497536945813
+E70DA4483D3F,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,203,6.403940886699507
+BE2CBE1F52EE,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,161,4.3478260869565215
+547A04414B54,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,290,3.793103448275862
+6F809154A248,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,261,2.681992337164751
+30BEAF533E9F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,353,1.69971671388102
+1DAD3DD9D08C,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,280,2.5
+E383A10B9A09,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,451,3.3259423503325944
+321557EAD41E,4,"""A Cowboy Who Rode the Waves""",1.0,0.0,339,0.5899705014749262
+B8D49BD571C2,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,386,1.8134715025906736
+AD7E8E2D63E3,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,168,4.166666666666667
+302E9406768D,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,316,3.79746835443038
+9E447A05EB06,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,268,1.8656716417910448
+A3FD2D8DB5BD,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,465,5.161290322580645
+F0CCD0A29950,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,166,4.819277108433735
+BD3AE65B1740,3,"""A Cowboy Who Rode the Waves""",0.0,1.0,329,0.60790273556231
+0C8DFEAE0ADA,1,"""A Cowboy Who Rode the Waves""",1.0,0.0,201,3.9800995024875614
+EF08234FA6BE,1,"""A Cowboy Who Rode the Waves""",1.0,0.0,189,3.1746031746031744
+A56F6C5F630F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,309,3.236245954692557
+1A0156495D5C,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,177,1.694915254237288
+C74EB0A8008F,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,227,6.607929515418502
+9D4548FABF7A,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,184,4.3478260869565215
+2568DB909791,4,"""A Cowboy Who Rode the Waves""",1.0,0.0,439,2.5056947608200457
+8B7E97D3310D,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,208,2.8846153846153846
+5AF8EE583A33,4,"""A Cowboy Who Rode the Waves""",1.0,0.0,426,3.755868544600939
+2B37596BD9A5,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,323,2.1671826625387
+3CB7F7FC1F29,4,"""A Cowboy Who Rode the Waves""",0.0,0.0,684,1.608187134502924
+617D56A15483,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,320,1.25
+5681C8C42F1B,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,305,1.639344262295082
+E47590B3F2CF,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,294,2.380952380952381
+26803E3ED218,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,244,2.8688524590163933
+9767CC576831,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,348,0.5747126436781609
+A964C0208F15,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,356,1.404494382022472
+23AA5F45C05B,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,330,1.5151515151515151
+6BCBEA10B6F8,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,232,2.586206896551724
+2AA8487E6390,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,205,2.4390243902439024
+DD3932E21527,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,271,4.428044280442805
+4E8DD68C42AF,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,372,1.881720430107527
+B48644515CD6,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,273,0.0
+C278EDC82048,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,1656,3.6231884057971016
+FB0053511F2F,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,234,2.9914529914529915
+2E57A0350FFD,1,"""A Cowboy Who Rode the Waves""",1.0,0.0,693,4.184704184704184
+3C3D5BE27F56,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,262,1.5267175572519085
+D1673363C56A,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,203,1.477832512315271
+71D34EB095E6,3,"""A Cowboy Who Rode the Waves""",1.0,0.0,218,3.2110091743119265
+F00C1DD5FF78,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,436,1.3761467889908257
+2B23459A3938,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,225,5.333333333333333
+1EC48C7220A9,1,"""A Cowboy Who Rode the Waves""",1.0,1.0,272,2.573529411764706
+02DACD6071FD,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,238,1.680672268907563
+AD140FF3FBAB,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,166,1.8072289156626504
+924F1F4490F9,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,234,6.837606837606837
+317BC7AD88EF,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,410,0.7317073170731707
+427A6B619597,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,246,5.284552845528455
+7ADE90498A72,1,"""A Cowboy Who Rode the Waves""",0.0,0.0,165,5.454545454545454
+6ED32B9136F8,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,367,2.4523160762942777
+60B4DF86C05D,2,"""A Cowboy Who Rode the Waves""",0.0,0.0,172,5.232558139534884
+88AF43473E2F,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,298,0.6711409395973155
+FE1F2A5377EF,4,"""A Cowboy Who Rode the Waves""",0.0,0.0,367,1.9073569482288828
+466F93476D84,3,"""A Cowboy Who Rode the Waves""",0.0,0.0,287,5.923344947735192
+4F97C516C19D,2,"""A Cowboy Who Rode the Waves""",1.0,0.0,173,0.5780346820809249
+87A2153DC6CF,3,Mandatory extracurricular activities,0.0,0.0,292,1.0273972602739727
+F02A6B0F9C92,4,Mandatory extracurricular activities,0.0,0.0,505,1.386138613861386
+444932A89C28,4,Mandatory extracurricular activities,0.0,0.0,528,0.1893939393939394
+82E1E80B9F3B,5,Mandatory extracurricular activities,0.0,0.0,671,0.4470938897168405
+4C877DD810D4,4,Mandatory extracurricular activities,0.0,0.0,609,0.3284072249589491
+B496C551E6D8,4,Mandatory extracurricular activities,1.0,0.0,326,1.5337423312883436
+5CC94F3773B1,5,Mandatory extracurricular activities,0.0,0.0,1085,0.184331797235023
+81E073241214,3,Mandatory extracurricular activities,0.0,0.0,378,3.1746031746031744
+EE5022C8157C,4,Mandatory extracurricular activities,0.0,0.0,404,0.0
+6E050DCAB4E6,4,Mandatory extracurricular activities,0.0,0.0,668,1.1976047904191616
+92E1CFD27E95,3,Mandatory extracurricular activities,1.0,0.0,390,0.0
+CF9FB3659686,3,Mandatory extracurricular activities,0.0,0.0,296,1.6891891891891893
+29371D115009,2,Mandatory extracurricular activities,1.0,0.0,195,2.5641025641025643
+957BE04B350B,3,Mandatory extracurricular activities,1.0,0.0,491,0.4073319755600815
+BFF1386AFBE2,5,Mandatory extracurricular activities,0.0,0.0,477,0.8385744234800838
+A385D6FF97BA,3,Mandatory extracurricular activities,1.0,0.0,362,3.314917127071823
+9CEF32A439DC,4,Mandatory extracurricular activities,0.0,0.0,432,0.6944444444444444
+4E947C63E6E9,5,Mandatory extracurricular activities,0.0,0.0,542,0.5535055350553506
+2EED7D472A3C,5,Mandatory extracurricular activities,0.0,0.0,518,0.193050193050193
+AEA3FC7D6E3F,4,Mandatory extracurricular activities,0.0,0.0,359,0.0
+2AEEA0A97907,5,Mandatory extracurricular activities,0.0,0.0,416,0.2403846153846154
+84305C417C4B,5,Mandatory extracurricular activities,0.0,0.0,557,0.1795332136445242
+FC15D48EB587,4,Mandatory extracurricular activities,0.0,0.0,529,0.1890359168241966
+0C386AFA6EB4,2,Mandatory extracurricular activities,1.0,0.0,203,0.0
+E5B45EC8F365,4,Mandatory extracurricular activities,0.0,0.0,903,0.4429678848283499
+C25CA518A21F,5,Mandatory extracurricular activities,0.0,0.0,491,1.0183299389002036
+4312BE04F2B3,4,Mandatory extracurricular activities,0.0,0.0,610,2.295081967213114
+9402AF49F2B6,4,Mandatory extracurricular activities,0.0,0.0,464,0.4310344827586206
+A4648DC5FA2A,2,Mandatory extracurricular activities,0.0,0.0,432,1.1574074074074074
+9756E31C449F,5,Mandatory extracurricular activities,0.0,0.0,756,0.6613756613756614
+60B9CA06540D,4,Mandatory extracurricular activities,1.0,0.0,390,1.2820512820512822
+3CA8BC5FDD12,2,Mandatory extracurricular activities,0.0,0.0,409,0.2444987775061124
+D2C7D096655F,6,Mandatory extracurricular activities,0.0,0.0,723,0.4149377593360996
+FB14FF43E876,2,Mandatory extracurricular activities,1.0,0.0,216,0.925925925925926
+DE7F02980A1D,5,Mandatory extracurricular activities,1.0,0.0,489,0.6134969325153374
+7E873F1E93C2,6,Mandatory extracurricular activities,0.0,0.0,985,0.8121827411167513
+572236CAAFCE,5,Mandatory extracurricular activities,0.0,0.0,763,0.6553079947575361
+690713606EEF,2,Mandatory extracurricular activities,0.0,1.0,328,1.829268292682927
+62D832A8630C,4,Mandatory extracurricular activities,0.0,0.0,494,0.6072874493927125
+003FDC7E6F20,4,Mandatory extracurricular activities,1.0,0.0,422,1.6587677725118484
+7DB938B61150,3,Mandatory extracurricular activities,0.0,0.0,361,0.8310249307479224
+AFF4F4ABC213,4,Mandatory extracurricular activities,0.0,0.0,345,3.4782608695652173
+C83A7FABBD07,4,Mandatory extracurricular activities,1.0,0.0,440,0.2272727272727272
+8BFA8777316F,6,Mandatory extracurricular activities,0.0,0.0,794,0.0
+DC99A891155A,3,Mandatory extracurricular activities,0.0,0.0,425,0.9411764705882352
+A0D96DEF2ADA,3,Mandatory extracurricular activities,1.0,0.0,424,0.4716981132075472
+5093B51E7CBE,4,Mandatory extracurricular activities,1.0,0.0,764,1.0471204188481675
+67C8EC23C79F,4,Mandatory extracurricular activities,0.0,0.0,494,0.2024291497975708
+08FAE6E0BDCC,3,Mandatory extracurricular activities,1.0,1.0,300,2.0
+A187E6D70752,3,Mandatory extracurricular activities,1.0,1.0,452,0.2212389380530973
+AF1693F74897,4,Mandatory extracurricular activities,0.0,0.0,522,3.4482758620689653
+B71521CCA4F4,4,Mandatory extracurricular activities,0.0,0.0,349,0.0
+BB281953DF01,5,Mandatory extracurricular activities,0.0,0.0,460,0.0
+85B700BA5A7C,2,Mandatory extracurricular activities,1.0,0.0,299,3.3444816053511706
+D26D8E38326A,3,Mandatory extracurricular activities,0.0,0.0,250,1.6
+DCC03D6E1A60,3,Mandatory extracurricular activities,0.0,0.0,352,0.8522727272727273
+99578BFEDC92,4,Mandatory extracurricular activities,0.0,0.0,476,0.8403361344537815
+5A3EF40C9936,3,Mandatory extracurricular activities,1.0,0.0,380,0.5263157894736842
+BC0D9F77A3DA,4,Mandatory extracurricular activities,0.0,0.0,415,0.4819277108433735
+EDF528C06A8B,4,Mandatory extracurricular activities,0.0,0.0,569,0.5272407732864675
+906B27CFFFA0,3,Mandatory extracurricular activities,1.0,0.0,352,7.954545454545454
+C7373B980F7E,4,Mandatory extracurricular activities,0.0,0.0,391,0.5115089514066496
+8871239EBCA5,3,Mandatory extracurricular activities,0.0,0.0,317,0.946372239747634
+99B999A8E782,3,Mandatory extracurricular activities,0.0,0.0,488,2.2540983606557377
+A93072F1F0EC,2,Mandatory extracurricular activities,1.0,1.0,517,1.9342359767891684
+8DF39EDCEE7D,4,Mandatory extracurricular activities,1.0,0.0,327,0.0
+A52526F650F3,4,Mandatory extracurricular activities,0.0,0.0,524,0.0
+C358C5832938,4,Mandatory extracurricular activities,0.0,0.0,343,0.5830903790087464
+BA38004E2A10,3,Mandatory extracurricular activities,0.0,0.0,330,0.9090909090909092
+7F22BF0859BB,3,Mandatory extracurricular activities,1.0,0.0,564,0.5319148936170213
+AA45F6AB9AA9,4,Mandatory extracurricular activities,1.0,0.0,633,0.631911532385466
+CC1A3887E593,4,Mandatory extracurricular activities,0.0,0.0,264,1.5151515151515151
+1C596BFDD837,5,Mandatory extracurricular activities,0.0,0.0,531,0.0
+77CD03AA7E0F,3,Mandatory extracurricular activities,0.0,0.0,253,2.3715415019762847
+F78C425E3D48,5,Mandatory extracurricular activities,1.0,0.0,891,0.7856341189674523
+92A9A90A1ABB,5,Mandatory extracurricular activities,0.0,0.0,795,0.1257861635220125
+9F6A70DBE7A4,4,Mandatory extracurricular activities,0.0,0.0,625,0.64
+D56252583678,3,Mandatory extracurricular activities,1.0,0.0,320,4.0625
+A603DBD5D182,5,Mandatory extracurricular activities,0.0,0.0,701,0.0
+9C52EAA3F005,4,Mandatory extracurricular activities,0.0,0.0,622,0.0
+0EA67D518E94,4,Mandatory extracurricular activities,0.0,0.0,489,0.2044989775051124
+387A6ABAC720,3,Mandatory extracurricular activities,1.0,0.0,437,1.6018306636155606
+C421DD678B5E,4,Mandatory extracurricular activities,0.0,0.0,332,0.0
+3F949C10F639,4,Exploring Venus,0.0,0.0,513,1.364522417153996
+AB34D8C23C7F,3,Exploring Venus,0.0,0.0,429,2.5641025641025643
+6E818F7FC8E5,2,Exploring Venus,1.0,1.0,166,1.8072289156626504
+DAA0F90A5C8F,1,Exploring Venus,1.0,0.0,206,9.223300970873789
+3F94E51E4226,3,Exploring Venus,1.0,0.0,566,4.593639575971731
+20F9EE3FEC1F,5,Exploring Venus,0.0,0.0,594,2.356902356902357
+B5D9F34D2CAC,4,Exploring Venus,1.0,0.0,480,0.8333333333333334
+F3644832645E,2,Exploring Venus,1.0,0.0,195,7.17948717948718
+619224AA3A9A,2,Exploring Venus,1.0,0.0,190,4.2105263157894735
+0B81C3067FF2,2,Exploring Venus,0.0,0.0,200,4.5
+CC6CFE6D8CA8,5,Exploring Venus,0.0,0.0,655,1.2213740458015268
+F3E151A8D172,5,Exploring Venus,1.0,0.0,552,5.797101449275362
+A3A08FDF9D3C,5,Exploring Venus,1.0,0.0,652,2.3006134969325154
+FB6A513EBFC6,6,Exploring Venus,1.0,0.0,752,2.6595744680851063
+1A4F3014C3B4,4,Exploring Venus,0.0,0.0,358,5.307262569832402
+59F2BDA00C0B,4,Exploring Venus,0.0,0.0,352,0.2840909090909091
+74324AD36BD0,3,Exploring Venus,0.0,0.0,399,1.5037593984962403
+28797216EAA7,2,Exploring Venus,1.0,0.0,231,0.4329004329004329
+65D6566825FE,3,Exploring Venus,0.0,0.0,346,0.8670520231213873
+1E21065D4CDF,3,Exploring Venus,1.0,0.0,290,3.4482758620689653
+D67BA770AB5C,2,Exploring Venus,1.0,1.0,185,0.5405405405405406
+53566DEC3EBD,3,Exploring Venus,1.0,0.0,346,1.7341040462427746
+23982EC8FF86,1,Exploring Venus,1.0,0.0,243,7.407407407407407
+77594F8A0518,4,Exploring Venus,0.0,0.0,391,3.836317135549872
+F113E3F0B0BA,3,Exploring Venus,1.0,0.0,355,1.1267605633802815
+3E7CF0FBAF5C,2,Exploring Venus,0.0,0.0,202,1.4851485148514851
+CD4B9F6B311B,2,Exploring Venus,0.0,0.0,223,0.8968609865470852
+DABA4EFB69F8,4,Exploring Venus,1.0,0.0,543,0.9208103130755064
+2A665076893F,2,Exploring Venus,1.0,0.0,394,4.314720812182741
+CA169FEB53F5,5,Exploring Venus,0.0,0.0,579,1.7271157167530224
+7DA90CFB37DA,4,Exploring Venus,1.0,0.0,557,5.565529622980251
+527EB3C89F2F,2,Exploring Venus,1.0,0.0,157,5.095541401273885
+1073917E4351,3,Exploring Venus,1.0,1.0,456,5.043859649122807
+9F5CE92025D3,2,Exploring Venus,1.0,0.0,174,1.7241379310344829
+5145FF65E5BE,3,Exploring Venus,0.0,1.0,340,3.235294117647059
+3C0B0AE82FE1,3,Exploring Venus,1.0,0.0,317,3.785488958990536
+067A034D38A9,2,Exploring Venus,1.0,0.0,249,1.2048192771084338
+1D6188632F9B,3,Exploring Venus,0.0,0.0,223,1.7937219730941705
+5C79BD93A776,3,Exploring Venus,0.0,0.0,328,3.658536585365854
+F2D89425BF9C,1,Exploring Venus,1.0,1.0,162,11.728395061728396
+44D73D95E310,1,Exploring Venus,1.0,0.0,222,2.2522522522522523
+AF66DEECF5A6,3,Exploring Venus,1.0,0.0,301,2.3255813953488373
+DD0CD2B6F7CB,3,Exploring Venus,1.0,1.0,338,2.662721893491124
+A0ECCACB0C5A,2,Exploring Venus,1.0,0.0,173,5.780346820809249
+352777B2AE3D,2,Exploring Venus,1.0,0.0,222,4.954954954954955
+1A72E7E7F1F2,1,Exploring Venus,1.0,0.0,250,5.2
+8B2B8A57D84B,3,Exploring Venus,0.0,0.0,321,2.4922118380062304
+E88DDA2FB4EA,1,Exploring Venus,1.0,0.0,204,1.4705882352941178
+2DABAC90201A,1,Exploring Venus,1.0,1.0,242,2.8925619834710745
+EE0229233F51,3,Exploring Venus,1.0,0.0,427,3.51288056206089
+496F3A8F4F7D,3,Exploring Venus,1.0,1.0,263,4.562737642585551
+3713AC622BFF,1,Exploring Venus,1.0,1.0,195,4.102564102564102
+2A7755E94148,2,Exploring Venus,1.0,0.0,213,0.0
+4660A7A9BCF1,4,Exploring Venus,0.0,0.0,436,0.9174311926605504
+FEA33BCE1FB3,3,Exploring Venus,1.0,0.0,275,1.818181818181818
+1CF48E3DD535,2,Exploring Venus,1.0,0.0,249,2.0080321285140563
+B89BB1FC1E1F,2,Exploring Venus,0.0,0.0,274,6.934306569343065
+205A433D0CAC,4,Exploring Venus,1.0,0.0,379,2.9023746701846966
+38F38B0E6F05,3,Exploring Venus,1.0,1.0,301,2.6578073089701
+7BDF02EBF9F9,4,Exploring Venus,0.0,0.0,416,0.4807692307692308
+BDAAE2AE7BA8,2,Exploring Venus,1.0,1.0,218,7.339449541284404
+231FDA202B25,4,Exploring Venus,1.0,0.0,768,2.9947916666666665
+13326EED1708,2,Exploring Venus,1.0,0.0,205,5.365853658536586
+A282A18AA03D,2,Exploring Venus,0.0,0.0,168,4.166666666666667
+D7D3BE73AD5A,4,Exploring Venus,1.0,0.0,638,1.567398119122257
+85D4CB998D62,3,Exploring Venus,0.0,0.0,313,7.348242811501597
+684069E5CD53,3,Exploring Venus,1.0,0.0,254,3.543307086614173
+44DF080F942A,3,Exploring Venus,0.0,0.0,352,1.4204545454545454
+354B91E06CF0,3,Exploring Venus,0.0,0.0,344,2.0348837209302326
+FA03BD616C6B,2,Exploring Venus,0.0,1.0,154,7.792207792207792
+099985A2A99C,2,Exploring Venus,1.0,1.0,318,2.5157232704402515
+2C8EB67B3FC6,3,Exploring Venus,1.0,0.0,342,2.3391812865497075
+E063EB4DD769,3,Exploring Venus,1.0,0.0,235,3.8297872340425534
+CDDCA15C29E7,3,Exploring Venus,0.0,0.0,326,10.429447852760736
+B333D8C9BAE4,3,Exploring Venus,0.0,0.0,257,4.669260700389105
+5738013BE785,4,Exploring Venus,0.0,0.0,515,3.300970873786408
+DC29C39CC3E4,4,Exploring Venus,1.0,0.0,419,2.6252983293556085
+CF3453228C91,2,Exploring Venus,0.0,0.0,183,2.185792349726776
+08EEB6CF8D36,2,Exploring Venus,0.0,0.0,231,1.7316017316017316
+48D41DB0EFB6,4,Exploring Venus,1.0,0.0,495,3.2323232323232323
+D6B40BD81818,2,Exploring Venus,1.0,0.0,175,5.142857142857143
+EB3398FD0FF5,4,Exploring Venus,0.0,0.0,474,0.8438818565400844
+1.07007E+11,2,Exploring Venus,1.0,0.0,297,3.0303030303030303
+E338F4985FCF,3,Exploring Venus,1.0,0.0,284,4.577464788732394
+E0CF4993483B,1,Exploring Venus,1.0,1.0,271,8.487084870848708
+9224F001F074,2,Exploring Venus,1.0,1.0,332,3.614457831325301
+E49069AE274F,5,Exploring Venus,0.0,0.0,622,1.607717041800643
+B8476CE22AF9,4,Exploring Venus,0.0,0.0,365,1.643835616438356
+4871C747C8BB,4,Exploring Venus,0.0,0.0,560,0.8928571428571429
+D9E20EC397C6,2,Exploring Venus,1.0,1.0,310,2.2580645161290325
+CE120A8B4336,5,Exploring Venus,0.0,0.0,799,1.2515644555694618
+4F51DB73DF1E,4,Exploring Venus,1.0,0.0,331,0.6042296072507553
+0E424AAB5B39,1,Exploring Venus,1.0,0.0,227,0.8810572687224669
+AB8D8AED4B28,3,Facial action coding system,0.0,0.0,318,2.5157232704402515
+22916F4BFF97,2,Facial action coding system,1.0,0.0,202,6.930693069306931
+C21E1457C1D4,2,Facial action coding system,1.0,1.0,343,1.4577259475218658
+315B09492FB4,2,Facial action coding system,0.0,0.0,161,2.484472049689441
+9E329AE0D772,2,Facial action coding system,0.0,0.0,175,1.1428571428571428
+DEBD20B519DF,2,Facial action coding system,0.0,0.0,161,1.8633540372670807
+12A61F91FC80,3,Facial action coding system,1.0,0.0,411,0.97323600973236
+E0E527C91133,4,Facial action coding system,1.0,1.0,447,7.382550335570469
+A157CD4FC4C8,1,Facial action coding system,0.0,0.0,211,4.265402843601896
+29577A60EA8B,3,Facial action coding system,0.0,0.0,337,2.6706231454005933
+C60B2BD410BD,3,Facial action coding system,1.0,0.0,221,1.3574660633484164
+7091F3705B94,2,Facial action coding system,0.0,,177,5.649717514124294
+39FB33F80F55,2,Facial action coding system,1.0,0.0,156,1.2820512820512822
+BAF1A52A5380,4,Facial action coding system,0.0,0.0,465,0.8602150537634409
+E4EC09FBBC69,3,Facial action coding system,0.0,0.0,438,1.82648401826484
+B0A08E744DF1,3,Facial action coding system,0.0,0.0,238,2.5210084033613445
+949F1FCAE7A6,2,Facial action coding system,1.0,0.0,170,9.411764705882351
+87ABD416A9CF,3,Facial action coding system,1.0,1.0,397,2.0151133501259446
+026FBC564EBC,3,Facial action coding system,1.0,0.0,311,3.536977491961415
+902A59ECB525,2,Facial action coding system,1.0,1.0,278,4.676258992805756
+88284981D34E,4,Facial action coding system,1.0,0.0,475,2.9473684210526314
+38F506B031E1,3,Facial action coding system,1.0,0.0,449,2.67260579064588
+0B528598FD8B,3,Facial action coding system,0.0,0.0,183,7.103825136612022
+D3B5E0743515,3,Facial action coding system,1.0,0.0,283,4.946996466431095
+FEB37659C3F1,3,Facial action coding system,0.0,0.0,215,1.3953488372093024
+070ACB7C06F4,4,Facial action coding system,0.0,0.0,308,1.2987012987012987
+905F9E86DE5F,5,Facial action coding system,0.0,0.0,530,0.3773584905660377
+16ED1E19CD0B,3,Facial action coding system,0.0,0.0,265,2.641509433962264
+9C0B44764ED8,2,Facial action coding system,1.0,1.0,207,4.830917874396135
+B9E26FE6A3D7,2,Facial action coding system,0.0,0.0,260,1.9230769230769231
+57778A40CC36,2,Facial action coding system,0.0,0.0,206,7.766990291262136
+D7445DE18A83,3,Facial action coding system,0.0,0.0,379,3.16622691292876
+98C855AF1F41,4,Facial action coding system,1.0,0.0,523,3.632887189292543
+BDEAAFE68AA1,4,Facial action coding system,1.0,0.0,451,1.5521064301552103
+9C3DE25AF92A,3,Facial action coding system,0.0,0.0,464,2.8017241379310347
+CE33B0E35C38,3,Facial action coding system,1.0,1.0,333,1.5015015015015014
+44975DEF87EC,2,Facial action coding system,1.0,1.0,152,0.6578947368421053
+996E2B328D4E,2,Facial action coding system,1.0,0.0,398,0.2512562814070351
+7AFF516471C0,2,Facial action coding system,1.0,1.0,430,7.209302325581396
+E22134365CE5,1,Facial action coding system,0.0,0.0,207,2.898550724637681
+CB440174C470,5,Facial action coding system,0.0,0.0,543,2.209944751381216
+4E69F31CDBDF,3,Facial action coding system,1.0,0.0,415,0.4819277108433735
+93C1BA7B565E,4,Facial action coding system,0.0,,464,0.8620689655172413
+20162733792B,4,Facial action coding system,1.0,0.0,508,2.3622047244094486
+EDAF3096F6D6,2,Facial action coding system,1.0,1.0,316,3.79746835443038
+50F1D8786126,1,Facial action coding system,0.0,0.0,327,3.669724770642202
+0701FAC6156A,3,Facial action coding system,0.0,0.0,404,2.722772277227723
+C65EA0A6DFF7,3,Facial action coding system,1.0,0.0,393,2.544529262086514
+576DED0D725D,3,Facial action coding system,1.0,0.0,342,1.7543859649122806
+EAF0C3F4B2B3,3,Facial action coding system,1.0,0.0,381,6.299212598425197
+A8FD11F16108,2,Facial action coding system,0.0,0.0,389,3.5989717223650386
+B3C2E6274311,2,Facial action coding system,1.0,1.0,198,3.0303030303030303
+40E7A7FDF48D,1,Facial action coding system,1.0,0.0,173,1.1560693641618498
+50903131CDBF,2,Facial action coding system,1.0,0.0,189,3.1746031746031744
+D2E41252A109,4,Facial action coding system,0.0,0.0,418,1.9138755980861244
+C36FC4CCA47F,3,Facial action coding system,1.0,0.0,407,1.2285012285012284
+5ACC26FF2398,3,Facial action coding system,1.0,0.0,358,1.675977653631285
+B709F976724E,3,Facial action coding system,0.0,0.0,777,4.761904761904762
+F46FF42C8B92,2,Facial action coding system,1.0,0.0,277,2.527075812274368
+963E8B231ED0,6,Facial action coding system,1.0,0.0,652,2.914110429447853
+ED164A18D77F,3,Facial action coding system,1.0,0.0,296,2.364864864864865
+E686584E5508,1,Facial action coding system,0.0,0.0,179,3.910614525139665
+E4F9AEC51ECF,3,Facial action coding system,0.0,0.0,329,1.5197568389057752
+C162431F429E,2,Facial action coding system,0.0,0.0,224,1.3392857142857142
+168502152B51,4,Facial action coding system,0.0,0.0,373,2.1447721179624666
+C30DD2DB1F70,2,Facial action coding system,1.0,0.0,226,2.6548672566371683
+2880493C5B9E,3,Facial action coding system,0.0,0.0,202,3.4653465346534653
+FD361491E6FA,3,Facial action coding system,1.0,0.0,336,3.273809523809524
+F53275C52A33,3,Facial action coding system,0.0,0.0,387,0.5167958656330749
+66D1803B4CEF,3,Facial action coding system,1.0,0.0,288,5.902777777777778
+216896F62055,1,Facial action coding system,1.0,0.0,307,2.931596091205212
+DD920BDB7C4B,2,Facial action coding system,0.0,0.0,163,1.2269938650306749
+5F24E274F61E,5,Facial action coding system,1.0,0.0,516,5.232558139534884
+7686939B5511,2,Facial action coding system,0.0,0.0,186,3.763440860215054
+1ADE56C19ACC,3,Facial action coding system,1.0,0.0,361,3.601108033240997
+5B5FFDB3C761,3,Facial action coding system,0.0,1.0,388,3.608247422680413
+CFC1F5729C6D,3,Facial action coding system,1.0,0.0,416,9.85576923076923
+F5FFB56CDD7B,5,Facial action coding system,0.0,0.0,651,0.1536098310291858
+1AD1F738D48B,3,Facial action coding system,1.0,0.0,410,0.4878048780487805
+22C4C204966D,5,Facial action coding system,0.0,0.0,518,3.281853281853282
+688370E9E6F1,1,Facial action coding system,1.0,1.0,172,2.3255813953488373
+FAF28CA70259,2,Facial action coding system,1.0,0.0,222,8.558558558558559
+030F2D5F039D,2,Facial action coding system,1.0,0.0,253,5.533596837944664
+5FB75CCB31F8,4,Facial action coding system,0.0,0.0,353,0.56657223796034
+CDBECBAD7FCE,2,Facial action coding system,1.0,1.0,205,6.829268292682927
+558BB83BB400,4,Facial action coding system,0.0,0.0,514,1.556420233463035
+22E223A16B82,4,Facial action coding system,0.0,0.0,377,3.713527851458886
+6A27913C2806,2,Facial action coding system,1.0,1.0,212,1.8867924528301887
+031A9577F48B,3,Facial action coding system,0.0,0.0,354,4.519774011299435
+04ED5F75647F,3,Facial action coding system,0.0,,260,1.1538461538461535
+2676A4459B59,4,Facial action coding system,1.0,0.0,404,3.217821782178218
+5F3AC4729B09,3,Facial action coding system,1.0,0.0,392,1.530612244897959
+56193E77BB71,5,Facial action coding system,0.0,0.0,634,5.047318611987381
+8CAF1B7BD82D,6,Facial action coding system,0.0,0.0,912,2.192982456140351
+7A9576EE8A6D,2,Facial action coding system,0.0,0.0,185,8.64864864864865
+3236876CE120,3,Facial action coding system,0.0,0.0,235,0.425531914893617
+1C3440A3FFD6,1,Facial action coding system,1.0,0.0,292,2.3972602739726026
+95D641A74BF1,3,Facial action coding system,1.0,0.0,366,1.639344262295082
+40458848F6B5,4,Facial action coding system,0.0,0.0,416,4.5673076923076925
+D3C29EDF49CA,2,Facial action coding system,1.0,1.0,158,3.79746835443038
+84DC528FB9BC,2,Facial action coding system,1.0,0.0,171,2.9239766081871346
+CC02E6A858C4,2,Facial action coding system,1.0,0.0,206,2.4271844660194173
+5E9B17A298AB,3,Facial action coding system,1.0,0.0,248,3.629032258064516
+FEFB6689114B,2,Facial action coding system,1.0,0.0,246,3.658536585365854
+419F236B8A3D,4,Facial action coding system,0.0,0.0,505,1.5841584158415842
+B90C3ED7033F,3,Facial action coding system,1.0,0.0,296,5.405405405405405
+885BB9CEB593,5,Facial action coding system,0.0,0.0,553,0.7233273056057866
+0DEDD9E3222F,3,Facial action coding system,1.0,1.0,501,3.193612774451098
+7CF49F831E85,1,Facial action coding system,1.0,1.0,258,3.488372093023256
+99B930E4932D,2,The Face on Mars,0.0,0.0,216,4.166666666666667
+BFABC4FF86DA,3,The Face on Mars,1.0,0.0,344,3.779069767441861
+56556D40C8B4,3,The Face on Mars,0.0,0.0,229,0.8733624454148472
+54351180CD4F,4,The Face on Mars,0.0,0.0,539,3.5250463821892395
+C237996BF240,4,The Face on Mars,0.0,0.0,495,1.414141414141414
+FD65FEAAB0BC,3,The Face on Mars,0.0,0.0,343,2.0408163265306123
+0DDCAFAEA487,2,The Face on Mars,1.0,0.0,217,6.912442396313364
+3B563576DE31,3,The Face on Mars,1.0,0.0,451,1.5521064301552103
+6511B3579FF6,4,The Face on Mars,1.0,0.0,447,3.131991051454139
+0F5CE6695045,3,The Face on Mars,1.0,0.0,272,2.9411764705882355
+B098FABF15D7,2,The Face on Mars,0.0,0.0,222,2.702702702702702
+73A7AE5D95C4,3,The Face on Mars,0.0,0.0,212,2.358490566037736
+46325F9405AF,3,The Face on Mars,1.0,0.0,400,0.75
+500F35F18E1F,3,The Face on Mars,0.0,0.0,390,1.0256410256410255
+35694DE1F9DE,3,The Face on Mars,1.0,0.0,421,1.4251781472684086
+DA6449D7D94A,5,The Face on Mars,0.0,0.0,558,1.971326164874552
+4A58986914C8,5,The Face on Mars,1.0,0.0,497,3.420523138832998
+3EC88BE82F4F,2,The Face on Mars,1.0,0.0,666,4.2042042042042045
+75022F40463D,3,The Face on Mars,0.0,0.0,321,3.7383177570093458
+4425CB6C8585,4,The Face on Mars,0.0,0.0,398,4.773869346733668
+50380F8FD39A,2,The Face on Mars,1.0,0.0,151,7.28476821192053
+4DC39F6792CA,4,The Face on Mars,0.0,0.0,462,2.813852813852814
+2608F5CF2C0B,2,The Face on Mars,0.0,0.0,159,3.7735849056603774
+82514A286403,2,The Face on Mars,1.0,0.0,159,2.5157232704402515
+81BC51842FBB,4,The Face on Mars,0.0,0.0,411,3.6496350364963503
+1037273E86D9,3,The Face on Mars,0.0,0.0,308,3.571428571428572
+40A475C95D6B,2,The Face on Mars,0.0,0.0,412,1.699029126213592
+83B1B27DE86E,3,The Face on Mars,1.0,0.0,290,3.4482758620689653
+9063B4E6700D,3,The Face on Mars,0.0,0.0,248,4.435483870967742
+D26091666C7E,4,The Face on Mars,1.0,0.0,476,3.571428571428572
+4434757F78FB,3,The Face on Mars,1.0,0.0,346,1.7341040462427746
+C9AC065BB597,2,The Face on Mars,1.0,0.0,173,5.202312138728324
+CA52F66EBA01,3,The Face on Mars,0.0,0.0,298,2.348993288590604
+F730A6AECEE2,4,The Face on Mars,1.0,0.0,625,6.88
+AFF79308B815,3,The Face on Mars,1.0,0.0,310,2.903225806451613
+FDC5C6E0B4A7,3,The Face on Mars,0.0,0.0,370,8.64864864864865
+135D6AEDDA9F,2,The Face on Mars,1.0,0.0,221,2.262443438914027
+F50C3F04944B,3,The Face on Mars,0.0,1.0,240,4.166666666666667
+82A897369EA2,3,The Face on Mars,1.0,0.0,282,3.900709219858156
+06A3DB5E35B4,2,The Face on Mars,0.0,0.0,325,3.3846153846153846
+32AA6576C80B,3,The Face on Mars,1.0,0.0,296,3.716216216216216
+17E36E840DAC,3,The Face on Mars,1.0,0.0,248,8.064516129032258
+036FB64EE0FA,2,The Face on Mars,1.0,0.0,180,0.0
+3D91748BFF8D,3,The Face on Mars,0.0,0.0,372,6.182795698924731
+A2EA2EC609DB,2,The Face on Mars,1.0,0.0,195,3.58974358974359
+FA8735E99D14,4,The Face on Mars,0.0,0.0,471,2.9723991507431
+ED42630A9FFF,2,The Face on Mars,1.0,0.0,155,7.096774193548387
+97A158DCC4BF,1,The Face on Mars,0.0,0.0,161,3.7267080745341614
+5F51365C2D91,3,The Face on Mars,1.0,0.0,301,3.986710963455149
+C5E79E6868E6,3,The Face on Mars,0.0,0.0,380,7.368421052631579
+47CA068D14AD,2,The Face on Mars,1.0,1.0,180,2.7777777777777777
+E041666F7311,2,The Face on Mars,1.0,1.0,206,1.4563106796116505
+5DB50E75D92A,5,The Face on Mars,1.0,0.0,451,3.104212860310421
+E6265A333F78,4,The Face on Mars,0.0,0.0,749,1.7356475300400531
+44C7E9C4260F,3,The Face on Mars,1.0,0.0,431,4.872389791183295
+32846DE096A4,3,The Face on Mars,1.0,0.0,262,3.816793893129771
+C1BDFD85234D,4,The Face on Mars,0.0,0.0,396,1.7676767676767675
+5B2CE9FB23D0,3,The Face on Mars,1.0,0.0,319,2.8213166144200628
+E450F87DBD79,2,The Face on Mars,0.0,0.0,386,5.4404145077720205
+10C8E486AE3C,3,The Face on Mars,1.0,0.0,360,2.7777777777777777
+5F9EA3F22EDD,2,The Face on Mars,1.0,1.0,431,8.120649651972158
+C536086A1C31,2,The Face on Mars,1.0,0.0,210,2.380952380952381
+8F68F0A4F8E2,3,The Face on Mars,0.0,0.0,222,5.855855855855856
+06FC98543F31,4,The Face on Mars,0.0,0.0,389,3.0848329048843186
+B3CB635C4341,1,The Face on Mars,1.0,0.0,170,2.9411764705882355
+9A413399B420,4,The Face on Mars,0.0,0.0,406,2.4630541871921183
+7348AB38D68E,2,The Face on Mars,1.0,1.0,183,4.918032786885246
+F73601F409A5,2,The Face on Mars,1.0,1.0,238,5.042016806722689
+D2C660F78A38,4,The Face on Mars,1.0,0.0,315,3.1746031746031744
+A05FF40CA89A,2,The Face on Mars,1.0,0.0,165,4.242424242424242
+676DC820EDFD,6,The Face on Mars,0.0,0.0,769,2.340702210663199
+E57528C2CF2E,3,The Face on Mars,1.0,0.0,212,4.245283018867925
+269F6428008E,1,The Face on Mars,1.0,0.0,270,1.4814814814814814
+836BE35D2E45,2,The Face on Mars,0.0,0.0,175,2.857142857142857
+0D0927645C56,5,The Face on Mars,0.0,0.0,599,2.504173622704508
+DAC3EE11AAD5,2,The Face on Mars,1.0,0.0,194,4.123711340206185
+7F62201FA024,2,The Face on Mars,0.0,0.0,199,4.522613065326633
+710A2280E20F,3,The Face on Mars,0.0,0.0,297,2.356902356902357
+4C1B24495AB7,2,The Face on Mars,1.0,0.0,161,2.484472049689441
+32D988FC1AA1,4,The Face on Mars,1.0,0.0,392,5.612244897959184
+3F59617806D4,3,The Face on Mars,0.0,0.0,314,3.821656050955414
+DAAF78326970,3,The Face on Mars,0.0,0.0,225,5.333333333333333
+53093659491E,4,Community service,1.0,0.0,363,0.2754820936639118
+91E61EF42E33,3,Community service,1.0,0.0,333,0.0
+6006F1328003,4,Community service,1.0,0.0,397,0.0
+B02A4DDA8FC7,4,Community service,0.0,0.0,379,0.2638522427440633
+D1C69AFBCE83,3,Community service,1.0,1.0,294,0.0
+89DF30396BAE,4,Community service,1.0,0.0,321,0.9345794392523364
+615CFA3ABB2B,2,Community service,,0.0,242,0.8264462809917356
+91F40B0CFCC3,4,Community service,0.0,0.0,433,0.0
+6166AF313473,3,Community service,0.0,0.0,309,0.970873786407767
+1B52BB98FACA,1,Community service,1.0,0.0,170,1.1764705882352942
+634150E86FAE,2,Community service,1.0,0.0,384,0.2604166666666667
+C9408D6689CF,2,Community service,1.0,0.0,184,0.5434782608695652
+F2CD78FA54AD,2,Community service,0.0,0.0,169,0.0
+8C5FF7AD4E99,2,Community service,0.0,0.0,192,0.5208333333333334
+2C021FD670EB,2,Community service,0.0,0.0,350,0.2857142857142857
+24708E827578,2,Community service,0.0,0.0,238,0.0
+D2918EDA94E9,4,Community service,1.0,0.0,392,0.0
+43D612E69031,4,Community service,0.0,0.0,409,0.2444987775061124
+9.80E+35,3,Community service,0.0,0.0,253,1.1857707509881423
+A723DDC8ABF0,5,Community service,0.0,0.0,555,0.3603603603603603
+1FE6D3E74838,2,Community service,0.0,0.0,182,0.0
+30935D02377A,3,Community service,0.0,0.0,308,1.2987012987012987
+ED4A8881B092,3,Community service,0.0,0.0,291,0.6872852233676976
+8B24D2970F52,5,Community service,1.0,0.0,416,0.2403846153846154
+3BD1B5A4F714,4,Community service,0.0,0.0,351,1.9943019943019944
+0843E8886EC2,3,Community service,1.0,0.0,302,0.0
+79516FC7C54E,4,Community service,1.0,0.0,521,0.3838771593090211
+51D70845DFA5,3,Community service,0.0,0.0,530,0.7547169811320755
+7245B7DB7729,3,Community service,1.0,0.0,370,0.0
+0F19DD8FEEDC,2,Community service,0.0,1.0,513,0.1949317738791423
+0BF56A2681D3,2,Community service,0.0,1.0,240,0.0
+47D025408E0F,2,Community service,1.0,0.0,159,0.6289308176100629
+0B2C0C1833BF,2,Community service,1.0,0.0,185,6.486486486486487
+4409FED98F5A,2,Community service,0.0,0.0,164,0.0
+37513D076D09,3,Community service,0.0,0.0,253,0.0
+99037D0468C8,3,Community service,0.0,0.0,236,0.423728813559322
+EB3D0704BCF0,2,Community service,1.0,0.0,273,0.3663003663003663
+A279E174CA64,5,Community service,0.0,0.0,488,0.4098360655737705
+D7D1BA7B733C,2,Community service,0.0,0.0,174,0.0
+17E78948E2AF,5,Community service,1.0,0.0,514,0.3891050583657587
+943226ED1150,3,Community service,0.0,0.0,267,0.7490636704119851
+BE694C1289EF,2,Community service,1.0,0.0,228,0.0
+6.36755E+11,2,Community service,0.0,0.0,181,0.0
+B23BDDB4B5FA,3,Community service,1.0,1.0,325,0.6153846153846154
+7D5909D8FBA3,3,Community service,1.0,0.0,350,0.5714285714285714
+B04DEC188939,4,Community service,0.0,0.0,381,0.5249343832020997
+9DC67ADABCA8,2,Community service,0.0,0.0,174,1.1494252873563218
+FBCFA4D35602,2,Community service,1.0,0.0,208,0.4807692307692308
+AEE8D73906FE,2,Community service,1.0,0.0,241,0.0
+6F297FC794D9,4,Community service,0.0,0.0,287,0.0
+32B5DBE46E09,3,Community service,0.0,0.0,226,0.0
+7684EDBD6DB7,2,Community service,1.0,0.0,253,0.3952569169960474
+09C47605F3D6,2,Community service,0.0,0.0,171,0.0
+980850873AB7,3,Community service,1.0,0.0,516,0.0
+B119CD1A5145,3,Community service,1.0,0.0,231,0.0
+BEC46C36BC47,3,Community service,1.0,0.0,344,0.872093023255814
+DFB9E05148CD,3,Community service,0.0,0.0,305,0.6557377049180327
+85B3B76C4384,2,Community service,1.0,0.0,187,0.0
+8B615331164C,3,Community service,1.0,0.0,320,0.3125
+DB5226FDBAD9,3,Community service,0.0,0.0,203,0.9852216748768472
+E5DD1BEF699E,3,Community service,0.0,0.0,252,0.0
+7767F0989650,3,Community service,1.0,0.0,297,0.6734006734006734
+08D6D5B01824,3,Community service,0.0,0.0,380,0.5263157894736842
+D1FBC3B9A8A4,2,Community service,0.0,0.0,322,0.0
+03BC86ED932A,3,Community service,1.0,0.0,389,0.0
+A7AB95A87C65,2,Community service,1.0,0.0,170,0.0
+5D24FD22556E,2,Community service,1.0,0.0,155,1.2903225806451613
+DDB51D1B4A5F,4,Community service,0.0,0.0,263,0.3802281368821292
+309367E834ED,3,Community service,0.0,0.0,335,0.2985074626865671
+59DB96D6A677,3,Community service,0.0,0.0,255,1.568627450980392
+603D38C864DD,3,Community service,0.0,0.0,567,0.5291005291005291
+1C6B45AF8116,2,Community service,1.0,0.0,196,0.0
+2C1D74F72797,3,Community service,1.0,0.0,289,0.0
+AC31C0D7AFCA,2,Community service,0.0,0.0,220,0.0
+0D18BDF22C59,4,Community service,1.0,0.0,358,0.5586592178770949
+B3BBBAE51416,3,Community service,0.0,0.0,477,0.2096436058700209
+86002C63D9C4,3,Community service,1.0,0.0,256,0.0
+16F6DD028926,4,Community service,0.0,0.0,270,0.0
+4D7787F1E2CB,2,Grades for extracurricular activities,1.0,0.0,197,0.5076142131979695
+9A03E46C0A51,3,Grades for extracurricular activities,1.0,0.0,336,0.5952380952380952
+9394F1006E9B,3,Grades for extracurricular activities,1.0,0.0,303,0.0
+44B9A0BA45A7,3,Grades for extracurricular activities,1.0,0.0,315,0.9523809523809524
+83CAAFEF8194,2,Grades for extracurricular activities,1.0,0.0,170,0.5882352941176471
+A87D3BEDF899,3,Grades for extracurricular activities,1.0,0.0,315,0.3174603174603174
+E877D5AD16DA,2,Grades for extracurricular activities,1.0,1.0,165,1.2121212121212122
+6CDA4CFF1F30,2,Grades for extracurricular activities,0.0,0.0,190,0.0
+833EF924344E,2,Grades for extracurricular activities,0.0,0.0,267,0.0
+9F78D521CCF5,4,Grades for extracurricular activities,0.0,0.0,361,0.8310249307479224
+B95270A9AB79,4,Grades for extracurricular activities,0.0,0.0,296,0.0
+A0D8B0682C5A,5,Grades for extracurricular activities,0.0,0.0,477,0.0
+2693AFBE8AEF,2,Grades for extracurricular activities,1.0,0.0,341,0.0
+1D222E2831FC,3,Grades for extracurricular activities,0.0,0.0,251,0.398406374501992
+3182788D84EC,3,Grades for extracurricular activities,0.0,0.0,316,0.6329113924050633
+BE62C5534E8B,2,Grades for extracurricular activities,1.0,0.0,167,0.0
+8C3943289925,3,Grades for extracurricular activities,0.0,0.0,425,1.6470588235294117
+D9C9F849DC3E,3,Grades for extracurricular activities,0.0,0.0,532,0.3759398496240601
+0085F7F83D83,2,Grades for extracurricular activities,0.0,0.0,208,0.0
+7B3C62105341,2,Grades for extracurricular activities,1.0,0.0,195,0.5128205128205128
+602BF2AD3B3B,2,Grades for extracurricular activities,0.0,0.0,222,0.4504504504504504
+2C3E3E48A880,3,Grades for extracurricular activities,1.0,0.0,261,1.1494252873563218
+96EF3E46E165,3,Grades for extracurricular activities,0.0,0.0,352,4.545454545454546
+640315EA64A3,3,Grades for extracurricular activities,1.0,0.0,261,1.1494252873563218
+5F4E561AB62A,2,Grades for extracurricular activities,0.0,0.0,244,0.4098360655737705
+987DDD10D32A,4,Grades for extracurricular activities,0.0,0.0,407,0.2457002457002457
+ED62619C520F,2,Grades for extracurricular activities,0.0,0.0,441,0.2267573696145124
+E7C552A90707,3,Grades for extracurricular activities,1.0,0.0,210,0.4761904761904761
+43AF502C49E6,4,Grades for extracurricular activities,0.0,0.0,409,1.2224938875305624
+3C559F318141,3,Grades for extracurricular activities,0.0,0.0,245,0.4081632653061224
+17A4A5CB6DCE,4,Grades for extracurricular activities,0.0,0.0,328,0.0
+73B8CA4B266A,2,Grades for extracurricular activities,1.0,0.0,270,0.3703703703703703
+B1DB05B61A1F,4,Grades for extracurricular activities,1.0,0.0,439,0.2277904328018223
+38D227AB68A0,3,Grades for extracurricular activities,1.0,0.0,288,0.3472222222222222
+0FDEE427FD46,2,Grades for extracurricular activities,1.0,0.0,188,0.5319148936170213
+7666D01522A2,5,Grades for extracurricular activities,1.0,0.0,409,0.9779951100244498
+D1618D180128,5,Grades for extracurricular activities,0.0,0.0,458,0.4366812227074236
+8586AF2475F3,4,Grades for extracurricular activities,0.0,0.0,413,3.1476997578692494
+EC42C3E828E7,4,Grades for extracurricular activities,0.0,0.0,244,0.819672131147541
+3671DB5110C0,4,Grades for extracurricular activities,0.0,0.0,346,0.5780346820809249
+0F787DD4A61A,3,Grades for extracurricular activities,1.0,0.0,218,0.4587155963302752
+B53910E9E75D,4,Grades for extracurricular activities,0.0,0.0,283,0.7067137809187279
+38E5CA5C3B95,3,Grades for extracurricular activities,0.0,0.0,365,0.547945205479452
+016A403802E8,1,Grades for extracurricular activities,1.0,0.0,378,0.0
+8296F0F59F3D,4,Grades for extracurricular activities,1.0,0.0,266,0.0
+784C7AB308C6,2,Grades for extracurricular activities,0.0,0.0,217,0.4608294930875576
+AB20C40854C1,2,Grades for extracurricular activities,0.0,0.0,192,1.0416666666666667
+15F52C3B4580,3,Grades for extracurricular activities,0.0,0.0,398,0.7537688442211056
+AB1F3BA8AED2,2,Grades for extracurricular activities,0.0,0.0,255,0.392156862745098
+07E3AD494BC0,4,Grades for extracurricular activities,0.0,0.0,350,0.0
+D7240B7F063A,3,Grades for extracurricular activities,0.0,0.0,349,2.005730659025788
+29A05955A444,3,Grades for extracurricular activities,1.0,0.0,298,2.348993288590604
+E5EF52219F63,2,Grades for extracurricular activities,0.0,0.0,201,0.0
+87DC9D17D46E,2,Grades for extracurricular activities,0.0,0.0,189,0.5291005291005291
+833696A5748C,3,Grades for extracurricular activities,1.0,0.0,305,1.3114754098360657
+FAB2A6A368E5,3,Grades for extracurricular activities,0.0,0.0,385,0.5194805194805194
+AADCE1E62CE7,4,Grades for extracurricular activities,0.0,0.0,426,0.2347417840375587
+A817A13D651B,3,Grades for extracurricular activities,0.0,0.0,321,0.3115264797507788
+BAB0E8E2AE82,3,Grades for extracurricular activities,0.0,0.0,305,2.295081967213114
+B74852381DC0,3,Grades for extracurricular activities,1.0,0.0,335,0.5970149253731343
+7CA2BA44B1A6,4,Grades for extracurricular activities,1.0,0.0,328,0.6097560975609756
+DE74EE90011B,2,Grades for extracurricular activities,0.0,0.0,220,0.4545454545454545
+C82BB4F87265,3,Grades for extracurricular activities,0.0,0.0,189,0.5291005291005291
+B8AB4C6E1F5A,4,Grades for extracurricular activities,1.0,0.0,440,1.3636363636363635
+9A1BB0A511B2,2,Grades for extracurricular activities,1.0,0.0,200,0.0
+24041E649D2E,3,Grades for extracurricular activities,1.0,0.0,330,0.0
+43B24ED85767,3,Grades for extracurricular activities,1.0,0.0,278,0.0
+FC9E2A38AFBB,2,Grades for extracurricular activities,0.0,0.0,168,0.0
+4C3B693C4E52,2,Grades for extracurricular activities,1.0,0.0,289,0.0
+51A5A4C583D2,3,Grades for extracurricular activities,1.0,0.0,244,0.0
+B88301B4E6D7,4,Grades for extracurricular activities,0.0,0.0,377,0.0
+B48302EAFB68,4,Grades for extracurricular activities,1.0,0.0,378,0.0
+AF41FBC320A5,2,Grades for extracurricular activities,1.0,0.0,216,5.092592592592593
+58FE015253B7,3,Grades for extracurricular activities,0.0,0.0,319,0.6269592476489029
+5A7743501C3A,3,Grades for extracurricular activities,0.0,0.0,300,0.0
+EF9677DEFA79,2,Grades for extracurricular activities,1.0,1.0,232,0.8620689655172413
+D0EACBBBD862,3,Grades for extracurricular activities,0.0,0.0,337,0.0
+9D2D6842C1B3,2,Grades for extracurricular activities,1.0,0.0,202,0.99009900990099
+6F7CCB64354C,2,Grades for extracurricular activities,1.0,0.0,258,1.937984496124031
+26788B95F2F2,2,Grades for extracurricular activities,1.0,1.0,175,1.1428571428571428
+68B1B9C3EA1D,4,Grades for extracurricular activities,1.0,0.0,431,0.0
+9C2A464C9716,3,Grades for extracurricular activities,0.0,0.0,253,1.1857707509881423
+99504CB04F5D,3,Driverless cars,0.0,0.0,314,2.8662420382165603
+EECAA6042680,2,Driverless cars,0.0,0.0,209,4.784688995215311
+009DECF10E3C,4,Driverless cars,1.0,0.0,279,2.508960573476702
+4595126165A7,4,Driverless cars,1.0,0.0,431,5.104408352668213
+1D45838B86D6,3,Driverless cars,1.0,0.0,248,4.435483870967742
+CA4E45151A4A,2,Driverless cars,0.0,0.0,315,4.761904761904762
+9085A50A73C1,4,Driverless cars,0.0,0.0,553,3.4358047016274864
+0098E077FFE9,3,Driverless cars,0.0,0.0,388,2.8350515463917527
+6EE9F61F7CDA,3,Driverless cars,1.0,0.0,427,6.557377049180328
+E21AE194E6C7,2,Driverless cars,1.0,0.0,478,4.602510460251046
+FBB35C3EF339,3,Driverless cars,0.0,0.0,398,5.527638190954774
+77A10AAB368A,3,Driverless cars,0.0,0.0,475,5.052631578947368
+15412ACAC038,3,Driverless cars,0.0,0.0,389,2.570694087403599
+BA655E4F7018,3,Driverless cars,0.0,0.0,319,3.134796238244514
+D63D952309C4,2,Driverless cars,0.0,0.0,380,6.315789473684211
+B08778A20E76,4,Driverless cars,0.0,0.0,510,4.901960784313726
+D9A51EAE079C,2,Driverless cars,0.0,0.0,202,4.455445544554456
+5E1785B9D370,3,Driverless cars,0.0,0.0,330,7.575757575757576
+AA04FD5FC3DA,5,Driverless cars,0.0,0.0,483,3.7267080745341614
+28DDECBB02BD,3,Driverless cars,1.0,0.0,524,4.961832061068702
+3BEFA845FC27,3,Driverless cars,1.0,0.0,374,6.149732620320855
+6851B722B3E0,3,Driverless cars,1.0,0.0,583,5.831903945111493
+C7C9C01597EA,3,Driverless cars,0.0,0.0,432,3.703703703703704
+C1F21F7AD52C,4,Driverless cars,0.0,0.0,295,4.067796610169491
+B0F645CD20FF,4,Driverless cars,0.0,0.0,561,3.3868092691622103
+2041F435BCE9,3,Driverless cars,0.0,0.0,337,3.264094955489614
+9F33EFF66E64,3,Driverless cars,1.0,0.0,330,3.939393939393939
+EAC54C9C8126,3,Driverless cars,1.0,0.0,383,2.610966057441253
+30622E13A6A9,2,Driverless cars,1.0,0.0,176,1.1363636363636365
+D225223D0260,3,Driverless cars,1.0,0.0,474,4.008438818565401
+F96734785610,4,Driverless cars,0.0,0.0,386,4.404145077720207
+40198D11308F,3,Driverless cars,1.0,0.0,360,2.7777777777777777
+EDB48E8AE23A,2,Driverless cars,0.0,0.0,393,5.343511450381679
+DA4514D5150E,4,Driverless cars,0.0,0.0,427,4.68384074941452
+0D660B4F76B4,3,Driverless cars,1.0,0.0,318,4.716981132075472
+C18BB3762DCE,3,Driverless cars,0.0,0.0,363,4.132231404958677
+126F954995E7,1,Driverless cars,1.0,0.0,234,9.82905982905983
+887CE761179C,2,Driverless cars,0.0,0.0,180,5.555555555555555
+AFE9B6AA1365,3,Driverless cars,1.0,0.0,505,4.158415841584159
+995122425AC5,5,Driverless cars,0.0,0.0,642,4.984423676012461
+2C8E8E84FB83,3,Driverless cars,1.0,0.0,338,5.621301775147929
+8DAFC4139C2D,2,Driverless cars,1.0,0.0,289,7.958477508650519
+8CC4CD61A265,4,Driverless cars,0.0,0.0,378,4.232804232804233
+FB4EBC7AAF6E,3,Driverless cars,0.0,0.0,479,3.9665970772442583
+46D1A8FC5D49,4,Driverless cars,0.0,0.0,688,1.744186046511628
+E2E2F1025D32,3,Driverless cars,0.0,0.0,567,2.6455026455026456
+3E95CBF3E357,4,Driverless cars,1.0,0.0,437,5.949656750572083
+C4AE4A806A75,4,Driverless cars,1.0,1.0,504,1.7857142857142858
+60E5A59113F8,4,Driverless cars,0.0,0.0,570,4.56140350877193
+5FFC25FE5E00,3,Driverless cars,1.0,0.0,275,2.5454545454545454
+CCF388E0F66C,4,Driverless cars,0.0,0.0,490,4.285714285714286
+A5977AF16661,3,Driverless cars,0.0,0.0,384,3.3854166666666665
+C9886768AC9F,2,Driverless cars,1.0,1.0,292,7.534246575342466
+390767AFC219,4,Driverless cars,0.0,0.0,509,4.322200392927308
+4D4A979B1FB3,2,Driverless cars,1.0,0.0,196,5.1020408163265305
+41B1A68CF24B,3,Driverless cars,0.0,0.0,364,4.945054945054945
+59CAD930EF50,3,Driverless cars,0.0,0.0,490,4.081632653061225
+9BBBB0172EF6,4,Driverless cars,0.0,0.0,544,1.286764705882353
+3E5E0038C60A,4,Driverless cars,1.0,1.0,632,5.2215189873417724
+937CDD403137,4,Driverless cars,0.0,0.0,417,3.836930455635492
+301D48946CB9,3,Driverless cars,1.0,0.0,522,2.10727969348659
+52B9BBCFE9B9,2,Driverless cars,1.0,1.0,330,8.484848484848484
+32D963437AAA,4,Driverless cars,0.0,0.0,550,4.363636363636363
+159C128C450E,4,Driverless cars,0.0,0.0,566,3.7102473498233217
+42C139EECD62,3,Driverless cars,0.0,0.0,424,1.4150943396226414
+37FBA54D3C15,2,Driverless cars,0.0,0.0,489,1.2269938650306749
+B9EF80FFB58F,3,Driverless cars,0.0,0.0,522,5.555555555555555
+7E7702C6A641,4,Driverless cars,1.0,0.0,736,4.619565217391305
+9715D8D6F842,2,Driverless cars,1.0,0.0,177,3.9548022598870056
+1B2F469FBC51,4,Driverless cars,1.0,1.0,478,3.3472803347280333
+6981DE476642,5,Driverless cars,0.0,0.0,980,3.4693877551020407
+D9ED0ECD0C56,2,Driverless cars,0.0,0.0,381,1.837270341207349
+F5A4987F3E47,3,Driverless cars,1.0,0.0,296,6.418918918918919
+57CE9B2BAC9A,4,Driverless cars,0.0,0.0,455,5.274725274725275
+691D6F21C6D9,3,Driverless cars,0.0,0.0,293,5.119453924914676
+493DE86CC0CD,3,Driverless cars,0.0,0.0,308,3.896103896103896
+0BEF6D61E359,3,Driverless cars,0.0,0.0,291,3.7800687285223367
+CB749FF6641A,2,Driverless cars,1.0,0.0,281,4.270462633451957
+612EB8B104BC,2,Driverless cars,1.0,0.0,176,4.545454545454546
+A6237107A2CA,2,Driverless cars,1.0,0.0,188,4.25531914893617
+1C881DF6A68F,4,Driverless cars,1.0,0.0,512,2.9296875
+D7ED6EC515BC,3,Driverless cars,1.0,0.0,392,8.16326530612245
+370577117FFA,5,Driverless cars,1.0,0.0,616,3.0844155844155843
+B1586F3E92EE,2,Driverless cars,0.0,0.0,263,5.32319391634981
+8A60E09A7062,2,Driverless cars,1.0,0.0,217,3.225806451612903
+1FBEFF768D88,2,Driverless cars,0.0,0.0,266,7.894736842105263
+EF6504905F18,2,Driverless cars,0.0,0.0,219,5.936073059360731
+E6C2FD3578B3,5,Driverless cars,0.0,0.0,610,3.114754098360656
+7F77FE73B338,5,Driverless cars,0.0,0.0,621,5.475040257648954
+2.80738E+11,4,Driverless cars,1.0,0.0,478,5.648535564853557
+45B7681DBE5C,4,Driverless cars,0.0,0.0,731,3.693570451436389
+F1EB7660CE74,3,Driverless cars,0.0,0.0,273,5.128205128205129
+634DEE9B6FA1,3,Driverless cars,1.0,0.0,504,2.380952380952381
+B8FF5353E626,4,Driverless cars,0.0,0.0,581,5.851979345955249
+9.4582E+11,4,Driverless cars,1.0,0.0,443,1.8058690744920995
+54DEEF555082,3,Driverless cars,1.0,0.0,395,3.79746835443038
+D33CD8778DE7,4,Driverless cars,0.0,0.0,574,3.832752613240418
+CF9923CC8D4B,3,Driverless cars,1.0,0.0,477,7.966457023060797
+6F8286D752B2,3,Driverless cars,1.0,0.0,424,6.132075471698113
+01E581DF6DD1,3,Driverless cars,0.0,0.0,276,5.434782608695652
+6796C6B355AC,3,Driverless cars,0.0,0.0,362,2.4861878453038675
+4676279E486E,3,Driverless cars,1.0,0.0,411,5.109489051094891
+926706BFA109,5,Driverless cars,0.0,0.0,640,3.4375
+DDB72DE5A7B2,2,Driverless cars,1.0,0.0,244,5.737704918032787
+0ED7FBC9925B,2,Driverless cars,1.0,0.0,187,6.951871657754011
+B242BB046FED,4,Driverless cars,1.0,0.0,492,3.4552845528455283
+105730D34E4B,4,Driverless cars,0.0,0.0,602,3.3222591362126246
+397EE421C84E,2,Driverless cars,0.0,0.0,226,2.6548672566371683
+905A76FFA540,5,Driverless cars,0.0,0.0,669,5.381165919282512
+2D2A304D3EE8,3,Driverless cars,0.0,0.0,363,3.8567493112947657
+7B700EDFF9DB,3,Driverless cars,0.0,0.0,371,2.964959568733154
+BD4A81EA9360,2,Driverless cars,0.0,0.0,392,5.1020408163265305
+43ADEC748E1A,2,Driverless cars,1.0,0.0,257,6.22568093385214
+AFB2995F886F,3,Driverless cars,0.0,0.0,757,3.5667107001321003
+6770F94889E2,5,Driverless cars,1.0,0.0,670,3.7313432835820897
+90CC6AD0B385,3,Driverless cars,0.0,0.0,390,2.051282051282051
+DECAE402BB38,4,Driverless cars,1.0,0.0,649,3.389830508474576
+62AC1AA7FC86,2,Driverless cars,0.0,0.0,444,4.27927927927928
+C045C841BB7B,3,Driverless cars,1.0,0.0,239,9.623430962343097
+94A5C5B0F0AC,3,Driverless cars,1.0,0.0,203,4.433497536945813
+DC55E9D28966,3,Driverless cars,0.0,0.0,341,3.225806451612903
+BF195B6C980A,4,Driverless cars,0.0,0.0,444,4.504504504504505
+71871D5887C9,4,Driverless cars,0.0,0.0,536,3.544776119402985
+0578EB5B5FFD,4,Driverless cars,0.0,0.0,547,10.054844606946984
+46E97FDCA469,3,Driverless cars,1.0,0.0,453,4.194260485651214
+F4C21F226D20,5,Driverless cars,0.0,0.0,762,2.099737532808399
+2EF5785AE8E6,3,Driverless cars,1.0,0.0,328,4.2682926829268295
+2CDC948AC51A,2,Driverless cars,0.0,0.0,210,6.190476190476191
+8110DDAAC3CC,5,Driverless cars,0.0,0.0,632,3.79746835443038
+2DA4174A3B84,4,Driverless cars,1.0,0.0,469,3.837953091684435
+B9F4C334368C,4,Driverless cars,0.0,0.0,383,3.655352480417754
+DFAA2FCC5920,3,Driverless cars,0.0,0.0,436,2.981651376146789
+3D99FC2386BD,1,Driverless cars,1.0,0.0,165,4.848484848484849
+B8871B9AAEBC,2,Driverless cars,0.0,0.0,303,3.3003300330033003
+AFEE7E7AB2EF,4,Driverless cars,0.0,0.0,342,3.801169590643275
+49F60B769BD0,3,Driverless cars,1.0,0.0,255,4.705882352941177
+2690D4B28188,3,Driverless cars,1.0,1.0,405,6.91358024691358
+6F5B58C28A2D,5,Driverless cars,0.0,0.0,558,5.555555555555555
+EBD070DAE867,3,Driverless cars,1.0,0.0,604,0.6622516556291391
+9FE339BCFE2C,5,Does the electoral college work?,,0.0,750,1.3333333333333333
+BE6FC06B8795,3,Does the electoral college work?,,0.0,416,1.9230769230769231
+1755C563AFB2,4,Does the electoral college work?,,0.0,461,0.2169197396963123
+2C8521890B5A,5,Does the electoral college work?,,0.0,979,3.268641470888662
+F64457891D40,3,Does the electoral college work?,,0.0,496,6.451612903225806
+603108B7285B,6,Does the electoral college work?,,0.0,876,1.4840182648401827
+A5F0ED6DAA05,2,Does the electoral college work?,,0.0,356,1.404494382022472
+0EAF5E712F0D,3,Does the electoral college work?,,0.0,223,4.932735426008969
+7879F32BC3FF,2,Does the electoral college work?,,0.0,445,2.696629213483146
+82FD6318B4A5,2,Does the electoral college work?,,0.0,325,5.538461538461538
+1C7FDCD3337C,2,Does the electoral college work?,,0.0,254,6.299212598425197
+B79F66D2BECA,2,Does the electoral college work?,,0.0,340,1.7647058823529411
+B2F4B9604E5F,3,Does the electoral college work?,,0.0,383,4.177545691906006
+4905342C1EF9,1,Does the electoral college work?,,1.0,177,6.214689265536723
+39DD51C9D811,1,Does the electoral college work?,,1.0,260,1.5384615384615383
+18860E0DA892,2,Does the electoral college work?,,0.0,214,1.4018691588785046
+7927FA99C0AD,4,Does the electoral college work?,,0.0,400,2.0
+251BBD8AD4F2,3,Does the electoral college work?,,0.0,185,5.945945945945946
+1361D5E04DC3,1,Does the electoral college work?,,0.0,286,6.643356643356643
+601547CF479B,3,Does the electoral college work?,,0.0,300,1.6666666666666667
+312D8CFDF5DF,2,Does the electoral college work?,,0.0,429,2.797202797202797
+5FFC06D0F77E,3,Does the electoral college work?,,0.0,403,1.7369727047146402
+B6261FF12B56,2,Does the electoral college work?,,0.0,173,1.7341040462427746
+C25D94FCB2F6,3,Does the electoral college work?,,0.0,576,0.6944444444444444
+2834DAFAB489,3,Does the electoral college work?,,0.0,429,2.097902097902098
+AE84AD104718,4,Does the electoral college work?,,0.0,345,1.1594202898550725
+BB27E087BE9E,3,Does the electoral college work?,,0.0,410,5.121951219512195
+945DC098A326,2,Does the electoral college work?,,0.0,273,6.227106227106227
+09483BB18BC3,3,Does the electoral college work?,,0.0,596,4.026845637583893
+CE070B80DB6A,3,Does the electoral college work?,,0.0,267,1.8726591760299625
+AB59B37ACAED,1,Does the electoral college work?,,0.0,218,4.587155963302752
+085306A6A82C,4,Does the electoral college work?,,0.0,363,3.8567493112947657
+B67DFD07510C,3,Does the electoral college work?,,0.0,343,0.8746355685131195
+E23D057A2674,3,Does the electoral college work?,,0.0,268,1.492537313432836
+3839A6392F64,5,Does the electoral college work?,,0.0,576,0.5208333333333334
+FAF9437BCC50,2,Does the electoral college work?,,0.0,261,3.4482758620689653
+F760D3198FDE,3,Does the electoral college work?,,0.0,334,0.8982035928143712
+DCF72C5A4C3B,4,Does the electoral college work?,,0.0,485,0.6185567010309279
+0195CE164102,1,Does the electoral college work?,,0.0,181,7.18232044198895
+53075D4CA4B0,4,Does the electoral college work?,,0.0,322,2.7950310559006213
+B3A666840EE1,2,Does the electoral college work?,,0.0,450,1.5555555555555556
+3C5CFABBA1F0,5,Does the electoral college work?,,0.0,854,0.234192037470726
+F1A43B355944,2,Does the electoral college work?,,0.0,315,3.809523809523809
+1CD84A125450,2,Does the electoral college work?,,0.0,571,3.1523642732049035
+B33BA4AD552E,3,Does the electoral college work?,,0.0,309,6.796116504854369
+A8E73414941A,3,Does the electoral college work?,,0.0,468,3.2051282051282053
+610F5BE289C4,5,Does the electoral college work?,,0.0,622,0.964630225080386
+0A3BD65C583A,4,Does the electoral college work?,,0.0,408,3.92156862745098
+0A9A938F883C,4,Does the electoral college work?,,0.0,494,2.631578947368421
+0EF91AC5D457,2,Does the electoral college work?,,0.0,211,1.895734597156398
+E5C0A11D06E2,3,Does the electoral college work?,,0.0,263,1.1406844106463878
+E7E236D1E209,4,Does the electoral college work?,,0.0,460,2.608695652173913
+9FDB425F1FE9,6,Does the electoral college work?,,0.0,659,3.0349013657056148
+7D681EE99FF3,1,Does the electoral college work?,,0.0,201,3.482587064676617
+228001464BD0,3,Does the electoral college work?,,0.0,358,1.11731843575419
+720030D83705,1,Does the electoral college work?,,0.0,212,6.60377358490566
+D605E53F7D16,3,Does the electoral college work?,,0.0,433,3.9260969976905313
+5991DAD0977F,4,Does the electoral college work?,,0.0,676,2.366863905325444
+784E5F6EF6E1,4,Does the electoral college work?,,0.0,630,5.555555555555555
+13C78F5B1679,1,Does the electoral college work?,,1.0,415,3.3734939759036147
+4A19AA269331,2,Does the electoral college work?,,0.0,295,1.0169491525423728
+148CA62EF887,3,Does the electoral college work?,,1.0,493,4.8681541582150105
+0CA3A2E98524,3,Does the electoral college work?,,0.0,293,0.6825938566552902
+3A3AD368D10E,5,Does the electoral college work?,,0.0,1022,0.7827788649706457
+E75466C9E022,4,Does the electoral college work?,,0.0,490,1.2244897959183674
+1A5882613E94,3,Does the electoral college work?,,0.0,363,1.9283746556473829
+D5CF013276DB,2,Does the electoral college work?,,0.0,177,0.0
+B6C009160238,2,Does the electoral college work?,,0.0,238,2.100840336134454
+A23FF67A91B5,2,Does the electoral college work?,,0.0,303,1.32013201320132
+3FF2F530D590,2,Does the electoral college work?,,0.0,208,2.8846153846153846
+BA13D9BB033E,3,Does the electoral college work?,,0.0,321,4.049844236760125
+890041E3B381,3,Does the electoral college work?,,0.0,489,2.2494887525562373
+EED4EEF4523A,3,Does the electoral college work?,,0.0,453,0.8830022075055187
+E862C9EC5EC5,3,Does the electoral college work?,,0.0,375,4.8
+3DF2CC265EF3,4,Does the electoral college work?,,0.0,520,2.5
+4453444AF383,3,Does the electoral college work?,,0.0,306,1.30718954248366
+3F15318ECD44,3,Does the electoral college work?,,0.0,478,6.485355648535565
+FE15824E02F0,3,Does the electoral college work?,,0.0,510,9.607843137254902
+530F622827DE,3,Does the electoral college work?,,0.0,440,2.5
+C07E3C23CE7B,1,Does the electoral college work?,,0.0,327,5.81039755351682
+F6FFC6846BEC,4,Does the electoral college work?,,0.0,392,5.612244897959184
+9AEBAA2BE62D,2,Does the electoral college work?,,0.0,283,1.7667844522968197
+20A0C1C766DF,4,Does the electoral college work?,,0.0,503,6.958250497017892
+D78BFBFC52CC,4,Does the electoral college work?,,0.0,555,2.3423423423423424
+671AEA2900EF,1,Does the electoral college work?,,0.0,427,2.576112412177986
+F5419CDEF2D6,4,Does the electoral college work?,,0.0,523,4.97131931166348
+4E9C1118F452,3,Does the electoral college work?,,0.0,245,3.26530612244898
+E6FDA0489273,3,Does the electoral college work?,,0.0,350,3.7142857142857135
+74CA2200A7FB,4,Does the electoral college work?,,0.0,477,0.4192872117400419
+48D4153FEA5C,2,Does the electoral college work?,,0.0,188,6.914893617021277
+824C74C0A20F,3,Does the electoral college work?,,0.0,383,5.483028720626632
+63268F421EE1,2,Does the electoral college work?,,0.0,281,3.5587188612099645
+2B3DBFA4579D,3,Does the electoral college work?,,0.0,471,4.45859872611465
+B53ED19CD783,3,Does the electoral college work?,,0.0,304,0.986842105263158
+091375884D88,3,Does the electoral college work?,,0.0,398,3.0150753768844223
+F680F4460788,5,Does the electoral college work?,,0.0,667,1.4992503748125936
+ED3AE3322B08,4,Does the electoral college work?,,0.0,631,2.8526148969889067
+2EE82B77E7E8,4,Does the electoral college work?,,0.0,294,1.3605442176870748
+EFD083A64487,3,Does the electoral college work?,,0.0,319,1.8808777429467085
+F33716BB250A,2,Does the electoral college work?,,0.0,248,6.451612903225806
+6C3E863C67FC,5,Does the electoral college work?,,0.0,618,3.3980582524271843
+7B1981581BC7,4,Does the electoral college work?,,0.0,654,1.834862385321101
+DF72D063A74D,4,Does the electoral college work?,,0.0,564,3.191489361702128
+67569429BA4F,2,Does the electoral college work?,,0.0,325,1.5384615384615383
+29A278268FA2,3,Does the electoral college work?,,0.0,427,2.107728337236534
+8B7A871FC14B,1,Does the electoral college work?,,0.0,269,1.858736059479554
+F36CC3998B8C,2,Does the electoral college work?,,0.0,309,1.941747572815534
+7992A703BD00,4,Does the electoral college work?,,0.0,528,3.977272727272727
+40714DE69215,4,Does the electoral college work?,,1.0,542,1.1070110701107012
+11461A6C46C6,3,Does the electoral college work?,,0.0,414,2.1739130434782608
+FB07A07B9082,3,Does the electoral college work?,,0.0,473,1.2684989429175475
+4478B3244F49,2,Does the electoral college work?,,0.0,328,3.963414634146341
+0DBE82E9933F,1,Does the electoral college work?,,0.0,462,0.8658008658008658
+D8824F42C5CF,4,Does the electoral college work?,,0.0,498,0.8032128514056225
+EE426846F3D3,5,Does the electoral college work?,,0.0,572,4.195804195804196
+08E7FC23D9C9,2,Does the electoral college work?,,1.0,216,4.62962962962963
+659461FD20E3,3,Does the electoral college work?,,0.0,277,6.498194945848375
+C1D354F07E03,5,Does the electoral college work?,,0.0,598,1.5050167224080269
+080912B0093E,2,Does the electoral college work?,,0.0,305,6.557377049180328
+A9E9593131B3,2,Does the electoral college work?,,0.0,235,2.978723404255319
+98F212E552EC,3,Does the electoral college work?,,0.0,293,0.0
+422A3A47C33E,3,Does the electoral college work?,,0.0,574,3.1358885017421603
+19AE5A267720,1,Does the electoral college work?,,1.0,225,4.0
+2ABF91C208B8,3,Does the electoral college work?,,0.0,501,3.393213572854292
+9C2E6F09CC73,5,Does the electoral college work?,,0.0,555,1.981981981981982
+0E37E20C3021,4,Does the electoral college work?,,0.0,461,0.6507592190889371
+97DD2D770B03,4,Does the electoral college work?,,0.0,399,3.7593984962406015
+2D617E37684A,2,Does the electoral college work?,,0.0,262,1.9083969465648856
+F77057DAD75B,3,Does the electoral college work?,,0.0,320,0.0
+83998F1D3F9F,4,Does the electoral college work?,,0.0,533,1.125703564727955
+B9E9DC1D176F,2,Does the electoral college work?,,0.0,234,5.982905982905983
+07D075719A6D,3,Does the electoral college work?,,0.0,358,2.793296089385475
+0B30792F314D,3,Does the electoral college work?,,0.0,557,1.7953321364452424
+7E0264CD0ADF,6,Does the electoral college work?,,0.0,805,1.9875776397515528
+7F3555304C81,2,Does the electoral college work?,,1.0,186,9.67741935483871
+44128AB790AD,3,Does the electoral college work?,,0.0,242,0.0
+06397A757BA9,3,Does the electoral college work?,,0.0,562,3.0249110320284696
+65E9951C2D75,4,Does the electoral college work?,,1.0,472,2.1186440677966103
+1A25F592A8B1,1,Does the electoral college work?,,0.0,280,5.0
+72F56A4CC1DE,2,Does the electoral college work?,,0.0,321,2.1806853582554515
+917E4889D3EF,2,Does the electoral college work?,,0.0,168,1.7857142857142858
+52AB12F80AAA,2,Does the electoral college work?,,0.0,205,2.4390243902439024
+54DE9CAB7083,4,Does the electoral college work?,,0.0,579,2.4179620034542317
+43B1B2261B09,4,Does the electoral college work?,,0.0,504,1.5873015873015872
+CC96CF4D3854,5,Does the electoral college work?,,0.0,465,3.225806451612903
+B92A891555CA,3,Does the electoral college work?,,0.0,406,0.9852216748768472
+B396296EF19F,4,Does the electoral college work?,,0.0,601,2.1630615640599
+F2FB7E31855B,2,Does the electoral college work?,,0.0,425,3.0588235294117645
+992AD0F505B0,3,Does the electoral college work?,,0.0,473,1.0570824524312896
+67325C66D1E0,2,Does the electoral college work?,,0.0,155,7.096774193548387
+D8DDA0317E6D,4,Does the electoral college work?,,0.0,577,2.599653379549393
+E8D0E2444ADD,2,Does the electoral college work?,,0.0,288,2.7777777777777777
+4920AFA7EF14,4,Does the electoral college work?,,0.0,296,5.067567567567568
+9A14DA33B8EC,3,Does the electoral college work?,,0.0,361,3.601108033240997
+08BE7B30414F,3,Does the electoral college work?,,0.0,321,2.4922118380062304
+2D8C767B44E7,1,Does the electoral college work?,,1.0,308,3.571428571428572
+98FD2BF096A9,2,Does the electoral college work?,,0.0,322,0.9316770186335404
+5694D233EAF6,4,Does the electoral college work?,,0.0,316,0.9493670886075948
+8170BE912389,3,Does the electoral college work?,,0.0,346,2.023121387283237
+7219B95E033D,1,Does the electoral college work?,,0.0,176,2.840909090909091
+EA72C7134BEF,4,Does the electoral college work?,,0.0,815,1.3496932515337423
+9DE2E5AB1889,3,Does the electoral college work?,,0.0,312,0.3205128205128205
+7369F8A33958,2,Does the electoral college work?,,0.0,280,2.5
+D7401AE3A016,4,Does the electoral college work?,,0.0,500,3.0
+7F01B2A58AF8,2,Does the electoral college work?,,0.0,262,3.053435114503817
+8B20E42A2FCD,2,Does the electoral college work?,,0.0,214,1.4018691588785046
+DCDE1C43C218,5,Does the electoral college work?,,0.0,532,2.443609022556391
+A49E1A5FA91B,5,Does the electoral college work?,,0.0,580,0.8620689655172413
+4E8B94ED1F82,3,Does the electoral college work?,,0.0,513,4.8732943469785575
+B374D93D2A76,1,Does the electoral college work?,,0.0,214,1.4018691588785046
+54FB3EA961E4,3,Does the electoral college work?,,0.0,309,0.3236245954692556
+46527BA000FB,4,Does the electoral college work?,,0.0,521,1.151631477927063
+EB901EEC8E98,2,Does the electoral college work?,,0.0,222,2.2522522522522523
+3FDCA0372760,3,Does the electoral college work?,,0.0,689,2.3222060957910013
+146550E45D18,2,Does the electoral college work?,,0.0,522,5.555555555555555
+56F4DD4B33D1,4,Does the electoral college work?,,0.0,420,6.904761904761905
+F789157CB6E6,3,Does the electoral college work?,,0.0,310,2.903225806451613
+9B968665218F,5,Does the electoral college work?,,0.0,693,1.7316017316017316
+B4D70523689C,4,Does the electoral college work?,,0.0,385,1.2987012987012987
+2B8301B2C7B7,2,Does the electoral college work?,,0.0,376,4.787234042553192
+1EC5C39D73B1,4,Does the electoral college work?,,0.0,506,5.138339920948616
+69FFE53A2E5E,4,Does the electoral college work?,,0.0,438,0.91324200913242
+16D1DCBC366E,4,Cell phones at school,0.0,0.0,337,0.5934718100890207
+1C8564154C20,2,Cell phones at school,1.0,0.0,234,5.982905982905983
+9ABAA03ACB4B,3,Cell phones at school,1.0,0.0,268,0.373134328358209
+3E2C1148077C,3,Cell phones at school,1.0,0.0,362,1.1049723756906078
+EAC3596461E7,3,Cell phones at school,0.0,0.0,304,0.6578947368421053
+53B9330A8106,3,Cell phones at school,1.0,0.0,308,0.3246753246753247
+7BE7CE9DA4E9,3,Cell phones at school,0.0,0.0,453,1.1037527593818983
+A27F852ECCC3,3,Cell phones at school,1.0,0.0,284,0.0
+62BE2CD4427F,2,Cell phones at school,0.0,0.0,163,0.0
+33D741DE2BCA,3,Cell phones at school,1.0,0.0,331,0.6042296072507553
+EE92D5471D45,3,Cell phones at school,0.0,0.0,262,0.0
+87186C957B20,2,Cell phones at school,1.0,0.0,163,0.0
+326DEFF8D486,4,Cell phones at school,1.0,0.0,371,0.8086253369272237
+05FFBFA9B3BA,3,Cell phones at school,0.0,0.0,268,0.746268656716418
+AE6462B51991,3,Cell phones at school,0.0,0.0,280,1.4285714285714286
+9EADCECA2FB8,2,Cell phones at school,0.0,1.0,225,0.8888888888888888
+CF7F36B7EA2E,5,Cell phones at school,1.0,0.0,441,0.0
+51E211998DF0,3,Cell phones at school,1.0,0.0,298,1.342281879194631
+EA9AFF6762A7,4,Cell phones at school,1.0,0.0,304,0.6578947368421053
+52C5975044F4,4,Cell phones at school,0.0,0.0,333,0.3003003003003003
+A6B380D5DEBB,3,Cell phones at school,,1.0,407,0.0
+F4F623308FCF,4,Cell phones at school,0.0,0.0,295,1.0169491525423728
+1A6338E69BC6,5,Cell phones at school,0.0,0.0,547,0.7312614259597806
+60D68C264688,3,Cell phones at school,0.0,0.0,177,0.5649717514124294
+2ACDFF7FCAAA,2,Cell phones at school,1.0,1.0,163,0.6134969325153374
+A7EB29E9B6E4,4,Cell phones at school,1.0,0.0,411,0.48661800486618
+37FDBF9C7EE7,3,Cell phones at school,0.0,0.0,234,0.4273504273504273
+E4DA68D2918E,3,Cell phones at school,1.0,0.0,419,0.7159904534606205
+71A85D2651C3,4,Cell phones at school,0.0,0.0,481,0.0
+C6F509A96B5B,3,Cell phones at school,1.0,0.0,250,0.0
+0F571C3502D3,4,Cell phones at school,1.0,0.0,373,0.5361930294906166
+3FB024B6D050,3,Cell phones at school,1.0,0.0,338,0.591715976331361
+8BA0BFC49C4F,4,Cell phones at school,1.0,0.0,372,2.150537634408602
+2EC2D5F64FD8,2,Cell phones at school,1.0,0.0,173,0.0
+0F2FAAC3EEA0,4,Cell phones at school,0.0,0.0,261,0.0
+561F034DEF7C,4,Cell phones at school,0.0,0.0,406,0.2463054187192118
+EAF09825C7C6,4,Cell phones at school,0.0,0.0,430,0.0
+D9DD8E066439,4,Cell phones at school,0.0,0.0,359,0.8356545961002786
+199980ADEC34,3,Cell phones at school,0.0,0.0,306,0.326797385620915
+40355ED1C675,3,Cell phones at school,0.0,0.0,301,1.32890365448505
+BAAE75D65C1D,3,Cell phones at school,0.0,0.0,257,1.556420233463035
+E3752B328709,3,Cell phones at school,1.0,0.0,256,0.78125
+AEBBFD25000D,2,Cell phones at school,0.0,0.0,201,0.0
+E0BC570E02EF,3,Cell phones at school,1.0,0.0,366,0.819672131147541
+0BAF08001514,2,Cell phones at school,0.0,0.0,272,0.7352941176470589
+CB648246281B,3,Cell phones at school,0.0,0.0,474,1.4767932489451476
+78A6A188B132,4,Cell phones at school,1.0,0.0,261,0.3831417624521073
+08BFFA9AD871,3,Cell phones at school,0.0,0.0,282,1.0638297872340423
+90764819E3A9,3,Cell phones at school,0.0,0.0,411,0.97323600973236
+DA0BA97C216D,5,Cell phones at school,0.0,0.0,552,0.9057971014492754
+70164FD46A60,5,Cell phones at school,0.0,0.0,370,1.0810810810810811
+65AFC6455E89,3,Cell phones at school,1.0,0.0,333,0.6006006006006006
+E83B8BD5D5A4,3,Cell phones at school,0.0,0.0,323,0.0
+B30F7524C444,3,Cell phones at school,0.0,0.0,230,1.7391304347826086
+C9C61B8A1FEC,3,Cell phones at school,0.0,0.0,396,0.0
+30DB0EC83D10,3,Cell phones at school,1.0,0.0,244,0.4098360655737705
+23011CDB368B,2,Cell phones at school,0.0,0.0,356,0.5617977528089888
+EF907722A512,3,Cell phones at school,1.0,0.0,212,0.0
+C20C1032FA1C,3,Cell phones at school,0.0,0.0,268,0.0
+E97A5C116E30,4,Cell phones at school,0.0,0.0,344,0.872093023255814
+2C1BB6C07105,3,Cell phones at school,0.0,0.0,377,1.5915119363395225
+C9CB05ABAE95,3,Cell phones at school,0.0,0.0,336,0.0
+A3EA9A580A6A,2,Cell phones at school,1.0,0.0,281,1.0676156583629892
+19B5612E4AC4,3,Cell phones at school,1.0,0.0,165,0.6060606060606061
+36AADFA80764,4,Cell phones at school,0.0,0.0,296,0.0
+0563F089C239,3,Cell phones at school,1.0,1.0,339,0.0
+D401F5D87E45,3,Cell phones at school,1.0,1.0,254,0.3937007874015748
+067A65349063,2,Cell phones at school,0.0,0.0,237,0.8438818565400844
+C702182B24A5,4,Cell phones at school,0.0,0.0,292,0.684931506849315
+9A1B79DE1DBC,3,Cell phones at school,1.0,0.0,236,0.847457627118644
+A0DE768B504A,2,Cell phones at school,1.0,0.0,277,1.8050541516245489
+4390794B2751,2,Cell phones at school,1.0,0.0,218,1.3761467889908257
+6621856784A9,2,Cell phones at school,1.0,0.0,211,0.4739336492890995
+4295337EFE17,2,Cell phones at school,1.0,0.0,197,0.0
+51DD6A82BD9D,2,Cell phones at school,1.0,1.0,185,0.0
+788E89F6806C,2,Cell phones at school,0.0,0.0,152,1.973684210526316
+7CDF01D1DB32,3,Cell phones at school,1.0,0.0,258,2.3255813953488373
+01ACD1326679,2,Cell phones at school,0.0,0.0,258,0.3875968992248062
+A3E8BB69CC48,2,Cell phones at school,1.0,0.0,185,1.0810810810810811
+934980B8A79A,3,Cell phones at school,0.0,0.0,277,1.083032490974729
+E9739967700C,2,Cell phones at school,1.0,0.0,248,0.4032258064516129
+393BDF8C7897,2,Cell phones at school,1.0,0.0,163,0.0
+E12450BAE343,4,Distance learning,0.0,1.0,523,1.338432122370937
+0982DD0EB8E5,3,Distance learning,0.0,1.0,320,0.625
+B48D82A4EC73,5,Distance learning,0.0,0.0,459,0.4357298474945534
+F7D8A49D3396,5,Distance learning,0.0,0.0,1001,0.2997002997002997
+9F1CC7603B64,3,Distance learning,1.0,1.0,322,0.9316770186335404
+D8EAAA9AB53B,5,Distance learning,1.0,0.0,644,0.3105590062111801
+CEF302996231,4,Distance learning,1.0,1.0,473,0.4228329809725158
+07397A3E9D8D,5,Distance learning,0.0,0.0,773,1.423027166882277
+FC9DA73D1EA0,4,Distance learning,0.0,1.0,503,0.1988071570576541
+2379C4EA00DF,5,Distance learning,1.0,0.0,602,1.9933554817275747
+453F56D5BB3E,3,Distance learning,1.0,1.0,366,3.278688524590164
+A5A55FE930C4,5,Distance learning,0.0,0.0,1035,0.2898550724637681
+CF0214901725,3,Distance learning,1.0,1.0,338,3.2544378698224854
+7BA662FCD635,3,Distance learning,0.0,0.0,356,0.2808988764044944
+BC27CDCD1A45,5,Distance learning,0.0,0.0,656,0.4573170731707317
+EE1661BF8227,6,Distance learning,0.0,0.0,808,0.0
+BF205C369289,4,Distance learning,0.0,0.0,469,0.4264392324093816
+705C7BF3BCF0,4,Distance learning,0.0,0.0,353,0.56657223796034
+75727BE9749A,4,Distance learning,1.0,0.0,510,1.7647058823529411
+65D771A9D1FD,6,Distance learning,0.0,0.0,735,0.272108843537415
+3BE469553D75,3,Distance learning,1.0,1.0,245,1.2244897959183674
+E0C638AF8B52,5,Distance learning,1.0,0.0,716,0.0
+F7AAC922ED23,4,Distance learning,0.0,0.0,424,0.7075471698113207
+33F18D5D8867,5,Distance learning,0.0,1.0,589,0.0
+24E7F271035B,3,Distance learning,0.0,1.0,345,0.5797101449275363
+AE0675B526C2,4,Distance learning,1.0,0.0,392,0.5102040816326531
+CE2EC298670A,3,Distance learning,1.0,1.0,957,0.3134796238244514
+E272662CDFFC,5,Distance learning,0.0,0.0,517,0.3868471953578336
+7DD12D888212,3,Distance learning,1.0,1.0,364,0.0
+343A95F8B1A2,5,Distance learning,0.0,0.0,663,2.4132730015082955
+56AC4BE71C2F,2,Distance learning,0.0,1.0,212,0.4716981132075472
+B736B35EC849,4,Distance learning,0.0,0.0,478,1.2552301255230125
+5B0F0C4C998D,4,Distance learning,0.0,0.0,512,0.9765625
+8DD6B1101415,6,Distance learning,1.0,0.0,792,2.525252525252525
+318F40822873,6,Distance learning,0.0,0.0,904,0.2212389380530973
+5690C4B1DE7E,5,Distance learning,0.0,0.0,831,0.601684717208183
+ABED0C27DF2D,5,Distance learning,0.0,0.0,719,0.0
+B6F12A1662D4,5,Distance learning,0.0,0.0,783,1.1494252873563218
+3E0A9E722795,4,Distance learning,1.0,1.0,378,0.5291005291005291
+42D8CCA3643E,5,Distance learning,1.0,0.0,692,0.1445086705202312
+572258CAB3B0,6,Distance learning,1.0,0.0,934,1.7130620985010707
+B932887DC40A,4,Distance learning,1.0,0.0,371,0.8086253369272237
+2165829CACBD,4,Distance learning,0.0,0.0,710,1.5492957746478873
+F67D6B12D494,5,Distance learning,1.0,0.0,685,0.0
+F7DFF6D988A0,5,Distance learning,1.0,0.0,562,2.3131672597864767
+4548C04F9AC7,1,Distance learning,0.0,1.0,959,1.981230448383733
+5F8C39B2B552,4,Distance learning,1.0,0.0,437,0.0
+46A196DFB54F,4,Distance learning,0.0,1.0,492,0.0
+E46C52182D66,6,Distance learning,1.0,0.0,762,0.5249343832020997
+D1ACADAC5ED4,6,Distance learning,0.0,0.0,906,0.5518763796909493
+01C53183305A,2,Distance learning,1.0,1.0,183,7.6502732240437155
+A24A28C64B6B,5,Distance learning,1.0,0.0,748,2.005347593582888
+54E67CFD7039,6,Distance learning,0.0,0.0,825,0.0
+A3A00BA86199,5,Distance learning,1.0,0.0,526,0.0
+098FA5D40CF6,4,Distance learning,0.0,0.0,448,0.4464285714285714
+2FC6AA5BBAE9,5,Distance learning,1.0,0.0,640,0.0
+D51B0DF8AEEA,4,Distance learning,0.0,0.0,356,1.9662921348314608
+5419620CA869,5,Distance learning,1.0,0.0,650,0.6153846153846154
+5A39C21B332E,6,Distance learning,0.0,0.0,1062,0.1883239171374764
+678F9DC7579A,5,Distance learning,0.0,0.0,540,0.0
+49619EA08A55,3,Distance learning,1.0,1.0,300,0.0
+C743CBC9C988,5,Distance learning,0.0,0.0,721,0.970873786407767
+10E7A0414D14,3,Distance learning,0.0,1.0,511,0.0
+DA892A0397A7,6,Distance learning,0.0,0.0,840,3.2142857142857144
+77AD6EF55B2C,5,Distance learning,1.0,0.0,843,0.2372479240806643
+3F4D8262235A,3,Distance learning,1.0,1.0,377,4.509283819628648
+64EB91C84A32,4,Distance learning,1.0,1.0,343,0.8746355685131195
+D92E631AA886,5,Distance learning,0.0,0.0,434,0.9216589861751152
+6CF7172119EB,5,Distance learning,0.0,0.0,891,0.1122334455667789
+27AFA00901D3,4,Distance learning,1.0,0.0,318,0.0
+1C088E6CD17E,6,Distance learning,0.0,0.0,851,0.2350176263219741
+08FC0154E0EF,2,Distance learning,1.0,1.0,279,4.659498207885305
+073F001C3DAB,6,Distance learning,0.0,0.0,832,0.0
+1D0EC331D8F6,5,Distance learning,0.0,0.0,689,0.1451378809869375
+B1687066F985,6,Distance learning,0.0,0.0,855,0.5847953216374269
+9256EDDD856B,5,Distance learning,1.0,0.0,1058,0.945179584120983
+88860671767F,4,Distance learning,1.0,1.0,317,0.3154574132492113
+BA541CCAA2FF,3,Distance learning,1.0,1.0,360,2.2222222222222223
+F2AF7AB56B7A,6,Distance learning,1.0,0.0,859,0.1164144353899883
+16A2070EB15F,6,Distance learning,0.0,0.0,944,0.211864406779661
+9401DDD45E43,4,Distance learning,0.0,0.0,492,0.6097560975609756
+908906779AB1,5,Distance learning,1.0,0.0,894,1.2304250559284116
+3FC093EFB96C,6,Distance learning,0.0,0.0,1008,0.3968253968253968
+C0307836F819,4,Distance learning,0.0,0.0,587,0.8517887563884157
+BD4BFB4E8C6B,4,Distance learning,1.0,1.0,357,0.5602240896358543
+86245BB1A314,5,Distance learning,0.0,0.0,628,1.1146496815286624
+20E2A9554CFD,4,Distance learning,0.0,0.0,470,0.0
+5EE526AB840B,4,Distance learning,0.0,1.0,530,0.1886792452830188
+4EAB0293267B,3,Distance learning,0.0,0.0,264,2.272727272727273
+B60BD5B9D118,4,Distance learning,0.0,0.0,414,0.2415458937198067
+52DC3B7C3952,4,Distance learning,1.0,1.0,508,0.7874015748031497
+87A8B315A26E,3,Distance learning,1.0,1.0,346,3.179190751445087
+50E6B14375AB,5,Distance learning,1.0,0.0,521,0.5758157389635317
+74A1DF7F9403,4,Distance learning,0.0,0.0,568,0.176056338028169
+1DB195AA7BE3,2,Distance learning,0.0,1.0,609,2.955665024630542
+14DC8313ACDD,5,Distance learning,1.0,0.0,566,0.5300353356890459
+287F79B6D6F6,6,Distance learning,0.0,0.0,836,0.4784688995215311
+F29244150DCB,4,Distance learning,1.0,1.0,495,2.0202020202020203
+62AFBD98AFA9,5,Distance learning,0.0,0.0,576,1.7361111111111112
+AE425A221021,5,Distance learning,1.0,0.0,370,0.8108108108108109
+C5F5F1D83B63,4,Distance learning,0.0,0.0,476,0.6302521008403361
+E661EBA39ADC,5,Distance learning,1.0,0.0,877,0.0
+EAD34355445F,5,Distance learning,0.0,0.0,603,0.3316749585406301
+0DF2DA5C58FA,4,Distance learning,1.0,0.0,430,0.0
+F368BBECCCD1,4,Distance learning,0.0,0.0,352,1.7045454545454546
+D7DB18D1807F,6,Distance learning,1.0,0.0,766,0.0
+5D438CA4AE18,5,Distance learning,0.0,0.0,465,0.2150537634408602
+774AC0E422C9,4,Distance learning,0.0,0.0,470,0.2127659574468085
+60C183CFA58F,5,Distance learning,1.0,0.0,1004,0.0
+E099AB8BFFC5,3,Distance learning,1.0,0.0,533,0.0
+552E1E612147,5,Distance learning,0.0,0.0,772,0.1295336787564766
+805817402C5E,5,Distance learning,0.0,0.0,729,0.6858710562414266
+1BB2EB85C41C,3,Distance learning,1.0,0.0,700,3.2857142857142856
+B86D09F6A43A,5,Distance learning,1.0,0.0,820,0.4878048780487805
+88A4F79B5203,4,Distance learning,0.0,0.0,409,1.7114914425427872
+2089EF1099EB,3,Distance learning,1.0,1.0,1144,0.0874125874125874
+EFDC396D9F7A,3,Distance learning,0.0,1.0,343,4.081632653061225
+16D2B327B978,6,Distance learning,0.0,0.0,840,0.0
+0527DB04DCC0,6,Distance learning,0.0,0.0,945,0.4232804232804232
+ABC59FCA6150,4,Distance learning,1.0,1.0,549,0.1821493624772313
+D800E94913B4,4,Distance learning,0.0,0.0,556,0.3597122302158273
+D6E2AF2B1B54,5,Distance learning,0.0,0.0,519,0.1926782273603083
+4332C80A5690,4,Distance learning,0.0,0.0,402,0.4975124378109453
+1B9E20C72CD3,4,Distance learning,0.0,0.0,419,1.1933174224343674
+0B720B5EA0E9,4,Distance learning,1.0,1.0,405,1.4814814814814814
+22164E215B04,3,Distance learning,1.0,1.0,330,0.0
+366BB66B5A89,4,Distance learning,1.0,0.0,463,0.8639308855291576
+BA881F8A8909,5,Distance learning,0.0,0.0,717,0.0
+866DC580CBF3,5,Distance learning,0.0,0.0,606,0.495049504950495
+11F106935EDA,5,Distance learning,0.0,1.0,614,0.0
+294C41270CAB,4,Distance learning,0.0,1.0,389,2.3136246786632397
+8D2C20BDCDE0,6,Distance learning,0.0,0.0,870,0.2298850574712643
+13CFDB110C7C,4,Distance learning,0.0,0.0,638,0.1567398119122257
+0A082DA0A890,3,Distance learning,1.0,1.0,319,2.19435736677116
+2D508127DEF1,4,Distance learning,1.0,1.0,492,0.4065040650406504
+55F9635ECFD7,4,Distance learning,0.0,0.0,442,0.0
+669954011A4C,6,Distance learning,0.0,0.0,1115,0.7174887892376681
+764CF7C9DF70,6,Distance learning,0.0,0.0,1023,0.0977517106549364
+E974D272C14E,5,Distance learning,0.0,0.0,708,0.1412429378531073
+F38B43CAEEEB,5,Distance learning,0.0,0.0,535,0.1869158878504672
+3821238FE334,4,Distance learning,0.0,1.0,462,0.2164502164502164
+C5E72440FE13,4,Distance learning,0.0,0.0,358,0.0
+134BAA2D43CF,2,Distance learning,0.0,1.0,305,6.885245901639344
+2BA422F3619F,3,Distance learning,1.0,1.0,600,9.0
+49D702493C91,6,Distance learning,0.0,0.0,790,0.379746835443038
+A6B037934481,3,Distance learning,1.0,0.0,434,1.3824884792626728
+391FDAA58AA0,3,Distance learning,0.0,1.0,248,2.0161290322580645
+B68ED8EDBA5D,6,Distance learning,0.0,0.0,796,0.2512562814070351
+DE17AE0AFF7D,5,Distance learning,1.0,0.0,992,0.1008064516129032
+C8359CAD745F,3,Distance learning,0.0,0.0,211,7.582938388625592
+AF9AAA672210,4,Seeking multiple opinions,0.0,0.0,891,1.122334455667789
+1AE40323F062,4,Seeking multiple opinions,1.0,0.0,480,0.4166666666666667
+08C34A980940,5,Seeking multiple opinions,0.0,0.0,1163,0.8598452278589854
+1C6B5FFBD027,3,Seeking multiple opinions,0.0,0.0,388,2.31958762886598
+63C087C70C54,4,Seeking multiple opinions,0.0,0.0,430,0.2325581395348837
+51EFEB9D8D09,3,Seeking multiple opinions,0.0,0.0,291,1.3745704467353952
+8E89A7A62A82,3,Seeking multiple opinions,1.0,0.0,437,3.203661327231121
+AFF314E99BF2,3,Seeking multiple opinions,1.0,1.0,494,0.0
+2DCD1AE7AED4,4,Seeking multiple opinions,1.0,0.0,323,0.9287925696594428
+42BBC5BB7D71,4,Seeking multiple opinions,0.0,0.0,523,0.0
+AE7DE878CED5,4,Seeking multiple opinions,0.0,0.0,932,0.3218884120171674
+5A8F4BFCF4F1,4,Seeking multiple opinions,0.0,0.0,500,0.6
+8B5B15211390,4,Seeking multiple opinions,0.0,0.0,483,0.4140786749482402
+2DE95E7D6776,5,Seeking multiple opinions,0.0,0.0,533,0.5628517823639775
+D7301CAAFAB0,3,Seeking multiple opinions,1.0,1.0,496,0.8064516129032258
+5F27253980BB,4,Seeking multiple opinions,0.0,0.0,504,0.3968253968253968
+11BEB30F68EA,2,Seeking multiple opinions,0.0,1.0,193,12.43523316062176
+893B6A0CDB2D,4,Seeking multiple opinions,0.0,0.0,546,0.3663003663003663
+0EA59AC549C4,4,Seeking multiple opinions,0.0,0.0,399,1.0025062656641603
+8E2246CF7F85,4,Seeking multiple opinions,0.0,0.0,443,1.1286681715575622
+0611BEFA3685,4,Seeking multiple opinions,0.0,0.0,555,1.2612612612612613
+44A73349B60A,6,Seeking multiple opinions,0.0,0.0,758,0.0
+B38CEB26C2AB,2,Seeking multiple opinions,1.0,0.0,642,1.557632398753894
+2E04D645D0AD,4,Seeking multiple opinions,0.0,0.0,564,0.3546099290780142
+97AD49AE2944,5,Seeking multiple opinions,0.0,0.0,1131,0.3536693191865606
+0B998187123D,4,Seeking multiple opinions,0.0,0.0,443,0.9029345372460496
+6B32D01DB822,4,Seeking multiple opinions,0.0,0.0,464,0.4310344827586206
+57D8DC790742,3,Seeking multiple opinions,0.0,0.0,305,0.6557377049180327
+4BE21E5EFBA9,4,Seeking multiple opinions,0.0,0.0,414,3.140096618357488
+1546CF3CFEEF,4,Seeking multiple opinions,0.0,0.0,570,0.3508771929824561
+9E8F3C6405CA,3,Seeking multiple opinions,1.0,1.0,278,0.3597122302158273
+BF7DA06D503F,6,Seeking multiple opinions,0.0,0.0,1082,0.277264325323475
+72EEE627E450,4,Seeking multiple opinions,0.0,0.0,447,1.1185682326621924
+6629CFE36B2C,4,Seeking multiple opinions,0.0,0.0,674,0.1483679525222551
+C262CF549A63,2,Seeking multiple opinions,1.0,0.0,293,3.0716723549488054
+29CA453A339D,4,Seeking multiple opinions,0.0,0.0,575,1.391304347826087
+6C6F9213C5C4,4,Seeking multiple opinions,0.0,0.0,376,0.2659574468085106
+EDDFFD34DBD4,3,Seeking multiple opinions,0.0,0.0,509,1.1787819253438114
+AC04DCF3041C,3,Seeking multiple opinions,0.0,0.0,341,0.5865102639296188
+06C145EE7C45,4,Seeking multiple opinions,0.0,0.0,629,0.6359300476947536
+D06845D6FB0B,4,Seeking multiple opinions,1.0,0.0,1032,0.4844961240310077
+B996860E00A4,5,Seeking multiple opinions,0.0,0.0,610,0.1639344262295081
+2189471C5C78,4,Seeking multiple opinions,1.0,0.0,780,1.5384615384615383
+5C5B17B1E3FA,4,Seeking multiple opinions,1.0,0.0,669,1.7937219730941705
+4BB688100D15,4,Seeking multiple opinions,0.0,0.0,522,0.0
+F463CF95C8EF,4,Seeking multiple opinions,0.0,0.0,502,0.796812749003984
+18925C953322,3,Seeking multiple opinions,0.0,0.0,307,0.3257328990228013
+C555B9B02440,2,Seeking multiple opinions,0.0,0.0,286,1.3986013986013983
+A868395AEAAB,4,Seeking multiple opinions,0.0,0.0,457,1.312910284463895
+8C9F3C1C03BF,4,Seeking multiple opinions,1.0,0.0,403,0.2481389578163771
+D6FD06B5AAEA,5,Seeking multiple opinions,0.0,0.0,529,0.0
+2B605EED5E4E,4,Seeking multiple opinions,1.0,0.0,553,0.0
+27A071CC4338,2,Seeking multiple opinions,0.0,0.0,308,9.090909090909092
+E949DAF7C54B,5,Seeking multiple opinions,0.0,0.0,877,0.4561003420752565
+5DACADC48565,3,Seeking multiple opinions,1.0,0.0,334,1.1976047904191616
+A9872AFF064E,5,Seeking multiple opinions,1.0,0.0,1025,0.3902439024390244
+9F58F5814567,3,Seeking multiple opinions,1.0,0.0,459,0.6535947712418301
+D7497B662A49,5,Seeking multiple opinions,1.0,0.0,661,0.0
+7A532625FFDC,3,Seeking multiple opinions,0.0,0.0,447,0.6711409395973155
+19D02F757F74,3,Seeking multiple opinions,1.0,0.0,331,0.9063444108761328
+B5BE21756CF7,4,Seeking multiple opinions,0.0,0.0,445,0.449438202247191
+6C59EAA45BC1,5,Seeking multiple opinions,0.0,0.0,817,2.2031823745410035
+9451FC111896,4,Seeking multiple opinions,0.0,0.0,397,1.0075566750629723
+FBBA8C2C378A,2,Seeking multiple opinions,0.0,0.0,180,1.1111111111111112
+EC591630ED15,4,Seeking multiple opinions,0.0,0.0,842,0.1187648456057007
+7B175B939A72,3,Seeking multiple opinions,0.0,0.0,222,0.4504504504504504
+900853D24E86,3,Seeking multiple opinions,0.0,0.0,594,0.1683501683501683
+1BA91BC3D89A,5,Seeking multiple opinions,0.0,0.0,1064,0.18796992481203
+D344430F21DA,4,Seeking multiple opinions,0.0,0.0,668,0.0
+D3AA884640DB,5,Seeking multiple opinions,1.0,0.0,574,0.8710801393728222
+3253860FE997,4,Seeking multiple opinions,1.0,0.0,468,0.0
+4A81C9528150,4,Seeking multiple opinions,0.0,0.0,363,0.5509641873278237
+A0928D4B7EC7,4,Seeking multiple opinions,0.0,0.0,478,0.209205020920502
+3FF04D1D12B0,5,Seeking multiple opinions,0.0,0.0,635,2.3622047244094486
+C4DFB24CF0DB,3,Seeking multiple opinions,1.0,1.0,329,0.0
+04810832D23A,2,Seeking multiple opinions,1.0,0.0,180,1.6666666666666667
+1706A44CC656,4,Seeking multiple opinions,0.0,0.0,774,0.2583979328165374
+FCEC225CA2D0,3,Seeking multiple opinions,0.0,0.0,329,0.9118541033434652
+0C80AA2C816D,3,Seeking multiple opinions,0.0,0.0,277,0.0
+7F2C3D877C97,4,Seeking multiple opinions,1.0,0.0,562,0.1779359430604982
+AB8EFBD82820,4,Seeking multiple opinions,0.0,0.0,364,0.5494505494505495
+E774D4694AFA,3,Seeking multiple opinions,0.0,0.0,330,0.6060606060606061
+CA488B39385B,4,Seeking multiple opinions,0.0,0.0,453,0.0
+35242F4AB789,3,Seeking multiple opinions,0.0,0.0,305,0.0
+95ED30690B8C,4,Seeking multiple opinions,0.0,0.0,482,2.074688796680498
+3C8360258FE5,4,Seeking multiple opinions,1.0,0.0,365,0.0
+D2B408505884,5,Seeking multiple opinions,0.0,0.0,646,0.1547987616099071
+F0AE4067D9AA,2,Seeking multiple opinions,1.0,0.0,176,0.0
+A8E16767A2DA,5,Seeking multiple opinions,0.0,0.0,628,0.3184713375796178
+94C41739F214,5,Seeking multiple opinions,0.0,0.0,597,0.6700167504187605
+7476076AF500,4,Seeking multiple opinions,0.0,0.0,500,0.0
+DE2A70D1284E,6,Seeking multiple opinions,0.0,0.0,814,0.0
+47228B569E22,4,Seeking multiple opinions,1.0,0.0,1009,0.1982160555004955
+5F9112AA4917,6,Seeking multiple opinions,0.0,0.0,822,0.24330900243309
+34FB9E0DF44A,3,Seeking multiple opinions,1.0,0.0,304,0.3289473684210526
+E62935191079,4,Seeking multiple opinions,0.0,0.0,491,0.0
+DD1D41CC5388,4,Seeking multiple opinions,0.0,0.0,700,1.1428571428571428
+727F83C82B08,4,Seeking multiple opinions,1.0,0.0,512,1.5625
+3E8567275081,4,Seeking multiple opinions,0.0,0.0,431,0.2320185614849187
+999664D56FFC,4,Seeking multiple opinions,0.0,0.0,522,0.3831417624521073
+2AFADBF8D316,5,Seeking multiple opinions,1.0,0.0,564,0.1773049645390071
+135F922187BC,4,Seeking multiple opinions,1.0,0.0,452,0.0
+4CC422B5E710,3,Seeking multiple opinions,1.0,0.0,282,0.3546099290780142
+04F17031683C,2,Seeking multiple opinions,1.0,0.0,255,5.490196078431373
+7CED441887D8,4,Seeking multiple opinions,0.0,0.0,459,0.0
+7C7B4E411791,4,Seeking multiple opinions,1.0,0.0,496,0.2016129032258064
+53B5A0C383D7,4,Seeking multiple opinions,0.0,0.0,521,0.7677543186180422
+E0641441E7B6,3,Seeking multiple opinions,0.0,0.0,295,1.694915254237288
+8DFFA4FB6135,5,Seeking multiple opinions,1.0,0.0,1145,2.2707423580786026
+E7E7F9BA0F30,4,Seeking multiple opinions,0.0,0.0,579,0.1727115716753022
+9741216B0425,5,Seeking multiple opinions,0.0,0.0,744,0.2688172043010752
+50BCAECC0F0B,5,Seeking multiple opinions,0.0,0.0,439,0.0
+F4280C0353B0,4,Seeking multiple opinions,0.0,0.0,464,0.2155172413793103
+45D156498F73,3,Seeking multiple opinions,0.0,0.0,322,0.0
+56A410AD96CD,3,Seeking multiple opinions,1.0,0.0,358,0.2793296089385474
+56D0D649CBB7,4,Seeking multiple opinions,0.0,0.0,591,0.0
+0F13AFF35C0C,4,Seeking multiple opinions,0.0,0.0,542,0.1845018450184501
+8E668341EE05,5,Seeking multiple opinions,1.0,0.0,921,0.2171552660152008
+B08943432C17,5,Seeking multiple opinions,1.0,0.0,649,1.2326656394453004
+400715BAA227,5,Seeking multiple opinions,0.0,0.0,565,0.0
+864EE35A4744,4,Seeking multiple opinions,1.0,0.0,404,0.7425742574257426
+92933212F4D9,4,Seeking multiple opinions,0.0,0.0,655,1.068702290076336
+73FB23F4670B,4,Seeking multiple opinions,0.0,0.0,746,0.5361930294906166
+F02A721B1221,2,Seeking multiple opinions,1.0,0.0,171,0.0
+DD0F3E7B4DDE,5,Seeking multiple opinions,1.0,0.0,966,0.0
+8E98853DF374,3,Seeking multiple opinions,0.0,0.0,356,0.0
+4A8AC5E138FA,4,Seeking multiple opinions,0.0,0.0,652,0.0
+B59B6731525B,3,Seeking multiple opinions,1.0,1.0,332,0.3012048192771084
+C4FC27B38A8F,4,Seeking multiple opinions,0.0,0.0,407,0.4914004914004914
+B5868ECDF875,4,Seeking multiple opinions,1.0,0.0,491,0.0
+2B5011D4C860,3,Seeking multiple opinions,0.0,0.0,493,0.8113590263691683
+034F335E1B82,5,Seeking multiple opinions,0.0,0.0,602,0.4983388704318937
+41B139DE66D1,3,Seeking multiple opinions,0.0,0.0,244,0.0
+AC8F2F26AB2E,2,Seeking multiple opinions,0.0,0.0,669,1.046337817638266
+FA1CE35CA43F,2,Seeking multiple opinions,0.0,0.0,235,0.0
+95AAC538586F,5,Seeking multiple opinions,0.0,0.0,629,0.1589825119236884
+C0611756DF81,4,Seeking multiple opinions,1.0,0.0,367,0.8174386920980926
+3609B5F15C8C,3,Seeking multiple opinions,1.0,0.0,205,0.4878048780487805
+D3068B0EFF17,5,Seeking multiple opinions,0.0,0.0,880,0.2272727272727272
+5B762EBD64C1,5,Seeking multiple opinions,1.0,0.0,811,0.7398273736128237
+E157A46F6620,5,Seeking multiple opinions,0.0,0.0,596,0.3355704697986577
+A24F3C793D72,4,Seeking multiple opinions,1.0,0.0,450,0.8888888888888888
+4CC56880FDF0,3,Seeking multiple opinions,0.0,0.0,329,0.60790273556231
+871287046F85,4,Seeking multiple opinions,0.0,0.0,550,0.5454545454545454
+AF345723174D,5,Seeking multiple opinions,0.0,0.0,660,0.303030303030303
+F6E6BF805605,5,Seeking multiple opinions,0.0,0.0,696,0.4310344827586206
+D9F9E6C83C42,3,Seeking multiple opinions,0.0,0.0,354,0.847457627118644
+97E7DD4E7C69,4,Seeking multiple opinions,1.0,0.0,527,0.1897533206831119
+DD5516A5BDD5,4,Seeking multiple opinions,1.0,0.0,624,0.1602564102564102
+24969BC6AB56,4,Seeking multiple opinions,0.0,0.0,503,1.5904572564612327
+DBFD15D537CA,3,Seeking multiple opinions,1.0,0.0,378,1.058201058201058
+4FD4CE18CCDF,4,Seeking multiple opinions,0.0,1.0,468,0.6410256410256411
+7A83EB6D2278,3,Seeking multiple opinions,0.0,0.0,451,0.6651884700665188
+6B5809C83978,3,Seeking multiple opinions,0.0,0.0,367,0.0

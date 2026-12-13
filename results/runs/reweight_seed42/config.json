@@ -1,0 +1,16 @@
+{
+  "tag": "reweight_seed42",
+  "model": "microsoft/deberta-v3-small",
+  "max_len": 512,
+  "trunc": "head",
+  "epochs": 2,
+  "bs": 8,
+  "lr": 3e-05,
+  "seed": 42,
+  "adv_lambda": 0.0,
+  "reweight": true,
+  "spellfix": false,
+  "amp": true,
+  "probe": false,
+  "evals_per_epoch": 4
+}

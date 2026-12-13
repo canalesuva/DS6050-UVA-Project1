@@ -60,8 +60,16 @@ def run_features(df, runs_dir):
         m = make_pipeline(StandardScaler(), Ridge(alpha=a)).fit(Htr, tr.score)
         return m.predict(Hva), m.predict(Hte)
     a_h, pv, pt = select(hand, [0.1, 1.0, 10.0, 100.0])
+    met = fairness_report(te, pt)
+    # How predictable is SES from surface features, and from length alone? (context for the mechanism)
+    f_tr, f_te = tr.ses_dis.notna().values, te.ses_dis.notna().values
+    clf = make_pipeline(StandardScaler(), LogisticRegression(max_iter=2000)).fit(Htr[f_tr], tr.ses_dis[f_tr])
+    met["probe_auc"] = float(roc_auc_score(te.ses_dis[f_te], clf.predict_proba(Hte[f_te])[:, 1]))
+    L = lambda d: np.log(d[["n_words"]].values)
+    clf = LogisticRegression(max_iter=2000).fit(L(tr[f_tr]), tr.ses_dis[f_tr])
+    met["probe_auc_length"] = float(roc_auc_score(te.ses_dis[f_te], clf.predict_proba(L(te[f_te]))[:, 1]))
     _save_run(os.path.join(runs_dir, "hand"), "Handcrafted + Ridge", {"kind": "features_v2", "alpha": a_h},
-              fairness_report(te, pt), va, pv, te, pt)
+              met, va, pv, te, pt)
 
     vec = TfidfVectorizer(ngram_range=(1, 2), min_df=3, max_features=50000, sublinear_tf=True)
     Xtr = vec.fit_transform(tr.text)

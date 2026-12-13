@@ -1,4 +1,5 @@
 {
-  "kind": "features",
+  "kind": "features_v2",
+  "alpha": 0.3,
   "name": "TF-IDF (1--2 gram) + Ridge"
 }

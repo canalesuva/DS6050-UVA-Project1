@@ -90,4 +90,5 @@ def fairness_report(frame, pred, boot=True):
     else:  # point estimates only (used for validation-set model selection plots)
         e, s, d, lw = g.err.values, g.score.values, g.ses_dis.values, np.log(g.n_words.values)
         out["gap_cond"] = _ols_coef_on_d(e, d, [s] + ([g.prompt.values] if "prompt" in g else []), [lw])
+        out["gap_calib"] = _ols_coef_on_d(e, d, [to_int(g.pred.values)])
     return out

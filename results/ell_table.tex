@@ -1,12 +1,12 @@
-\begin{tabular}{lrrrr}
+\begin{tabular}{lrrrrrr}
 \toprule
- & & & \multicolumn{2}{c}{TF-IDF (B2)} \\
-\cmidrule(lr){4-5}
-Group & $n$ & Human mean & MAE & Mean err. \\
+ & & & \multicolumn{2}{c}{TF-IDF (B2)} & \multicolumn{2}{c}{DeBERTa-v3-small} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Group & $n$ & Human mean & MAE & Mean err. & MAE & Mean err. \\
 \midrule
-Disadv., ELL & 104 & 2.61 & 0.489 & $+0.260$ \\
-Disadv., not ELL & 429 & 3.16 & 0.468 & $+0.064$ \\
-Not disadv., ELL & 30 & 3.73 & 0.441 & $-0.164$ \\
-Not disadv., not ELL & 638 & 3.70 & 0.479 & $-0.046$ \\
+Disadv., ELL & 104 & 2.61 & 0.481 & $+0.169$ & 0.427 & $+0.141$ \\
+Disadv., not ELL & 429 & 3.16 & 0.468 & $+0.040$ & 0.420 & $+0.070$ \\
+Not disadv., ELL & 30 & 3.73 & 0.450 & $-0.124$ & 0.404 & $-0.105$ \\
+Not disadv., not ELL & 638 & 3.70 & 0.488 & $-0.008$ & 0.429 & $+0.034$ \\
 \bottomrule
 \end{tabular}

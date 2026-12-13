@@ -235,6 +235,13 @@ def build(res_dir, fig_dir):
         big = p.assign(abs_err=(np.clip(p.pred, 1, 6) - p.score).abs()).sort_values("abs_err", ascending=False).head(50)
         big.merge(pd.read_csv(os.path.join(res_dir, "test_text.csv")), on="id").to_csv(os.path.join(res_dir, "largest_errors.csv"), index=False)
         summary["largest50_score_counts"] = {int(k): int(v) for k, v in big.score.value_counts().items()}
+        summary["largest50_over"] = int((np.clip(big.pred, 1, 6) > big.score).sum())
+        summary["largest50_low"] = int((big.score <= 3).sum())
+    # shrinkage bound: if predictions shrank to group means with within-group reliability k,
+    # the score-conditional gap would be (1 - k) * (mu_dis - mu_not)
+    f = p.dropna(subset=["ses_dis"])
+    k = 1 - float(((np.clip(f.pred, 1, 6) - f.score) ** 2).mean()) / float(f.groupby("ses_dis").score.var().mean())
+    summary["shrinkage"] = {"k": k, "bound": (1 - k) * (data_sum["dis"]["score_mean"] - data_sum["not"]["score_mean"])}
 
     if REF in runs and "log" in runs[REF]:
         lg = runs[REF]["log"]
@@ -294,13 +301,21 @@ def _write_numbers(res_dir, data_sum, test_meta, M, V, summary):
                 out[f"{prefix}Gap{name}"] = sg(m[k]); out[f"{prefix}Gap{name}CI"] = ci(m, k)
         if v is not None:
             out[f"{prefix}ValQWK"] = f3(v["qwk"])
+            out[f"{prefix}ValGapCalib"] = sg(v["gap_calib"])
         return out
     for t, pre in [("hand", "Bone"), ("tfidf", "Btwo"), ("headtail_seed42", "HT"), ("spellfix_seed42", "SF"),
                    ("reweight_seed42", "RW"), ("calib", "Cal"), ("adv0.5_seed42", "Adv"), (REF, "Ref")]:
         if t in M:
             mac.update(run_macros(pre, M[t], V.get(t)))
-    if "tfidf" in M and "probe_auc" in M["tfidf"]:
-        mac["BtwoProbeAUC"] = f3(M["tfidf"]["probe_auc"])
+    # SES linear-probe AUCs, read from stored metrics (includes the forward-only pretrained probe run)
+    for tag, key, name in [("hand", "probe_auc", "ProbeHand"), ("hand", "probe_auc_length", "ProbeLen"),
+                           ("tfidf", "probe_auc", "ProbeTfidf"), ("pretrained_probe", "probe_auc", "ProbePre"),
+                           (REF, "probe_auc", "ProbeFT")]:
+        mp = os.path.join(res_dir, "runs", tag, "metrics.json")
+        if os.path.exists(mp) and key in json.load(open(mp)):
+            mac[name] = f3(json.load(open(mp))[key])
+    if "main" in summary:  # shrinkage bound: gap if predictions shrank fully to the group means
+        mac["HumanGapNum"] = f"{abs(data_sum['dis']['score_mean'] - data_sum['not']['score_mean']):.2f}"
     if "main" in summary:
         s = summary["main"]
         mac.update(NSeeds=str(len(s["seeds"])), MainQWK=f3(s["qwk_mean"]), MainMAE=f3(s["mae_mean"]),
@@ -321,7 +336,10 @@ def _write_numbers(res_dir, data_sum, test_meta, M, V, summary):
         mac.update(OverDis=f"{100 * o['dis']:.0f}", OverNot=f"{100 * o['not']:.0f}", OverAll=f"{100 * o['all']:.0f}")
     if "largest50_score_counts" in summary:
         c = summary["largest50_score_counts"]
-        mac.update(BigOne=str(c.get(1, 0)), BigHigh=str(c.get(5, 0) + c.get(6, 0)))
+        mac.update(BigOne=str(c.get(1, 0)), BigHigh=str(c.get(5, 0) + c.get(6, 0)),
+                   BigOver=str(summary.get("largest50_over", "--")), BigLow=str(summary.get("largest50_low", "--")))
+    if "shrinkage" in summary:
+        mac.update(ShrinkK=f"{summary['shrinkage']['k']:.2f}", ShrinkBound=sg(summary["shrinkage"]["bound"]))
     sl = summary.get("ses_ell_slice", {})
     for key, pre in [(f"{REF}|Disadv., ELL", "SliceDisEll"), (f"{REF}|Disadv., not ELL", "SliceDisNoEll"),
                      (f"{REF}|Not disadv., ELL", "SliceNotEll"), (f"{REF}|Not disadv., not ELL", "SliceNotNoEll")]:
